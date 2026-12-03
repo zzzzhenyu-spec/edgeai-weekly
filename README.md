@@ -2,9 +2,9 @@
 
 > 每周只收**最近 7 天**的端侧 AI / AI 硬件 / 科研论文动态 ｜ [在线阅读](https://zzzzhenyu-spec.github.io/edgeai-weekly/)
 
-## 2026 · 第 50 期（2026.11.27 — 2026.12.03 · 近 7 天）
+## 2026 · 第 50 期（2026.11.28 — 2026.12.04 · 近 7 天）
 
-**近 7 天导读**：近 7 天聚焦：本地 AI 与机器人「大脑」同场开卷——NVIDIA 在 GTC 华盛顿连发 OpenShell 智能体沙箱、8 台 DGX Spark 集群跑 816B 开源模型，以及开放机器人模型组合（Alpamayo 2 Edge 2B 边缘导航＋GR00T 2 早期访问，富士康、西门子进产线测试）。旗舰模型密集落子：谷歌 Gemini 4 Live 把实时语音首音频延迟压到 0.39 秒、Live Translate 覆盖 70 多种语言（12 月 10 日随眼镜首发）；阶跃 Step 5 正式版 Artificial Analysis 指数升到 40 分、价格未涨；腾讯混元 Hy4 flash 量化权重开源，224B 总参塞进 64GB Mac mini；亚马逊 Ergo 以开放权重对标性价比。终端大件回归：PICO 时隔两年多发布 Space Pro（264g 分体式、15999 元起），Android XR 眼镜 12 月 10 日美韩开售进入倒计时（395 美元起、配套 App 双平台上架），Claude 登上 Apple Watch，奔驰宣布把 Meta AI 眼镜接进车机（2027 年起）。芯片与车载算力动荡：特斯拉被曝取消 AI4.5 车载芯片、评估以 Optimus 用 AI5/AI6 补位；炬芯存算一体端侧 AI 芯片累计出货数百万颗；九识世界模型＋VLA 方案全量上车约万台无人车。监管坐标：腿式机器人相关物项出口管制（公告 63 号，12 月 29 日施行）、奥地利校园智能眼镜禁令。语音与新品类继续：千问全双工、腾讯 Chatterfly、Tacit 无声语音耳机、Nothing Essential、小米 Lens-0 与豆小宝 Pocket AI。 今日新增：OPPO×阿里深化战略合作（智能终端＋个人智能体、小布已可调用支付宝 200 项服务）、特斯拉取消 AI4.5 车载芯片、Gemini 4 Live、PICO Space Pro、Android XR 眼镜上市倒计时等 14 条。
+**近 7 天导读**：近 7 天聚焦：本地 AI 与机器人「大脑」同场开卷——NVIDIA 在 GTC 华盛顿连发 OpenShell 智能体沙箱、8 台 DGX Spark 集群跑 816B 开源模型，以及开放机器人模型组合（Alpamayo 2 Edge 2B 边缘导航＋GR00T 2 早期访问，富士康、西门子进产线测试）。旗舰模型密集落子：谷歌 Gemini 4 Live 把实时语音首音频延迟压到 0.39 秒、Live Translate 覆盖 70 多种语言（12 月 10 日随眼镜首发）；阶跃 Step 5 正式版 Artificial Analysis 指数升到 40 分、价格未涨；腾讯混元 Hy4 flash 量化权重开源，224B 总参塞进 64GB Mac mini；亚马逊 Ergo 以开放权重对标性价比。终端大件回归：PICO 时隔两年多发布 Space Pro（264g 分体式、15999 元起），Android XR 眼镜 12 月 10 日美韩开售进入倒计时（395 美元起、配套 App 双平台上架），Claude 登上 Apple Watch，奔驰宣布把 Meta AI 眼镜接进车机（2027 年起）。芯片与车载算力动荡：特斯拉被曝取消 AI4.5 车载芯片、评估以 Optimus 用 AI5/AI6 补位；炬芯存算一体端侧 AI 芯片累计出货数百万颗；九识世界模型＋VLA 方案全量上车约万台无人车。监管坐标：腿式机器人相关物项出口管制（公告 63 号，12 月 29 日施行）、奥地利校园智能眼镜禁令。语音与新品类继续：千问全双工、腾讯 Chatterfly、Tacit 无声语音耳机、Nothing Essential、小米 Lens-0 与豆小宝 Pocket AI。 近两日新增：OPPO×阿里深化战略合作（智能终端＋个人智能体、小布已可调用支付宝 200 项服务）、MiniMax 开源旗舰 M4（总参 2.74T、激活约 66B、1M 上下文原生多模态）、特斯拉取消 AI4.5 车载芯片、Gemini 4 Live、PICO Space Pro、Android XR 眼镜上市倒计时等 15 条。
 
 ## 近 7 天速览
 
@@ -17,15 +17,14 @@
 | 2026-11-30 | [高通发布 1.2 万人个人 AI 可穿戴报告：超 60% 用户每周用 AI，智能眼镜用户达 84%，近 60% 要求数据私密](https://www.qualcomm.cn/content/dam/qcomm-martech/dm-assets/documents/files/personal-ai-research-report-cn.pdf) | 高通官方/新浪财经 |
 | 2026-11-30 | [奥地利宣布 2027 年夏季学期起禁止在学校佩戴智能眼镜：欧洲监管围堵的第四国](https://www.ithome.com/1/034/303.htm) | IT之家 |
 
-### 端侧Agent（3 条）
+### 端侧Agent（2 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
 | 2026-12-02 | [Claude 正式登陆 Apple Watch：抬手即可双向语音对话，需 watchOS 26 及以上](https://www.163.com/dy/article/LD4THVKG051191D6.html) | 36氪/网易科技 |
 | 2026-11-30 | [腾讯发布 AI 原生语音助手 Chatterfly：四端首发、鸿蒙版在路上，「不必想好，开口就好」](https://www.ithome.com/1/034/342.htm) | 腾讯官方/IT之家 |
-| 2026-11-27 | [支付宝车载助手 3.0 发布：语音点外卖、付充电费，声纹核身支付上车，80 多个品牌定点合作](https://www.ithome.com/1/033/541.htm) | IT之家/雷峰网 |
 
-### AI硬件（17 条）
+### AI硬件（14 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
@@ -43,11 +42,8 @@
 | 2026-11-29 | [优必选发布新一代工业人形机器人 Walker S3：算力 2070 TOPS、8 小时作业双电池热插拔，供应链国产化率超 93%](https://www.ithome.com/1/034/100.htm) | IT之家/新浪科技 |
 | 2026-11-29 | [路透：三星人形机器人原型已向董事会展示，明年 1 月 CES 公开亮相，主打「进厂打工」](https://tech.ifeng.com/c/8yRi4Mz2NHN) | 路透社/凤凰科技 |
 | 2026-11-28 | [开源鸿蒙社区发布首个具身智能操作系统 RoboOH 2.0：RoboMaestro 运行底座＋RoboFrame 本体抽象层，支持双足四足轮式旋翼](https://www.ithome.com/1/033/980.htm) | IT之家/快科技 |
-| 2026-11-27 | [蚂蚁灵波开源两款「空间记忆」原生基模：LingBot-Map 2.0 建图可随时纠偏，LingBot-Navi 记忆跨任务复用，机器人端侧可跑](https://www.qbitai.com/2026/11/513227.html) | 量子位/雷峰网 |
-| 2026-11-27 | [小米汽车世界模型 2.0 发布并公开实时渲染演示：支持 1-7 路摄像头视角，训练语料 1260 万段视频](https://www.ithome.com/1/033/919.htm) | IT之家/小米汽车 |
-| 2026-11-27 | [宇树发布全身实时遥操「身外化身 V3.0 守护」：同步率最高 99.8%、端到端延时最低 80 毫秒](https://www.chinastarmarket.cn/detail/2547022) | 科创板日报/什么值得买 |
 
-### 芯片厂商（6 条）
+### 芯片厂商（5 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
@@ -56,7 +52,6 @@
 | 2026-12-01 | [消息称三星开发端侧 AI 专用存储 zNAND-O：拟用 400 层以上 V10 NAND，2028 年开始交付样品](https://www.ithome.com/1/035/201.htm) | IT之家/SamMobile |
 | 2026-11-30 | [端侧 AI 芯片公司影微创新完成 C 轮融资：半年累计融资超 20 亿元，端侧芯片出货量已突破千万颗](https://36kr.com/newsflashes/4093358092485125) | 36氪（独家）/财联社 |
 | 2026-11-28 | [上海海思介绍 Hi-OHOS 平台：星闪＋端侧 AI＋超高清音视频融入开源鸿蒙，瞄准百亿量级 IoT 终端轻智能升级](https://www.ithome.com/1/033/928.htm) | IT之家 |
-| 2026-11-27 | [韩媒：韩国政府要求三星开发英伟达 Jetson Thor 竞品机器人芯片，三星态度谨慎](https://www.ithome.com/1/033/619.htm) | MTN/IT之家 |
 
 ### 手机厂商（1 条）
 
@@ -64,10 +59,11 @@
 |------|------|------|
 | 2026-11-30 | [小米宣布开源 4B 多模态模型 Xiaomi-Lens-0：指代分割平均 cIoU 81.4%，是 HyperOS 4「灵感球」的视觉定位底座](https://github.com/xiaomi-research/xiaomi-lens-0) | 智东西/小米官方仓库 |
 
-### 大模型厂商（7 条）
+### 大模型厂商（8 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
+| 2026-12-03 | [MiniMax 发布开源旗舰 M4：总参 2.74T、每 token 激活约 66B，1M 上下文原生多模态](https://platform.minimax.cn/docs/release-notes/models) | MiniMax开放平台/香港经济日报 |
 | 2026-12-02 | [谷歌发布 Gemini 4 Live 与 Live Translate：首音频延迟 0.39 秒，70 多种语言实时同传](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) | Google官方博客 |
 | 2026-12-02 | [亚马逊发布开放权重模型 Ergo：主攻智能体与编码，自称比 Kimi K3.1 Pro 快 50%、成本约低 10%](https://www.ithome.com/1/035/434.htm) | IT之家/亚马逊 |
 | 2026-12-01 | [阶跃星辰发布 Step 5 正式版：Artificial Analysis 智能指数升至 40 分，更省 Token 但价格未涨](https://www.ithome.com/1/034/836.htm) | IT之家/开源中国 |
@@ -88,4 +84,4 @@
 
 - 每周更新，数据窗口严格为运行日往前 7 天；来源仅简体中文与英文；
 - 论文收录标准：SCI 二区以上期刊 / CCF-B 以上会议；arXiv 新作以预印本标记跟踪（DBLP 核对 venue）；
-- 数据更新于 2026-12-03。
+- 数据更新于 2026-12-04。
