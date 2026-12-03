@@ -4,29 +4,37 @@
 
 ## 2026 · 第 50 期（2026.11.27 — 2026.12.03 · 近 7 天）
 
-**近 7 天导读**：近 7 天聚焦：本地 AI 成为主战场——NVIDIA 在 GTC 华盛顿发布 OpenShell 智能体沙箱与 8 台 DGX Spark 集群方案（本地跑 816B 开源模型）；亚马逊入局开放权重，Ergo 模型直接对标 Kimi K3.1 Pro 的性价比（快 50%、成本低 10%，厂商口径）；百度开源 0.5B 激活的 Unlimited SVG（图片重绘成可编辑矢量，本地可跑）；DeepSeek 开源 DeepInfer 昇腾生产级推理代码，官方数据表同时公开了与竞品的性能差距。具身智能资本与数据双热：智元新融资估值超 600 亿元（国家队在列、腾讯混元谭旭被曝带队加入），优必选 Walker S3 交出量产答卷（2070 TOPS、93% 国产化率），小米开源 Robotics-U1 多视角生成与编辑模型（1 小时示教把未见任务成功率 0%→88.9%，真机数据增广），三星人形定档 CES 2027。语音交互一日双发：千问 Qwen-Audio-3.1-Live 全双工模型与腾讯 Chatterfly 四端助手；AI 耳机开出新品类——Tacit 用无线电波读口型的无声语音头戴耳机融资 9350 万美元，Nothing 预披露 Ear (note) 配套应用 Essential（自动转录、说话人识别、MCP 连接器）。系统层下沉：开源鸿蒙 RoboOH 2.0 具身操作系统、海思 Hi-OHOS。端侧芯片与存储获资本定价：影微创新 C 轮后半年融资超 20 亿、出货破千万颗；三星被曝开发端侧 AI 专用存储 zNAND-O（2028 年出样）。小模型与新终端补位：小米把 4B 多模态模型 Xiaomi-Lens-0 开源，作为 HyperOS 4 灵感球的视觉定位底座；PANDAER×豆小宝把青少年 Pocket AI 终端打到众筹 799 元；高通 1.2 万人调研称近 60% 可穿戴用户要求数据私密。AI 眼镜监管继续收紧（奥地利校园禁令，欧洲第四国）——「录制提示」从卖点变准入门槛。 近两日新增：Tacit 无声语音头戴耳机、DeepSeek 开源昇腾生产级推理代码、三星 zNAND-O 端侧 AI 存储、小米 Xiaomi-Lens-0 开源、Nothing Essential 应用预披露、高通个人 AI 可穿戴报告、PANDAER×豆小宝 Pocket AI 终端。
+**近 7 天导读**：近 7 天聚焦：本地 AI 与机器人「大脑」同场开卷——NVIDIA 在 GTC 华盛顿连发 OpenShell 智能体沙箱、8 台 DGX Spark 集群跑 816B 开源模型，以及开放机器人模型组合（Alpamayo 2 Edge 2B 边缘导航＋GR00T 2 早期访问，富士康、西门子进产线测试）。旗舰模型密集落子：谷歌 Gemini 4 Live 把实时语音首音频延迟压到 0.39 秒、Live Translate 覆盖 70 多种语言（12 月 10 日随眼镜首发）；阶跃 Step 5 正式版 Artificial Analysis 指数升到 40 分、价格未涨；腾讯混元 Hy4 flash 量化权重开源，224B 总参塞进 64GB Mac mini；亚马逊 Ergo 以开放权重对标性价比。终端大件回归：PICO 时隔两年多发布 Space Pro（264g 分体式、15999 元起），Android XR 眼镜 12 月 10 日美韩开售进入倒计时（395 美元起、配套 App 双平台上架），Claude 登上 Apple Watch，奔驰宣布把 Meta AI 眼镜接进车机（2027 年起）。芯片与车载算力动荡：特斯拉被曝取消 AI4.5 车载芯片、评估以 Optimus 用 AI5/AI6 补位；炬芯存算一体端侧 AI 芯片累计出货数百万颗；九识世界模型＋VLA 方案全量上车约万台无人车。监管坐标：腿式机器人相关物项出口管制（公告 63 号，12 月 29 日施行）、奥地利校园智能眼镜禁令。语音与新品类继续：千问全双工、腾讯 Chatterfly、Tacit 无声语音耳机、Nothing Essential、小米 Lens-0 与豆小宝 Pocket AI。 今日新增：OPPO×阿里深化战略合作（智能终端＋个人智能体、小布已可调用支付宝 200 项服务）、特斯拉取消 AI4.5 车载芯片、Gemini 4 Live、PICO Space Pro、Android XR 眼镜上市倒计时等 14 条。
 
 ## 近 7 天速览
 
-### 行业关注事件（2 条）
+### 行业关注事件（4 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
+| 2026-12-03 | [OPPO 与阿里深化战略合作：聚焦「智能终端＋个人智能体」，小布助手已可调用支付宝 200 项服务](https://www.ithome.com/1/036/223.htm) | 阿里云官方/IT之家 |
+| 2026-11-30 | [商务部、海关总署对部分腿式机器人相关物项实施出口管制：公告 2026 年第 63 号，12 月 29 日起施行](https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html) | 商务部公告/金杜解读 |
 | 2026-11-30 | [高通发布 1.2 万人个人 AI 可穿戴报告：超 60% 用户每周用 AI，智能眼镜用户达 84%，近 60% 要求数据私密](https://www.qualcomm.cn/content/dam/qcomm-martech/dm-assets/documents/files/personal-ai-research-report-cn.pdf) | 高通官方/新浪财经 |
 | 2026-11-30 | [奥地利宣布 2027 年夏季学期起禁止在学校佩戴智能眼镜：欧洲监管围堵的第四国](https://www.ithome.com/1/034/303.htm) | IT之家 |
 
-### 端侧Agent（2 条）
+### 端侧Agent（3 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
+| 2026-12-02 | [Claude 正式登陆 Apple Watch：抬手即可双向语音对话，需 watchOS 26 及以上](https://www.163.com/dy/article/LD4THVKG051191D6.html) | 36氪/网易科技 |
 | 2026-11-30 | [腾讯发布 AI 原生语音助手 Chatterfly：四端首发、鸿蒙版在路上，「不必想好，开口就好」](https://www.ithome.com/1/034/342.htm) | 腾讯官方/IT之家 |
 | 2026-11-27 | [支付宝车载助手 3.0 发布：语音点外卖、付充电费，声纹核身支付上车，80 多个品牌定点合作](https://www.ithome.com/1/033/541.htm) | IT之家/雷峰网 |
 
-### AI硬件（12 条）
+### AI硬件（17 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
+| 2026-12-02 | [字节 PICO 时隔两年多发布旗舰 MR 头显 Space Pro：头显 264g 分体式设计，15999 元起](https://www.thepaper.cn/newsDetail_forward_34613538) | 澎湃新闻/VR陀螺 |
+| 2026-12-02 | [NVIDIA 在 GTC 发布开放机器人模型组合：Alpamayo 2 Edge 2B 边缘导航，GR00T 2 早期访问即将开放](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries) | NVIDIA Newsroom/IT之家 |
 | 2026-12-02 | [小米开源具身多视角生成与编辑模型 Robotics-U1：1 小时真实示教把未见任务成功率从 0% 提到 88.9%](https://www.ithome.com/1/035/837.htm) | IT之家/小米机器人 |
+| 2026-12-01 | [九识智能世界模型＋VLA 方案全量上车：约万台无人车软件升级，安全接管相关指标优化约 40%](https://www.qbitai.com/2026/12/514312.html) | 量子位/新浪财经 |
+| 2026-12-01 | [Android XR 智能眼镜上市倒计时：谷歌配套 App 上架，12 月 10 日美韩开售 395 美元起](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order) | Google官方博客/IT之家 |
+| 2026-12-01 | [奔驰×Meta 达成合作：AI 眼镜首次深度接入车机，导航/通话/语音助手 2027 年起上车](https://media.mbusa.com/news/mercedes-benz-and-meta-announce-strategic-collaboration-to-integrate-ai-glasses-into-the-in-car-experience) | 奔驰官方/IT之家 |
 | 2026-12-01 | [Tacit 推出无声语音头戴耳机：无线电波读口型转文字，499 美元，融资 9350 万美元、Arm 高通三星亚马逊参投](https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html) | Tacit官方/PR Newswire |
 | 2026-12-01 | [NVIDIA 在 GTC 华盛顿发布本地 AI 系统组合：OpenShell 智能体沙箱运行时，8 台 DGX Spark 组集群本地跑 816B 开源模型](https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/) | NVIDIA官方博客 |
 | 2026-11-30 | [Nothing 预披露 Ear (note) 配套应用 Essential：自动转录＋说话人识别＋MCP 连接器，12 月 8 日随耳机登陆 Android、iOS 与桌面](https://www.ithome.com/1/035/342.htm) | IT之家/9to5Google |
@@ -39,13 +47,16 @@
 | 2026-11-27 | [小米汽车世界模型 2.0 发布并公开实时渲染演示：支持 1-7 路摄像头视角，训练语料 1260 万段视频](https://www.ithome.com/1/033/919.htm) | IT之家/小米汽车 |
 | 2026-11-27 | [宇树发布全身实时遥操「身外化身 V3.0 守护」：同步率最高 99.8%、端到端延时最低 80 毫秒](https://www.chinastarmarket.cn/detail/2547022) | 科创板日报/什么值得买 |
 
-### 芯片厂商（3 条）
+### 芯片厂商（6 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
+| 2026-12-03 | [The Information：特斯拉取消 AI4.5 车载 AI 芯片，评估以 Optimus 用 AI5/AI6 芯片补位](https://www.ithome.com/1/036/099.htm) | The Information/IT之家 |
+| 2026-12-01 | [炬芯科技：存算一体端侧 AI 芯片累计出货数百万颗，2026 上半年此类芯片营收占比超 25%](https://www.itsdw.cn/news/55667.html) | EET电子工程专辑/IT时代网 |
 | 2026-12-01 | [消息称三星开发端侧 AI 专用存储 zNAND-O：拟用 400 层以上 V10 NAND，2028 年开始交付样品](https://www.ithome.com/1/035/201.htm) | IT之家/SamMobile |
 | 2026-11-30 | [端侧 AI 芯片公司影微创新完成 C 轮融资：半年累计融资超 20 亿元，端侧芯片出货量已突破千万颗](https://36kr.com/newsflashes/4093358092485125) | 36氪（独家）/财联社 |
 | 2026-11-28 | [上海海思介绍 Hi-OHOS 平台：星闪＋端侧 AI＋超高清音视频融入开源鸿蒙，瞄准百亿量级 IoT 终端轻智能升级](https://www.ithome.com/1/033/928.htm) | IT之家 |
+| 2026-11-27 | [韩媒：韩国政府要求三星开发英伟达 Jetson Thor 竞品机器人芯片，三星态度谨慎](https://www.ithome.com/1/033/619.htm) | MTN/IT之家 |
 
 ### 手机厂商（1 条）
 
@@ -53,18 +64,21 @@
 |------|------|------|
 | 2026-11-30 | [小米宣布开源 4B 多模态模型 Xiaomi-Lens-0：指代分割平均 cIoU 81.4%，是 HyperOS 4「灵感球」的视觉定位底座](https://github.com/xiaomi-research/xiaomi-lens-0) | 智东西/小米官方仓库 |
 
-### 大模型厂商（4 条）
+### 大模型厂商（7 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
+| 2026-12-02 | [谷歌发布 Gemini 4 Live 与 Live Translate：首音频延迟 0.39 秒，70 多种语言实时同传](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) | Google官方博客 |
 | 2026-12-02 | [亚马逊发布开放权重模型 Ergo：主攻智能体与编码，自称比 Kimi K3.1 Pro 快 50%、成本约低 10%](https://www.ithome.com/1/035/434.htm) | IT之家/亚马逊 |
+| 2026-12-01 | [阶跃星辰发布 Step 5 正式版：Artificial Analysis 智能指数升至 40 分，更省 Token 但价格未涨](https://www.ithome.com/1/034/836.htm) | IT之家/开源中国 |
 | 2026-12-01 | [DeepSeek 开源 DeepInfer 昇腾生产级推理代码：已在生产环境承接 V4.1 Flash 真实流量，首字时延 277ms](https://github.com/deepseek-ai/DeepInfer) | 财联社/DeepSeek官方仓库 |
 | 2026-12-01 | [百度开源文心 Unlimited SVG：0.5B 激活参数把图片重绘成可编辑矢量代码，本地可跑](https://www.qbitai.com/2026/12/514133.html) | 量子位/百度文心 |
+| 2026-11-30 | [阿里千问开源 Qwen-Audio-Jev：把音频判断做成统一接口，Base 350 亿 MoE＋Tiny 流式 160ms](https://github.com/QwenLM/Qwen-Audio) | 千问官方仓库/搜狐 |
 | 2026-11-30 | [千问发布全双工实时语音模型 Qwen-Audio-3.1-Live：双流交错架构「边听、边说、边办事」，能接住打断](https://speechhome.com/blogs/algorithm/2127351864457564160) | 千问官方/阿里云 |
 
 ## 科研前沿（10 篇）
 
-- **arXiv 新作跟踪（10 篇，预印本）**：[LogToPersona: New Benchmark and Efficient Persona Predicti…](https://arxiv.org/abs/2611.33510)；[Correct Precedents Induce Policy Violations in On-Device L…](https://arxiv.org/abs/2611.27216)；[Decision models for UAVBench and the viability of edge dep…](https://arxiv.org/abs/2611.28331)；[CarrierKV: An Edge LLM Accelerator with Positional Carrier…](https://arxiv.org/abs/2611.26857)；[LEDGE: An Efficient Simulator for Distributed LLM Serving …](https://arxiv.org/abs/2611.24085)；[Learning through Discernment: when a small language model …](https://arxiv.org/abs/2611.23716)；[TRACK: Tool-Augmented Reasoning over Time Series for Fault…](https://arxiv.org/abs/2611.21178)；[CECAR: Cache & Expert Co-Aware Routing Accelerates On-Devi…](https://arxiv.org/abs/2611.20119)；[LazyWeights: Decode-on-Demand Edge LLMs](https://arxiv.org/abs/2611.17108)；[TQIR: Trellis Quantization with Integer Reconstruction for…](https://arxiv.org/abs/2611.15231)
+- **arXiv 新作跟踪（10 篇，预印本）**：[Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of…](https://arxiv.org/abs/2612.02758)；[Access Control for Agentic AI: From Permissions to Effects](https://arxiv.org/abs/2611.40914)；[Can Small Language Models Be Fine-Tuned to Reliably Reason…](https://arxiv.org/abs/2611.41807)；[Small Models Think Better When They Reflect Polycontextura…](https://arxiv.org/abs/2611.41253)；[Enhancing sLLM Translation for the Construction Domain via…](https://arxiv.org/abs/2611.40458)；[ReCoNav: On-Demand Compensation for Quantized Vision-and-L…](https://arxiv.org/abs/2611.39103)；[Nexus: Empowering Every Device with Safe On-Device AI](https://arxiv.org/abs/2611.36245)；[Efficient domain-adaptation of Whisper on resource constra…](https://arxiv.org/abs/2611.36405)；[Building Fully On-Device GUI Agents with Mobile NPUs](https://arxiv.org/abs/2611.20772)；[Metal Sandbox: Isolated Execution and Command Scheduling f…](https://arxiv.org/abs/2611.17294)
 
 ## 页面板块
 

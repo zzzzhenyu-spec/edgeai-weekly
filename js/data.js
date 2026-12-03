@@ -18,12 +18,84 @@ const WEEKLY_DATA = {
     weekRange: "2026.11.27 — 2026.12.03 · 近 7 天",
     updated: "2026-12-03",
     status: "rolling",
-    editorsNote: "近 7 天聚焦：本地 AI 成为主战场——NVIDIA 在 GTC 华盛顿发布 OpenShell 智能体沙箱与 8 台 DGX Spark 集群方案（本地跑 816B 开源模型）；亚马逊入局开放权重，Ergo 模型直接对标 Kimi K3.1 Pro 的性价比（快 50%、成本低 10%，厂商口径）；百度开源 0.5B 激活的 Unlimited SVG（图片重绘成可编辑矢量，本地可跑）；DeepSeek 开源 DeepInfer 昇腾生产级推理代码，官方数据表同时公开了与竞品的性能差距。具身智能资本与数据双热：智元新融资估值超 600 亿元（国家队在列、腾讯混元谭旭被曝带队加入），优必选 Walker S3 交出量产答卷（2070 TOPS、93% 国产化率），小米开源 Robotics-U1 多视角生成与编辑模型（1 小时示教把未见任务成功率 0%→88.9%，真机数据增广），三星人形定档 CES 2027。语音交互一日双发：千问 Qwen-Audio-3.1-Live 全双工模型与腾讯 Chatterfly 四端助手；AI 耳机开出新品类——Tacit 用无线电波读口型的无声语音头戴耳机融资 9350 万美元，Nothing 预披露 Ear (note) 配套应用 Essential（自动转录、说话人识别、MCP 连接器）。系统层下沉：开源鸿蒙 RoboOH 2.0 具身操作系统、海思 Hi-OHOS。端侧芯片与存储获资本定价：影微创新 C 轮后半年融资超 20 亿、出货破千万颗；三星被曝开发端侧 AI 专用存储 zNAND-O（2028 年出样）。小模型与新终端补位：小米把 4B 多模态模型 Xiaomi-Lens-0 开源，作为 HyperOS 4 灵感球的视觉定位底座；PANDAER×豆小宝把青少年 Pocket AI 终端打到众筹 799 元；高通 1.2 万人调研称近 60% 可穿戴用户要求数据私密。AI 眼镜监管继续收紧（奥地利校园禁令，欧洲第四国）——「录制提示」从卖点变准入门槛。\n近两日新增：Tacit 无声语音头戴耳机、DeepSeek 开源昇腾生产级推理代码、三星 zNAND-O 端侧 AI 存储、小米 Xiaomi-Lens-0 开源、Nothing Essential 应用预披露、高通个人 AI 可穿戴报告、PANDAER×豆小宝 Pocket AI 终端。",
+    editorsNote: "近 7 天聚焦：本地 AI 与机器人「大脑」同场开卷——NVIDIA 在 GTC 华盛顿连发 OpenShell 智能体沙箱、8 台 DGX Spark 集群跑 816B 开源模型，以及开放机器人模型组合（Alpamayo 2 Edge 2B 边缘导航＋GR00T 2 早期访问，富士康、西门子进产线测试）。旗舰模型密集落子：谷歌 Gemini 4 Live 把实时语音首音频延迟压到 0.39 秒、Live Translate 覆盖 70 多种语言（12 月 10 日随眼镜首发）；阶跃 Step 5 正式版 Artificial Analysis 指数升到 40 分、价格未涨；腾讯混元 Hy4 flash 量化权重开源，224B 总参塞进 64GB Mac mini；亚马逊 Ergo 以开放权重对标性价比。终端大件回归：PICO 时隔两年多发布 Space Pro（264g 分体式、15999 元起），Android XR 眼镜 12 月 10 日美韩开售进入倒计时（395 美元起、配套 App 双平台上架），Claude 登上 Apple Watch，奔驰宣布把 Meta AI 眼镜接进车机（2027 年起）。芯片与车载算力动荡：特斯拉被曝取消 AI4.5 车载芯片、评估以 Optimus 用 AI5/AI6 补位；炬芯存算一体端侧 AI 芯片累计出货数百万颗；九识世界模型＋VLA 方案全量上车约万台无人车。监管坐标：腿式机器人相关物项出口管制（公告 63 号，12 月 29 日施行）、奥地利校园智能眼镜禁令。语音与新品类继续：千问全双工、腾讯 Chatterfly、Tacit 无声语音耳机、Nothing Essential、小米 Lens-0 与豆小宝 Pocket AI。\n今日新增：OPPO×阿里深化战略合作（智能终端＋个人智能体、小布已可调用支付宝 200 项服务）、特斯拉取消 AI4.5 车载芯片、Gemini 4 Live、PICO Space Pro、Android XR 眼镜上市倒计时等 14 条。",
 
   },
 
   /* ---------------- 板块一：本周资讯（仅最近一周） ---------------- */
 news: [
+{
+id: "n368", cat: "行业关注事件", source: "阿里云官方/IT之家", date: "2026-12-03",
+      title: "OPPO 与阿里深化战略合作：聚焦「智能终端＋个人智能体」，小布助手已可调用支付宝 200 项服务",
+      summary: "12 月 3 日阿里云官方宣布，OPPO 与阿里巴巴深化战略合作——共同探索下一代「智能终端＋个人智能体」业务形态，合作覆盖千问（Qwen）生态开放与大模型领域。OPPO 小布助手目前已支持调用支付宝 200 项服务能力；新京报、21 世纪经济报道、第一财经、IT 之家多家报道。",
+      detail: "发布：12 月 3 日，阿里云官方公众号，OPPO 与阿里巴巴深化战略合作。\n方向：下一代「智能终端＋个人智能体」业务形态、千问生态开放、大模型领域。\n基础：双方此前已在模型、AI 云、AI 服务生态与企业 AI 提效领域合作；小布助手已接入支付宝 200 项服务能力。\n端侧视角：手机厂与模型厂的战略绑定，正从「旗舰模型上机」走向「个人智能体＋服务生态开放」——千问把支付宝级服务能力开放给终端侧智能体调用，补的是端侧 Agent 落地最难的一块「服务接口」。",
+      tags: ["OPPO", "阿里巴巴", "千问", "个人智能体", "战略合作"],
+      url: "https://www.ithome.com/1/036/223.htm",
+      image: "images/news/n368.jpg",
+      imageCap: "OPPO 与阿里巴巴深化战略合作（图源：IT 之家）",
+      highlight: true
+    },
+
+{
+id: "n369", cat: "芯片厂商", source: "The Information/IT之家", date: "2026-12-03",
+      title: "The Information：特斯拉取消 AI4.5 车载 AI 芯片，评估以 Optimus 用 AI5/AI6 芯片补位",
+      summary: "12 月 3 日 The Information 报道（IT 之家等转载，未经特斯拉官宣）：马斯克因 AI4.5 开发中的内存带宽瓶颈终止该项目——约十天前他曾在 X 表示因内存价格高企计划把内存从 32GB 缩至 24GB，但调整未能解决技术障碍。下一步评估原本面向 Optimus 机器人与数据中心设计的 AI5/AI6 芯片能否适配汽车平台；车载计算机升级暂失下一步方向，短期内继续依赖现有 AI4，FSD 迭代节奏承压。",
+      detail: "消息源：The Information（引述知情人士），IT 之家 12 月 3 日转载，多家媒体跟进。\n取消原因：AI4.5 开发遇内存带宽瓶颈；马斯克此前拟将内存 32GB 缩至 24GB 未解。\n补位方向：评估 AI5/AI6（原设计对象为 Optimus 人形机器人与数据中心）的车用适配，车规安全要求更严苛或需额外保障措施。\n影响：车载计算机升级断层，AI4 继续扛旗，FSD 功能迭代与承诺的不确定性上升。\n端侧视角：车端推理芯片路线动荡期——旗舰车载算力迭代断档，给舱驾一体的国产芯片与端侧推理优化方案留出窗口期。",
+      tags: ["特斯拉", "车载AI芯片", "AI4.5", "The Information", "FSD"],
+      url: "https://www.ithome.com/1/036/099.htm",
+      image: "images/news/n369.jpg",
+      imageCap: "特斯拉车载 AI 芯片路线调整（图源：IT 之家）",
+      highlight: false
+    },
+
+{
+id: "n370", cat: "AI硬件", source: "澎湃新闻/VR陀螺", date: "2026-12-02",
+      title: "字节 PICO 时隔两年多发布旗舰 MR 头显 Space Pro：头显 264g 分体式设计，15999 元起",
+      summary: "12 月 2 日 PICO 正式发布新一代旗舰 MR 分体式空间计算设备 Space Pro（澎湃/财联社/36氪/VR陀螺多源）：头显仅重 264 克、搭配独立计算盒；16GB 内存，第三代 Oryon 8 核 CPU 与 Adreno 840 GPU。定价：16GB+256GB 版 15999 元（首销价 13499 元）、512GB 版 17499 元（首销价 14999 元）；内置字节两大 AI 模型；由千余人团队历时四年打造，是 PICO 迄今最贵产品。",
+      detail: "发布：12 月 2 日，多源确认（澎湃新闻、财联社、36氪、VR陀螺）。\n形态：分体式——264g 头显＋独立计算盒；16GB 内存、第三代 Oryon 8 核 CPU、Adreno 840 GPU。\n定价：16GB+256GB 15999 元、512GB 17499 元；首销前五日每天限量 1000 台享 13499/14999 元首销价并赠 888 元配件礼包。\n背景：千余人团队四年打造，沉寂两年多后回归，定价为上一代三倍以上，面向高端 MR 市场。\n端侧视角：分体式把算力移入计算盒、头显端做轻，是 MR 旗舰的「端侧减负」路线；15999 元定价指向专业与开发者市场而非大众普及，与 Meta Quest 的消费级路线错位竞争。",
+      tags: ["PICO", "字节跳动", "MR头显", "空间计算", "Space Pro"],
+      url: "https://www.thepaper.cn/newsDetail_forward_34613538",
+      image: "images/news/n370.jpg",
+      imageCap: "PICO Space Pro（图源：VR陀螺）",
+      highlight: true
+    },
+
+{
+id: "n371", cat: "大模型厂商", source: "Google官方博客", date: "2026-12-02",
+      title: "谷歌发布 Gemini 4 Live 与 Live Translate：首音频延迟 0.39 秒，70 多种语言实时同传",
+      summary: "Google 官方博客 12 月 2 日：实时语音模型 Gemini 4 Live 首音频延迟降至 0.39 秒（较 Gemini 3.8 Live 快 3 倍以上），Tau Voice v2 评测得分 79.6%（此前 65.1%），支持可调 thinking levels 处理多步推理任务；Gemini 4 Live Translate 支持 70 多种语言实时翻译，初始翻译等待从 3 秒多降至 2 秒内并带自动回声消除。即日登陆 Gemini App 与翻译 App（全球）、Google Meet；API 与 AI Studio 开放预览；12 月 10 日随三星/谷歌智能眼镜在美国与韩国首发落地。",
+      detail: "发布：12 月 2 日，Google 官方博客。\nLive：首音频延迟 0.39 秒；Tau Voice v2 得分 79.6%（上代 65.1%）；2000 多种预设语音；自定义声音复制（限 API Tier 3 项目）；主动视频与实时视觉回应。\nTranslate：70 多种语言；初始等待 2 秒内（此前 3 秒多）；自动回声消除。\n渠道：Gemini App、Search Live（数周内全球）、翻译 App（Android/iOS）、Google Meet、Antigravity、AI Studio 与 Gemini Live API（预览）；企业版 API 即将推出；全部音频带 SynthID 水印。\n端侧视角：旗舰实时模型的落地终端清单里，智能眼镜与手机并列第一梯队——12 月 10 日眼镜首发（美韩）是「云端实时模型＋近端硬件」组合的第一次大规模消费级验证；模型本体为云端交付，端的价值在麦克风链路与低延迟交互。",
+      tags: ["谷歌", "Gemini 4 Live", "实时语音", "实时翻译", "智能眼镜"],
+      url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      image: "images/news/n371.jpg",
+      imageCap: "Gemini 4 Live 与 Live Translate（图源：Google 官方博客）",
+      highlight: true
+    },
+
+{
+id: "n372", cat: "AI硬件", source: "NVIDIA Newsroom/IT之家", date: "2026-12-02",
+      title: "NVIDIA 在 GTC 发布开放机器人模型组合：Alpamayo 2 Edge 2B 边缘导航，GR00T 2 早期访问即将开放",
+      summary: "NVIDIA Newsroom（GTC Washington 12 月 1—3 日会场发布）：Alpamayo 2 Edge——20 亿参数开放边缘模型，把自主移动能力从乘用车扩展到工业车辆、人形机器人、移动机器人与四足机器人，机器人专用版本于 12 月 1 日当周发布、支持室内外导航；通用人形机器人基础模型 GR00T 2 早期访问即将开放（此前 CoRL 发布口径：观看 5 次演示任务成功率约 95%）。富士康将把 GR00T 2 用于服务器制造自动化，西门子正在评估测试，卡特彼勒基于 Alpamayo 2 Edge 构建自主工程设备能力。",
+      detail: "场合：GTC Washington D.C.（12 月 1—3 日），NVIDIA Newsroom 发布开放企业/产业模型组合。\nAlpamayo 2 Edge：2B 参数开放边缘模型；自主导航（感知环境、绕障规划路径）；从乘用车扩展到工业车辆/人形/移动/四足机器人；机器人专用版 12 月 1 日当周发布，支持室内外。\nGR00T 2：通用人形基础模型；CoRL 11 月 9 日首发口径——零示范 50 项任务中 40 项至少成功一次、每任务 1 次示范平均成功率 71%、5 次示范约 95%；本次宣布早期访问即将开放。\n落地：富士康（服务器制造自动化）、西门子（工业场景评估测试）、卡特彼勒（自主工程设备）；同场另有通过 TÜV 安全认证的 IGX Thor 机器人芯片消息。\n端侧视角：机器人「大脑」的开放权重＋边缘化（2B 导航模型）——把智驾级自主移动栈下放到四足与人形本体，是端侧 AI 在手机、PC 之后的第三条增长曲线。",
+      tags: ["NVIDIA", "GR00T 2", "Alpamayo 2 Edge", "人形机器人", "GTC"],
+      url: "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      image: "images/news/n372.jpg",
+      imageCap: "NVIDIA 开放模型组合（图源：NVIDIA Newsroom）",
+      highlight: false
+    },
+
+{
+id: "n373", cat: "端侧Agent", source: "36氪/网易科技", date: "2026-12-02",
+      title: "Claude 正式登陆 Apple Watch：抬手即可双向语音对话，需 watchOS 26 及以上",
+      summary: "Anthropic 12 月 2 日宣布 Claude 登陆 Apple Watch（36氪/网易/智东西多源）：直接在手表上开口提问、收听回答，无需打字；可继续最近聊天或发起新语音对话；设置支持切换模型、选择语音/语言、调整语速。系统要求 watchOS 26 及以上，通过 iPhone 版 Claude 应用更新附带安装；据报道上线约一周后将追加 Voice Calling 实时语音通话。",
+      detail: "发布：12 月 2 日，Anthropic 宣布，36氪、网易科技、智东西等当日报道。\n功能：双向语音对话（抬手提问、收听回答）；延续既有对话或新起语音；模型/语音/语言/语速可切换。\n门槛：watchOS 26+；经 iPhone 端 Claude 应用附带安装；Voice Calling 实时语音约一周后跟进（媒体报道口径）。\n端侧视角：AI 助手「上表」潮——手表形态拼的是麦克风链路、延迟与功耗预算，推理仍在云端，「端」在这里是入口与传感器而非算力；对 Apple Watch 生态，第三方大模型原生入驻补上了 Siri AI 之外的另一个常驻选项。",
+      tags: ["Claude", "Anthropic", "Apple Watch", "语音助手", "watchOS"],
+      url: "https://www.163.com/dy/article/LD4THVKG051191D6.html",
+      image: "images/news/n373.jpg",
+      imageCap: "Claude 登陆 Apple Watch（图源：网易科技）",
+      highlight: false
+    },
+
 {
 id: "n358", cat: "大模型厂商", source: "IT之家/亚马逊", date: "2026-12-02",
       title: "亚马逊发布开放权重模型 Ergo：主攻智能体与编码，自称比 Kimi K3.1 Pro 快 50%、成本约低 10%",
@@ -45,6 +117,66 @@ id: "n359", cat: "AI硬件", source: "IT之家/小米机器人", date: "2026-12-
       url: "https://www.ithome.com/1/035/837.htm",
       image: "images/news/n359.jpg",
       imageCap: "Xiaomi-Robotics-U1 编辑效果（图源：IT之家/小米）",
+      highlight: false
+    },
+
+{
+id: "n374", cat: "大模型厂商", source: "IT之家/开源中国", date: "2026-12-01",
+      title: "阶跃星辰发布 Step 5 正式版：Artificial Analysis 智能指数升至 40 分，更省 Token 但价格未涨",
+      summary: "12 月 1 日阶跃星辰正式发布新一代旗舰基座模型 Step 5 并即日在阶跃开放平台、阿里云百炼、OpenRouter 上架（IT 之家/开源中国/搜狐多源）：稀疏 MoE 架构总参数约 600B、每 token 激活约 27B，面向 Agentic Work（AI 编程、软件工程与知识工作）；第三方 Artificial Analysis 综合智能指数升至 40 分，较 9 月发布的 Preview 版明显提升；推理消耗 token 更少、单任务成本更低，价格未上涨。此前该模型曾以「HungerG」代号匿名上线实测收集开发者反馈。",
+      detail: "发布：12 月 1 日，阶跃星辰；即日上架阶跃开放平台、阿里云百炼、OpenRouter。\n架构：稀疏 MoE，总参约 600B、激活约 27B；定位 Agentic Work——AI 编程、软件工程、专业知识工作。\n评测：Artificial Analysis 综合智能指数 40 分（Preview 为 9 月发布）；推理 token 消耗下降带来单任务成本降低，价格未涨。\n沿革：Preview 版 10 月中发布；早期版本曾以「HungerG」代号与 Qoder、OpenCode 合作匿名上线实测，B 站实测视频证实 HungerG 即 Step 5 预览版。\n端侧视角：600B 旗舰为云端口径，按重要云端资讯例外收录；「更少 token 完成同一任务」的成本曲线下移，直接利好端云混合架构里「重活上云」一端的性价比；阶跃在终端侧的下一个看点是正式版之后的轻量化与上机动作。",
+      tags: ["阶跃星辰", "Step 5", "旗舰模型", "MoE", "智能体"],
+      url: "https://www.ithome.com/1/034/836.htm",
+      image: "images/news/n374.jpg",
+      imageCap: "阶跃星辰 Step 5（图源：IT 之家）",
+      highlight: false
+    },
+
+{
+id: "n375", cat: "AI硬件", source: "量子位/新浪财经", date: "2026-12-01",
+      title: "九识智能世界模型＋VLA 方案全量上车：约万台无人车软件升级，安全接管相关指标优化约 40%",
+      summary: "12 月 1 日九识智能宣布高阶防御驾驶方案全量上车（量子位/新浪财经/搜狐多源）：覆盖所有已售、已租及搭载九识智驾套件的车辆（约万台无人配送车），通过软件与云端服务升级实现、无需更换硬件或增加传感器；依托 APEX 基座世界模型＋VLA＋因果推理协同，重点提升对「鬼探头」、视野遮挡等长尾风险场景的认知与处置，同类型场景验证中安全接管相关指标优化约 40%；城市车队超 5000 台、覆盖 50 城。",
+      detail: "发布：12 月 1 日，九识智能；量子位、新浪财经、搜狐、汽车之家等报道。\n方案：APEX 基座世界模型＋VLA（视觉-语言-动作）＋因果推理协同；面向「鬼探头」等长尾场景的防御驾驶；双 Orin 计算平台算力仍有余量，纯软件与云端服务升级。\n规模：约万台无人车全量覆盖；城市车队超 5000 台、覆盖 50 城。\n数据：真实数据与仿真数据比约 10:1，目标逐步到 1:1、未来以仿真为主。\n端侧视角：L4 落地的现实路径——不换硬件、靠模型升级榨干存量算力；世界模型＋VLA 让存量车队「越开越安全」，是软件定义安全在无人配送上的规模化样本。",
+      tags: ["九识智能", "世界模型", "VLA", "无人配送车", "L4"],
+      url: "https://www.qbitai.com/2026/12/514312.html",
+      image: "images/news/n375.jpg",
+      imageCap: "九识无人配送车队（图源：量子位）",
+      highlight: false
+    },
+
+{
+id: "n376", cat: "芯片厂商", source: "EET电子工程专辑/IT时代网", date: "2026-12-01",
+      title: "炬芯科技：存算一体端侧 AI 芯片累计出货数百万颗，2026 上半年此类芯片营收占比超 25%",
+      summary: "12 月 1 日 EET 电子工程专辑报道：炬芯科技（688049.SH）基于模数混合 SRAM 存内计算（MMSCIM）技术的 CPU＋DSP＋AI NPU 三核异构端侧 AI 芯片累计出货量已达数百万颗；ATS323X、ATS286X、ATS362X 三大系列面向私有无线音频、蓝牙 AI 音频等应用（无线麦克风、游戏耳机、蓝牙音箱、家庭影院等）；据品途补充口径，搭载存算一体 NPU 的芯片 2026 上半年营收占比超 25%；第二代存内计算芯片预计明年实现多品牌、多品类落地。",
+      detail: "口径：12 月 1 日 EET 电子工程专辑、IT 时代网、腾讯新闻等报道。\n架构：模数混合 SRAM 存内计算（MMSCIM）＋CPU＋DSP＋AI NPU 三核异构。\n系列与应用：ATS323X（私有无线音频）、ATS286X（蓝牙 AI 音频）、ATS362X——覆盖无线麦克风、游戏耳机、蓝牙/派对音箱、家庭影院等低功耗音频与穿戴场景。\n进展：累计出货数百万颗；2026 上半年存算一体 NPU 芯片营收占比超 25%（品途口径）；ATS3231 获 2026 强芯 TOP100 架构创新奖；第二代存内计算芯片明年多品牌落地。\n端侧视角：存内计算从论文指标走到「数百万颗」真实出货——低功耗音频与穿戴场景先行兑现，是端侧推理能效路线上已商业化的国产样本；下一步看 NPU 占比能否从音频类外溢到视觉与 Agent 场景。",
+      tags: ["炬芯科技", "存算一体", "端侧AI芯片", "MMSCIM", "出货量"],
+      url: "https://www.itsdw.cn/news/55667.html",
+      image: "images/news/n376.jpg",
+      imageCap: "炬芯存算一体端侧 AI 芯片（图源：IT 时代网）",
+      highlight: false
+    },
+
+{
+id: "n377", cat: "AI硬件", source: "Google官方博客/IT之家", date: "2026-12-01",
+      title: "Android XR 智能眼镜上市倒计时：谷歌配套 App 上架，12 月 10 日美韩开售 395 美元起",
+      summary: "12 月 1 日谷歌上架 Android XR 智能眼镜配套应用（支持安卓与 iOS，并披露将支持 Pixel Watch 与 Fitbit Air 手势操控）。三星/谷歌智能眼镜 12 月 10 日在美国与韩国开售：Gentle Monster 系列 6 款 449 美元起、Warby Parker 系列 3 款 395 美元起（11 月 12 日官宣定价），预订已开启；镜框约 41 克、续航最长 9 小时（充电盒可再充 7 次）、1200 万像素超广角相机，内置 Gemini 支持实时翻译与导航。",
+      detail: "节点：配套 App 12 月 1 日上架（谷歌应用商店，支持 Android 与 iOS）；眼镜 12 月 10 日美韩开售，预订已开启（官宣定价为 11 月 12 日口径）。\n产品：Gentle Monster 系列 6 款 449 美元起、Warby Parker 系列 3 款（Alden/Reid/Wren）395 美元起；约 41g 镜框；续航最长 9 小时＋充电盒 7 次；1200 万像素超广角相机；Gemini 实时翻译（70 多种语言）、导航、Guided Vision。\n操控：支持 Pixel Watch 与 Fitbit Air 手势操控，替代专用腕部控制器。\n端侧视角：Android XR 阵营的首个量产检验点——谷歌把手机 OS 的生态打法复制到眼镜，配套 App 双平台（含 iOS）上架是入口卡位；12 月 10 日后看真实销量与开发者生态跟进，首批开发者机型 XREAL Project Aura 同期在路上。",
+      tags: ["Android XR", "三星", "谷歌", "智能眼镜", "Gentle Monster"],
+      url: "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order",
+      image: "images/news/n377.jpg",
+      imageCap: "谷歌智能眼镜系列（图源：Google 官方博客）",
+      highlight: false
+    },
+
+{
+id: "n378", cat: "AI硬件", source: "奔驰官方/IT之家", date: "2026-12-01",
+      title: "奔驰×Meta 达成合作：AI 眼镜首次深度接入车机，导航/通话/语音助手 2027 年起上车",
+      summary: "12 月 1 日双方官宣（奔驰官方新闻稿/IT之家/凤凰科技，多源确认）：梅赛德斯-奔驰成为首个把 Meta AI 眼镜直接整合进车辆软件的车企——导航提示、电话通话、短信与奔驰 AI 助手回应直接经眼镜播放；音乐、广播等媒体内容仍走车内音响；通话中可在眼镜与车载音频系统间无缝切换。适用于搭载 MB.OS 的车型，2027 年初起陆续开通。",
+      detail: "官宣：12 月 1 日，奔驰官方新闻稿；IT之家、凤凰科技、Motor1 等当日报道。\n分工：眼镜端——导航提示、电话、短信、奔驰 AI 助手回应；车内音响——音乐/广播等媒体；两者可灵活切换，通话不中断媒体播放。\n门槛：搭载 MB.OS 车型；2027 年初起陆续开通。\n端侧视角：AI 眼镜的落地场景从骑行、运动扩展到座舱——眼镜成为车内交互入口、与车载音响分工协作，是生态卡位而非算力故事；对国内座舱生态（鸿蒙座舱等）是可对照的接口范式。",
+      tags: ["奔驰", "Meta", "AI眼镜", "MB.OS", "车机互联"],
+      url: "https://media.mbusa.com/news/mercedes-benz-and-meta-announce-strategic-collaboration-to-integrate-ai-glasses-into-the-in-car-experience",
+      image: "images/news/n378.jpg",
+      imageCap: "奔驰与 Meta 宣布合作（图源：梅赛德斯-奔驰官方）",
       highlight: false
     },
 
@@ -105,6 +237,30 @@ id: "n356", cat: "大模型厂商", source: "量子位/百度文心", date: "202
       url: "https://www.qbitai.com/2026/12/514133.html",
       image: "images/news/n356.jpg",
       imageCap: "Unlimited SVG 图片重绘效果（图源：量子位）",
+      highlight: false
+    },
+
+{
+id: "n379", cat: "大模型厂商", source: "千问官方仓库/搜狐", date: "2026-11-30",
+      title: "阿里千问开源 Qwen-Audio-Jev：把音频判断做成统一接口，Base 350 亿 MoE＋Tiny 流式 160ms",
+      summary: "11 月 30 日阿里千问语音团队开源 Qwen-Audio-Jev——音频决策模型，无需转写或解析文本，一次前向推理直接输出判断结果（类别、概率或评分）：Base 版基于混合专家架构、总参数约 350 亿；Tiny 版可按 160 毫秒音频步长更新流式判断。模型在 Qwen-3.1-ASR-Flash-Next 基础上增加专用 Jev 决策头，统一 CHOICE/NOUL/SCORE 任务形式；Base 与 Tiny 双版权重及配套推理代码开源。",
+      detail: "开源：11 月 30 日，QwenLM/Qwen-Audio 仓库；搜狐、OpenAI-Hub 等报道。\n原理：生成式 Audio LLM 改造为 Question-conditioned 判别模型——Qwen-3.1-ASR-Flash-Next 底座＋Jev 决策头；统一 CHOICE（类别）/NOUL（非上述）/SCORE（评分）任务形式，一次前向出结果。\n版本：Base 版 MoE 总参约 350 亿；Tiny 版 160ms 音频步长流式更新判断。\n命名：Jev 源自拉丁语 judicāre（判断）。\n端侧视角：把「听」从「转写再理解」的管线压缩成端到端判别接口——Tiny 的 160ms 流式步长面向实时端侧场景（语音质检、驾驶监测、可穿戴唤醒一类），是音频侧生态级开源的关键拼图。",
+      tags: ["千问", "Qwen-Audio-Jev", "音频模型", "开源", "流式推理"],
+      url: "https://github.com/QwenLM/Qwen-Audio",
+      image: "images/news/n379.jpg",
+      imageCap: "Qwen-Audio-Jev（图源：QwenLM GitHub）",
+      highlight: false
+    },
+
+{
+id: "n383", cat: "行业关注事件", source: "商务部公告/金杜解读", date: "2026-11-30",
+      title: "商务部、海关总署对部分腿式机器人相关物项实施出口管制：公告 2026 年第 63 号，12 月 29 日起施行",
+      summary: "11 月 30 日《商务部 海关总署公告 2026 年第 63 号》发布：对部分腿式机器人及一体化关节、专用软件和技术实施出口管制，自 2026 年 12 月 29 日起正式施行，《两用物项出口管制清单》同步更新。出口相关物项须向商务部申请出口许可；官方口径称相关物项军民两用属性明显、管制精准划定红线，民用轻型产品不受影响。宇树科技等厂商回应称影响有限。",
+      detail: "公告：《商务部 海关总署公告 2026 年第 63 号》，11 月 30 日发布、12 月 29 日施行。\n范围：部分腿式机器人及一体化关节、专用软件和技术。\n程序：出口需向商务部申请许可；对填报信息完整性存疑的海关依法质疑，质疑期间不予放行。\n解读：金杜律所等称军民两用属性明显、红线精准，民用轻型产品不受影响；财联社、IT 之家等报道。\n市场：宇树科技盘中跌超 8%（境外收入占比超四成），宇树、优必选回应称影响有限、正在评估。\n端侧视角：具身硬件成为出口管制标的——继算力芯片之后，「关节与运动能力」进入两用物项清单；对国产腿式机器人厂商，海外收入结构与合规成本进入重估期，供应链本地化叙事反而强化。",
+      tags: ["出口管制", "腿式机器人", "商务部", "两用物项", "宇树"],
+      url: "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+      image: "images/news/n383.jpg",
+      imageCap: "腿式机器人出口管制公告（图源：IT 之家）",
       highlight: false
     },
 
@@ -265,6 +421,18 @@ id: "n343", cat: "芯片厂商", source: "IT之家", date: "2026-11-28",
     },
 
 {
+id: "n380", cat: "芯片厂商", source: "MTN/IT之家", date: "2026-11-27",
+      title: "韩媒：韩国政府要求三星开发英伟达 Jetson Thor 竞品机器人芯片，三星态度谨慎",
+      summary: "11 月 27 日韩国媒体 MTN 报道（IT 之家/凤凰科技/DIGITIMES/韩民族日报多源转引）：韩国政府今年 10 月向三星电子提出要求，希望其开发一款在机器人算力芯片领域可与英伟达 Jetson Thor 竞争的产品，作为机器人国产化国家战略的一部分。三星态度谨慎：国内机器人市场需求有限、需面向全球市场才能盈利；SoC 开发投资规模大、回报周期不确定；与英伟达的软件生态竞争难度高。背景：三星自家人形机器人计划明年下半年进厂试用，其「大脑」搭载的恰是 Jetson Thor。",
+      detail: "报道：11 月 27 日 MTN（韩国），IT之家、凤凰科技、DIGITIMES、韩民族日报转引。\n诉求：韩国政府 10 月向三星提出开发 Jetson Thor 竞品，属机器人国产化国家战略。\n三星顾虑：韩国国内机器人市场有限需面向全球；SoC 投资大、回报周期不确定；英伟达生态（软件与开发者社区）壁垒高。\n背景：三星人形机器人明年下半年进厂试用，「大脑」为英伟达 Jetson Thor——国产替代迫切性由此凸显。\n端侧视角：机器人「大脑」芯片正成为国家产业政策标的——Jetson Thor 的事实垄断催生政府级替代议程，与国内具身芯片潮同构；三星的谨慎说明单国市场撑不起一颗机器人 SoC，全球出货与生态兼容才是胜负手。",
+      tags: ["三星", "韩国", "Jetson Thor", "机器人芯片", "国产化"],
+      url: "https://www.ithome.com/1/033/619.htm",
+      image: "images/news/n380.jpg",
+      imageCap: "三星电子（图源：IT 之家）",
+      highlight: false
+    },
+
+{
 id: "n339", cat: "端侧Agent", source: "IT之家/雷峰网", date: "2026-11-27",
       title: "支付宝车载助手 3.0 发布：语音点外卖、付充电费，声纹核身支付上车，80 多个品牌定点合作",
       summary: "蚂蚁在广州车展期间的发布会上推出支付宝车载助手 3.0：语音即可在车内点外卖、付充电费、付高速费，一句「确认支付」完成，无需掏手机；上线声纹核身支付——用户授权后以语音完成车主身份核验与支付确认，配套蚂蚁 APASS 可信授权体系对服务账号与授权凭证独立加密，车主可随时查看、调整或撤销授权。官方口径：已与 80 多个汽车品牌达成定点合作，比亚迪、理想、奇瑞、神行者、东风奕派、东风风神、深蓝、北汽极狐等已量产交付，极氪等品牌将在车展后启动 OTA。",
@@ -314,104 +482,104 @@ id: "n346", cat: "AI硬件", source: "科创板日报/什么值得买", date: "2
   ],
 papers: [
     {
-      id: "p17", group: "recent", cat: "端侧智能体", date: "2026-11-24",
-      title: "LogToPersona: New Benchmark and Efficient Persona Prediction through Semantic Log Filtering",
-      authors: "Ahmed Alajrami, Ondrej Bohdal, Seokwoo Song 等",
-      venue: "arXiv:2611.33510", level: "预印本",
-      summary: "个性化生成式 AI 与智能体需要了解用户画像，但这类信息难以获取且随时间变化——本文研究从单日移动端活动日志推断画像属性：发布 1600 对「画像-日志」合成基准，并面向端侧推理优化语义日志过滤，让「手机自己读懂你是谁」在设备上低成本完成。",
-      detail: "任务：单日移动活动日志→画像属性推断。\n基准：1600 对合成画像-日志数据（该任务此前无公开基准）。\n目标：端侧推理（语义日志过滤压成本）。\n端侧视角：个人智能体（小豆/千问Go 同周开打）的核心资产是记忆与画像——谁在端侧低成本维护「用户理解」，谁的个人助理才真正贴心；画像推断放端上跑也是隐私的必然要求。",
-      tags: ["用户画像", "端侧个性化", "活动日志", "基准"],
-      url: "https://arxiv.org/abs/2611.33510"
+      id: "p28", group: "recent", cat: "能效与评测", date: "2026-12-01",
+      title: "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+      authors: "Samreen Anjum, Muhammad Saad, Ibrahim AbuAlhaol 等",
+      venue: "arXiv:2612.02758", level: "预印本",
+      summary: "小语言模型是端侧计算机操作智能体（CUA）的天然组件——数据留在本地、离线可用、没有按 token 计费的云成本。但在数据中心 GPU 上测的过/不过榜单，说明不了智能体在客户端硬件上「真能跑」。本文用遥测框架在两档硬件（从 H100 服务器到工作站 PC）上刻画 UI-TARS 系列 CUA 在 OSWorld 上的表现，逐记录每步延迟、token 增长、显存构成与 GPU 利用率，找出三类瓶颈。",
+      detail: "对象：UI-TARS CUA 家族，OSWorld 基准。\n硬件：H100 服务器与工作站 PC 两档。\n遥测：逐步延迟、token 增长、VRAM 构成、GPU 利用率。\n发现：长上下文服务引擎下暴露三类瓶颈（非权重开销为摘要明确给出的第一类）。\n端侧视角：「榜单分到实机可用」的鸿沟再次被量化——这次对象是 GUI 智能体本身；随手机厂商个人智能体密集上线，遥测式评测（延迟/显存/利用率）应成为端侧 Agent 的验收标准而非榜单分。",
+      tags: ["端侧智能体", "实机评测", "遥测", "GUI智能体"],
+      url: "https://arxiv.org/abs/2612.02758"
     },
     {
-      id: "p18", group: "recent", cat: "端侧智能体", date: "2026-11-20",
-      title: "Correct Precedents Induce Policy Violations in On-Device LLM Agents",
-      authors: "Chong Tian, Yu Wang, Steve Liu 等",
-      venue: "arXiv:2611.27216", level: "预印本",
-      summary: "端云协作智能体里，端侧小模型常在隐私数据上做「不可逆操作前的最后一道检查」——本文首次识别一类新失败模式：智能体会被自己本会话内的正确决策带偏。正确放行一件限制已解除的物品后，它更容易放行下一件仍受限的物品——正确先例诱导策略违规，且越「用得顺」越危险。",
-      detail: "场景：云端大模型+端侧小智能体协作，端侧代理对私有数据执行操作。\n发现：正确决策形成错误先例——放行过合法项后，对仍受限项的违规率上升。\n意义：首次识别该失败模式，为端侧智能体的安全评测补上一类新断言。\n端侧视角：端侧智能体的安全叙事一直防「外部攻击」，这篇指向「自我诱导」——正确经验也会累积成偏见；随个人智能体本周密集上线，这类会话内策略漂移的评测将成刚需。",
-      tags: ["端侧智能体", "安全", "策略违规", "端云协作"],
-      url: "https://arxiv.org/abs/2611.27216"
+      id: "p29", group: "recent", cat: "安全与隐私", date: "2026-11-30",
+      title: "Access Control for Agentic AI: From Permissions to Effects",
+      authors: "Feng Wei, Guojun Xiong",
+      venue: "arXiv:2611.40914", level: "预印本",
+      summary: "AI 智能体不只是「请求权限」，它在「选择请求什么」——决定需要哪些访问、披露与外部效应的是智能体的计划而非用户，且计划随任务展开不断修订。六十年访问控制设计（访问矩阵、RBAC、ABAC、使用控制、零信任）都预设受保护请求集合由可信代码固定——智能体打破了这个前提。本文梳理该领域谱系，识别出智能体撕开授权语法的七道裂缝（自拟可执行意图等）。",
+      detail: "命题：授权对象从「固定代码」变成「会自己改计划的智能体」。\n谱系：访问矩阵→RBAC/ABAC/使用控制/零信任，均预设请求集合固定。\n贡献：识别七道裂缝（self-authored execution 等沿授权语法展开）。\n端侧视角：与 OpenShell 智能体沙箱运行时同题——当个人智能体获得跨应用执行权，「按效果而非按权限授权」会成为端侧 Agent 安全设计的新语法；这篇给出了理论框架层的第一张地图。",
+      tags: ["智能体安全", "访问控制", "授权", "零信任"],
+      url: "https://arxiv.org/abs/2611.40914"
     },
     {
-      id: "p19", group: "recent", cat: "能效与评测", date: "2026-11-20",
-      title: "Decision models for UAVBench and the viability of edge deployment",
-      authors: "Matthew Michelson, Goran Muric, Adrien Bibal 等",
-      venue: "arXiv:2611.28331", level: "预印本",
-      summary: "小语言模型常被提议用于无人机机载推理，但基准分数高不等于「真能在边缘计算机上跑、且跑得有用」——本文用无人机决策基准 UAVBench 回答三个问题：小型结构化决策模型是否胜任、普通本地机器（一台 Mac）能否筛选候选、以及在真实边缘硬件上的可用性——为「榜单 vs 实机」的鸿沟给出方法论。",
-      detail: "问题：基准分数≠边缘实机可用性。\n方法：UAVBench 决策任务×三问（模型胜任性/本地机器筛选/边缘实机可用性）。\n端侧视角：「榜单分数到端侧落地」之间的工程翻译层长期缺位——这篇把「能不能跑」本身当成研究对象，与迈特芯 5W 跑 8B、DFly2 加速比同一命题：端侧的度量衡是吞吐/时延/功耗，不是榜单分。",
-      tags: ["无人机", "边缘部署", "实机评测", "决策模型"],
-      url: "https://arxiv.org/abs/2611.28331"
+      id: "p30", group: "recent", cat: "推理与系统", date: "2026-11-30",
+      title: "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
+      authors: "Dimitrios Andreakis, Robert E. Blackwell, Anthony G. Cohn 等",
+      venue: "arXiv:2611.41807", level: "预印本",
+      summary: "此前研究发现小语言模型在 cardinal direction（方位基点）推理上准确率显著低于大模型——这直接阻碍在资源受限边缘设备上部署空间感知智能体（实时具身机器人、本地导航代理）。本文用 11 部分受控消融实验研究小模型能否经微调可靠掌握方位推理，给出「可训到什么程度」的系统性答案。",
+      detail: "问题：SLM 方位推理能力差距阻碍边缘端空间智能体部署。\n方法：11 部分受控诊断消融，微调前后对照。\n场景：实时具身机器人、本地导航代理。\n端侧视角：空间推理是导航类端侧 Agent 的地基能力——模型可以小，但「左右东西」错一步任务就失败；把这类基础能力做成可微调、可诊断的清单，是端侧小模型工程化的必要一步。",
+      tags: ["小语言模型", "空间推理", "微调", "导航智能体"],
+      url: "https://arxiv.org/abs/2611.41807"
     },
     {
-      id: "p20", group: "recent", cat: "推理与系统", date: "2026-11-19",
-      title: "CarrierKV: An Edge LLM Accelerator with Positional Carrier Decomposition for Low-Bit KV Cache",
-      authors: "Junyi Luo, Xinting Jiang, Ruichen Qi 等",
-      venue: "arXiv:2611.26857", level: "预印本",
-      summary: "边缘设备长上下文解码受 DRAM 带宽限制——每生成一个 token 都要读整个增长中的 KV 缓存。4-bit 块缩放格式（如 NVFP4）降低流量但伤精度：Qwen3-4B 的 32K RULER 从 92.6 掉到 79.4，Hadamard 旋转进一步掉到 57.7。CarrierKV 观察到 key 能量大多集中在一个「位置载波」向量上，据此做位置载波分解，在低比特 KV 缓存上同时保住精度与带宽。",
-      detail: "瓶颈：长上下文解码=每 token 全量读 KV 缓存，DRAM 带宽是墙。\n观察：key 能量集中于 per-head 的位置载波向量。\n方案：位置载波分解——载波与内容分离处理，低比特 KV 保精度。\n端侧视角：KV 缓存是端侧长上下文的命门（内存+带宽双卡）——与 DFly2 的「零额外 KV 显存」、CECAR 的缓存感知路由同向：2026 年端侧推理的主战场已从权重压缩转向 KV 栈。",
-      tags: ["KV缓存", "低比特", "边缘加速", "长上下文"],
-      url: "https://arxiv.org/abs/2611.26857"
+      id: "p31", group: "recent", cat: "推理与系统", date: "2026-11-30",
+      title: "Small Models Think Better When They Reflect Polycontexturally",
+      authors: "Habiba Sarhan, Simon Hegelich, Morteza Shahrezaye 等",
+      venue: "arXiv:2611.41253", level: "预印本",
+      summary: "在单一估值框架内加长思维链或增加投票数，测试时计算已现边际递减——更长的链会漂移、会用更高置信度重述前提。本文换了一个变量：跨不可化约立场的反思结构。提出面向小语言模型的两层架构——反思引擎把输入递归拆分为三种视角（客观/主观/概念）及其两两分歧边界，再把最外层叶节点整合为一份摘要；路由器让语言模型逐条判断。",
+      detail: "动机：单一框架内加测试时计算边际递减，长链漂移。\n架构：两层——反思引擎（三视角递归拆分＋分歧边界＋叶节点整合）＋路由器逐条裁决。\n对象：小语言模型。\n端侧视角：端侧小模型拼不起参数量，就得拼「思考的结构」——这条路线不依赖超长思维链的算力堆叠，把反思拆成可路由的小步，天然适合在受限设备上以可控成本换取推理质量。",
+      tags: ["小语言模型", "测试时计算", "反思架构", "推理质量"],
+      url: "https://arxiv.org/abs/2611.41253"
     },
     {
-      id: "p21", group: "recent", cat: "端云协同", date: "2026-11-18",
-      title: "LEDGE: An Efficient Simulator for Distributed LLM Serving on Heterogeneous Edge Devices",
-      authors: "Zihao Wang, Ye Tian, Tajana Rosing 等",
-      venue: "arXiv:2611.24085", level: "预印本",
-      summary: "评估异构边缘设备上的分布式 LLM 服务需要探索模型切分、设备放置与网络条件的组合，反复真机实验代价高昂——LEDGE 是一个高效模拟器：支持细粒度放置配置、捕捉运行时行为、精确预测执行时间且保持低仿真开销，让「端侧超节点」式的多设备协同可以先在模拟器里迭代。",
-      detail: "问题：异构边缘分布式 LLM 服务的配置空间大，真机实验贵。\n方案：细粒度放置+运行时行为建模+执行时间预测的低开销模拟器。\n端侧视角：与辛米尔「端侧超节点」同题——多设备组队计算的落地需要配套工具链，模拟器是第一步：先在仿真里找到切分与放置的最优解，再上真机；端侧 Infra 的成熟标志正是工具链先于硬件铺开。",
-      tags: ["分布式推理", "边缘服务", "模拟器", "异构设备"],
-      url: "https://arxiv.org/abs/2611.24085"
+      id: "p32", group: "recent", cat: "推理与系统", date: "2026-11-30",
+      title: "Enhancing sLLM Translation for the Construction Domain via Fine-tuning and Retrieval-Augmented Generation",
+      authors: "Min-Young Yu, Hanul Kim",
+      venue: "arXiv:2611.40458", level: "预印本",
+      summary: "工地项目经理与外籍劳工之间的沟通障碍是严重安全隐患——通用翻译应用误读建筑术语（包括日源工地行话），错误可能成为重大事故的潜伏诱因。本文提出实时领域翻译系统：小语言模型（sLLM）＋检索增强生成；用 LLM 合成数据构建以 50 个关键术语为中心的 750 句韩英平行语料。",
+      detail: "场景：建筑工地韩英实时翻译（安全风险驱动）。\n方法：sLLM＋RAG；LLM 合成 750 句韩英平行语料、覆盖 50 个关键术语。\n目标：实时、可离线的领域翻译。\n端侧视角：垂直领域小模型是端侧最务实的落地形态——通用模型卷榜单，工地、医疗、维修这些「错一个词就出事」的场景要的是术语级可靠＋离线可用；合成数据构建领域语料的路线对小团队可复制。",
+      tags: ["小语言模型", "领域翻译", "RAG", "离线推理"],
+      url: "https://arxiv.org/abs/2611.40458"
     },
     {
-      id: "p22", group: "recent", cat: "端侧智能体", date: "2026-11-18",
-      title: "Learning through Discernment: when a small language model learns from user feedback on the job, and when it decays",
-      authors: "Sirisilp Kongsilp",
-      venue: "arXiv:2611.23716", level: "预印本",
-      summary: "手机上的小模型本可以「每晚从自己白天的工作中学习」，但没有真实结果标签时，必须有什么来裁决哪些尝试值得学——模型的自我判断和用户的反应都可能出错。本文研究 Qwen3 0.6B/1.7B 加 LoRA 适配器的方案：每晚微调被裁判接受的尝试，在 127 段最长一年的连续使用中验证「边用边学」的可持续性。",
-      detail: "设定：端侧小模型（Qwen3 0.6B/1.7B+LoRA）每夜从当日尝试中学习。\n核心：裁决机制——无真实结果时由谁决定「哪些值得学」。\n实验：127 段连续使用（最长一年）的纵向验证。\n端侧视角：端侧模型的终身学习是个人智能体的终极形态——白天干活、晚上睡觉时自我进化；这篇把「学什么」的裁决问题摆上台面，与用户画像推断（LogToPersona）、会话内策略漂移（Correct Precedents）两项工作构成端侧个性化研究的三件套。",
-      tags: ["端侧学习", "持续学习", "用户反馈", "LoRA"],
-      url: "https://arxiv.org/abs/2611.23716"
+      id: "p33", group: "recent", cat: "推理与系统", date: "2026-11-28",
+      title: "ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation",
+      authors: "Ruizhe Xie, Hao Chen, Yichen Zhang 等",
+      venue: "arXiv:2611.39103", level: "预印本",
+      summary: "在资源受限机器人上部署视觉-语言导航（VLN）模型要平衡推理成本与导航性能：低比特量化省存储，但数值近似会改变动作与后续轨迹；低秩残差补偿能恢复保真度，但每个决策点都补的计算代价持续存在。ReCoNav 观察：未补偿与补偿预测之间的动作分歧随动作不确定性上升——据此在决策层做按需的保真度恢复。",
+      detail: "权衡：低比特量化伤轨迹 vs 逐点补偿太贵。\n观察：动作分歧随不确定性增大。\n方案：决策级按需补偿——只在不确定处触发低秩残差补偿。\n端侧视角：量化模型的「按需补偿」思路对一切端侧部署通用——错误不是均匀分布的，把算力花在不确定的决策点上；这与投机解码「只在需要时请大模型」是同一个资源分配哲学。",
+      tags: ["量化", "视觉语言导航", "按需补偿", "机器人"],
+      url: "https://arxiv.org/abs/2611.39103"
     },
     {
-      id: "p24", group: "recent", cat: "推理与系统", date: "2026-11-16",
-      title: "TRACK: Tool-Augmented Reasoning over Time Series for Fault Diagnosis in Power Management System",
-      authors: "Erkan Bayram, Debanjan Ghosh, Li Zhu 等",
-      venue: "arXiv:2611.21178", level: "预印本",
-      summary: "多负载电源管理系统的故障诊断依赖专家人工看电流电压波形，无法随部署规模扩展——TRACK 把时序编码器与小语言模型配对，产出结构化、物理可解释的诊断报告，并调用工具做精确可验证的计算；全程在设备端运行，专有传感器数据不出厂。",
-      detail: "场景：电源管理系统故障诊断（多负载电流/电压波形）。\n方法：时序编码器+小语言模型+工具调用（精确计算可验证）。\n约束：完全端侧运行，传感数据不出设备。\n端侧视角：工业端侧是小语言模型被低估的场景——「会写报告的示波器」把专家经验产品化，隐私与实时性又恰好是端侧的主场；与 STM32 神经接口同向：端侧 AI 正沿「传感+解释」侵入仪器行业。",
-      tags: ["工业诊断", "时序模型", "工具调用", "端侧隐私"],
-      url: "https://arxiv.org/abs/2611.21178"
+      id: "p34", group: "recent", cat: "安全与隐私", date: "2026-11-26",
+      title: "Nexus: Empowering Every Device with Safe On-Device AI",
+      authors: "Pavan C Shekar, Aswanth Krishnan, Arpit Jain",
+      venue: "arXiv:2611.36245", level: "预印本",
+      summary: "手机、笔记本等日常设备已能离线跑语言模型，但算力受限、内存通常只有 8—32GB，且一个设备装得下的模型另一个未必——为给定设备选对「模型＋文件格式＋精度」组合很难，选错甚至可能让设备无法恢复。现有工作只优化单个环节（量化或运行时），内存适配估算工具又从不真正运行模型。本文给出端到端路径：先做安全检查再做排序，交付选定的组合。",
+      detail: "问题：8—32GB 异构设备上「模型＋格式＋精度」组合选择难，选错有变砖风险。\n缺口：单环节优化互不衔接；内存估算工具不真跑模型。\n方案：端到端——安全检查先行，再排序交付选定组合。\n端侧视角：把「部署」本身当产品做——端侧 AI 的下一亿用户不一定会用 llama.cpp 参数表；一个先验安全、按设备约束自动出方案的部署器，是端侧生态从极客走向默认配置的关键一环。",
+      tags: ["端侧部署", "内存适配", "量化选择", "安全检查"],
+      url: "https://arxiv.org/abs/2611.36245"
     },
     {
-      id: "p25", group: "recent", cat: "推理与系统", date: "2026-11-15",
-      title: "CECAR: Cache & Expert Co-Aware Routing Accelerates On-Device Inference of MoE LLMs",
-      authors: "Byeongju Kim, Hoonki Lee, Byungjun Kim 等",
-      venue: "arXiv:2611.20119", level: "预印本",
-      summary: "大规模 MoE 模型在资源受限设备上仍不实用——稀疏激活也要求全部专家权重常驻内存。CECAR 基于三个观察（专家缓存命中率即使按 Belady 最优策略也有本质上界、该上界撑不起低延迟端侧推理、只凭「在不在缓存」做路由会引发路由不稳定）提出缓存与专家协同感知的路由：用机器学习缓存策略预测每个专家的预期复用距离，优先路由到复用距离小的专家。论文口径：Qwen3-30B-A3B 在仅 16GB 显存的消费级 GPU 上达到每秒 12.5 token（非常驻专家从 SSD 读取），较常规 MoE 推理提速 4.5 倍，解码速度超过把整个模型全部驻留内存的基线。",
-      detail: "瓶颈：MoE 稀疏激活≠稀疏驻留——全部专家权重都得在内存里。\n观察：专家缓存命中率有本质上界（Belady 最优策略亦然）、该上界撑不起低延迟端侧推理、只凭「在不在缓存」做路由会引发路由不稳定。\n方案：缓存&专家协同感知路由——用机器学习缓存策略预测各专家的预期复用距离，优先路由并执行复用距离小的专家。\n成绩（论文口径）：Qwen3-30B-A3B、16GB 显存的消费级 GPU、每秒 12.5 token、较常规 MoE 推理提速 4.5 倍；解码速度超过把整个模型全部驻留内存的基线。\n端侧视角：端侧 MoE 的最后一公里是内存调度而非算力——总参 30B 激活 2B 的手机模型（Mate X8 同款思路）要落地，正需要这类「专家页面管理」；与 CarrierKV、DFly2 合看，端侧推理优化已进入内存管理深水区。",
-      tags: ["MoE", "端侧推理", "缓存路由", "内存管理"],
-      url: "https://arxiv.org/abs/2611.20119"
+      id: "p35", group: "recent", cat: "能效与评测", date: "2026-11-26",
+      title: "Efficient domain-adaptation of Whisper on resource constrained devices",
+      authors: "Dionysios Koulouris, Ilias Maglogiannis",
+      venue: "arXiv:2611.36405", level: "预印本",
+      summary: "移动语音识别长期两难：依赖昂贵且需领域调优的云端设施，或部署领域适配差的通用端侧模型。边缘设备算力的演进为弥合这一差距打开新空间——本文提出面向离线端侧推理的高效方法，在现代微调技术加持下把基础语音模型领域适配到资源受限设备，在受限边缘硬件上逼近资源密集云系统的识别精度。",
+      detail: "两难：云端领域调优贵 vs 通用端侧模型领域差。\n路线：基础模型（Whisper）微调＋算法优化，面向离线端侧推理。\n目标：边缘硬件上逼近云端精度。\n端侧视角：语音是端侧最成熟也最卷的模态——这周业界的热点是音频决策模型（直接输出判断的音频接口），学术线则在补「领域适配＋离线」的工程课；两条线合起来，端侧语音栈正在闭环。",
+      tags: ["语音识别", "Whisper", "领域适配", "离线推理"],
+      url: "https://arxiv.org/abs/2611.36405"
     },
     {
-      id: "p26", group: "recent", cat: "推理与系统", date: "2026-11-12",
-      title: "LazyWeights: Decode-on-Demand Edge LLMs",
-      authors: "Arnab Sanyal, Gourav Datta, Sandeep P. Chinchali",
-      venue: "arXiv:2611.17108", level: "预印本",
-      summary: "内存决定边缘设备能跑哪些大模型、跑多快：容量卡住 4GB 的 Jetson Nano，带宽卡住 8GB 的 Orin Nano Super。现有权重格式（GPTQ/AWQ/GGUF K-/I-quants）对矩阵的每个整数码花同样多的比特，而码的分布远非均匀——LazyWeights 保持这些格式不变，按需解码权重，把比特花在刀刃上。",
-      detail: "瓶颈：容量（4GB Nano）与带宽（8GB Orin）双墙。\n观察：整数码分布不均，等比特分配浪费。\n方案：保持 GPTQ/AWQ/GGUF 格式兼容的按需解码（decode-on-demand）。\n端侧视角：与第 5 讲知识分享（GGUF 与 k-quants）正面对接——权重格式是端侧部署的「文件系统」，LazyWeights 证明格式还能再榨一层非均匀性；对存量设备（老 Jetson/旧手机）是纯软件层的续命术。",
-      tags: ["权重格式", "按需解码", "边缘部署", "内存带宽"],
-      url: "https://arxiv.org/abs/2611.17108"
+      id: "p36", group: "recent", cat: "端侧智能体", date: "2026-11-16",
+      title: "Building Fully On-Device GUI Agents with Mobile NPUs",
+      authors: "Zhe Dong, Guanyu Cai, Yuchen Jiang 等",
+      venue: "arXiv:2611.20772", level: "预印本",
+      summary: "移动 GUI 智能体越来越多用于自动化日常手机操作，但多数现有系统仍依赖云端模型或远程推理——重复通信延迟、隐私暴露、依赖网络可用性。现代智能手机集成的 NPU 为全端侧 LLM 推理提供了理想基底，但直接把常规 GUI 智能体管线搬上手机 NPU 并不高效：GUI 智能体推理本质上是「长输入、短输出」负载，而常规智能体把大量算力花在别处。",
+      detail: "动机：摆脱云端依赖（延迟/隐私/离线），用手机 NPU 跑全端侧 GUI 智能体。\n观察：GUI 智能体=长输入短输出负载，常规管线低效。\n方向：面向 NPU 特性重排推理管线。\n端侧视角：GUI 智能体是个人智能体的执行手——「全端侧」意味着手机上的自动化操作不再把屏幕内容送云；这篇把「负载形态（长入短出）」当作系统设计第一约束，与本周遥测评测的端侧 CUA 研究构成一体两面：一个测得清，一个跑得动。",
+      tags: ["GUI智能体", "手机NPU", "端侧推理", "自动化"],
+      url: "https://arxiv.org/abs/2611.20772"
     },
     {
-      id: "p27", group: "recent", cat: "推理与系统", date: "2026-11-11",
-      title: "TQIR: Trellis Quantization with Integer Reconstruction for Bandwidth-Efficient Edge LLM Acceleration",
-      authors: "Kuang-Ting Huang、Tian-Sheuan Chang",
-      venue: "arXiv:2611.15231", level: "预印本",
-      summary: "自回归大模型推理常受外部存储器带宽限制，而现有的超低比特格状量化（trellis quantization）要先把权重重建成浮点，运行时的 Hadamard 变换与解码器开销也没有解决。TQIR 是一套算法与硬件的协同设计：把存储精度与解码后的权重、激活的计算精度解耦——离线做格状匹配时，每个候选都被约束成 INT8 或 INT4 码字，运行时可以精确复现并直接进入整数矩阵乘；同时把反向 Hadamard 变换移到激活侧、采用 128 维子空间变换，配合子空间对齐的 128×2 格状分块，保持原有的 256 权重序列长度。",
-      detail: "瓶颈：自回归推理受外部存储器带宽限制；现有超低比特格状量化重建浮点权重，运行时 Hadamard 变换与解码器开销未解决。\n设计：存储精度与解码权重、激活精度解耦；整数重建——离线格状匹配时候选限定为 INT8/INT4 码字；反向 Hadamard 变换移到激活侧（128 维子空间变换），配合子空间对齐的 128×2 格状分块。\n硬件：台积电 16 纳米工艺综合的可配置解码器吞吐 307.2 G权重/秒、面积 0.0509 平方毫米；归一化解码器面积效率为 Ecco 的 13.93 倍、Codeword Decomposition 的 1.52 倍。\n边界：摘要未给出端到端带宽降低比例、模型级加速比与精度保持数值；拟投 IEEE Transactions on Circuits and Systems for AI。\n端侧视角：k-quants 这类格式解决的是「存得小」，格状量化能做到「存得更小」，代价是「解得贵」——超低比特权重解码时要还原成浮点再做变换，运行时开销把省下的带宽又吃回去。这篇把解码本身做成整数运算：离线匹配时就只允许 INT8/INT4 码字，解码后直接进整数矩阵乘，变换挪到激活侧一次做完；16 纳米下约 0.05 平方毫米的解码器说明它便宜到可以塞进端侧芯片。端侧推理的下一程竞争在解码器，而不只在权重格式。",
-      tags: ["格状量化", "整数重建", "边缘加速", "算法硬件协同"],
-      url: "https://arxiv.org/abs/2611.15231"
+      id: "p37", group: "recent", cat: "安全与隐私", date: "2026-11-12",
+      title: "Metal Sandbox: Isolated Execution and Command Scheduling for GPU Coding Agents on Apple Silicon",
+      authors: "Haozhe Wang, Lina Chen, Fanqi Wan 等",
+      venue: "arXiv:2611.17294", level: "预印本",
+      summary: "端侧推理需要能高效利用本地加速器的算子内核；训练与评测「生成 Apple Metal 内核」的模型受益于 macOS 原生工具与并发智能体会话——这些会话在模型请求、开发命令与 GPU 执行间交替，导致 roll-out 期间 GPU 大量空闲。Metal Sandbox 提供这类基础设施：受限的按实例文件访问、原生命令执行与跨互联 Mac 的命令级调度，每个智能体保留自己的工作区与私有开发环境。",
+      detail: "场景：Apple Silicon 上训练/评测生成 Metal 内核的 GPU 编码智能体。\n痛点：智能体会话交替请求/开发/执行，GPU 空闲率高。\n方案：受限按实例文件访问＋原生命令执行＋跨互联 Mac 命令级调度。\n端侧视角：端侧 AI 的「本地智能体工厂」基建——当编码智能体可以全天候在本地集群上跑训练与评测，隔离与调度就是第一安全问题；与 OpenShell 的沙箱思路呼应，只是对象从通用智能体换成 GPU 内核开发者。",
+      tags: ["沙箱隔离", "GPU智能体", "Apple Silicon", "命令调度"],
+      url: "https://arxiv.org/abs/2611.17294"
     },
   ],
 
