@@ -4,7 +4,7 @@
 
 ## 2026 · 第 50 期（2026.11.28 — 2026.12.04 · 近 7 天）
 
-**近 7 天导读**：近 7 天聚焦：本地 AI 与机器人「大脑」同场开卷——NVIDIA 在 GTC 华盛顿连发 OpenShell 智能体沙箱、8 台 DGX Spark 集群跑 816B 开源模型，以及开放机器人模型组合（Alpamayo 2 Edge 2B 边缘导航＋GR00T 2 早期访问，富士康、西门子进产线测试）。旗舰模型密集落子：谷歌 Gemini 4 Live 把实时语音首音频延迟压到 0.39 秒、Live Translate 覆盖 70 多种语言（12 月 10 日随眼镜首发）；阶跃 Step 5 正式版 Artificial Analysis 指数升到 40 分、价格未涨；腾讯混元 Hy4 flash 量化权重开源，224B 总参塞进 64GB Mac mini；亚马逊 Ergo 以开放权重对标性价比。终端大件回归：PICO 时隔两年多发布 Space Pro（264g 分体式、15999 元起），Android XR 眼镜 12 月 10 日美韩开售进入倒计时（395 美元起、配套 App 双平台上架），Claude 登上 Apple Watch，奔驰宣布把 Meta AI 眼镜接进车机（2027 年起）。芯片与车载算力动荡：特斯拉被曝取消 AI4.5 车载芯片、评估以 Optimus 用 AI5/AI6 补位；炬芯存算一体端侧 AI 芯片累计出货数百万颗；九识世界模型＋VLA 方案全量上车约万台无人车。监管坐标：腿式机器人相关物项出口管制（公告 63 号，12 月 29 日施行）、奥地利校园智能眼镜禁令。语音与新品类继续：千问全双工、腾讯 Chatterfly、Tacit 无声语音耳机、Nothing Essential、小米 Lens-0 与豆小宝 Pocket AI。 近两日新增：OPPO×阿里深化战略合作（智能终端＋个人智能体、小布已可调用支付宝 200 项服务）、MiniMax 开源旗舰 M4（总参 2.74T、激活约 66B、1M 上下文原生多模态）、特斯拉取消 AI4.5 车载芯片、Gemini 4 Live、PICO Space Pro、Android XR 眼镜上市倒计时等 15 条。
+**近 7 天导读**：近 7 天聚焦：端侧开源双发开卷——阿里开源 Qwen4 代际首个开放权重 35B-A3B（3-bit 量化 18GB 内存可跑、单任务成本降六分之五），面壁智能开源原生端侧智能体基座 MiniCPM5-15B-A2.5B（iPhone 18 Pro Max 解码 52 token/s、3GB 内存档 30 token/s），MiniMax 发布 2.74T 开源旗舰 M4（权重几周内开放、国产芯片高效推理）。本地 AI 与机器人「大脑」同场：NVIDIA 在 GTC 华盛顿连发 OpenShell 智能体沙箱、8 台 DGX Spark 集群跑 816B 开源模型与开放机器人模型组合（Alpamayo 2 Edge 2B＋GR00T 2 早期访问）。谷歌 Gemini 4 Live 实时语音首音频延迟 0.39 秒、70 多种语言同传（12 月 10 日随眼镜首发）；阶跃 Step 5 正式版 AA 指数 40 分；腾讯混元 Hy4 flash 量化权重 64GB Mac mini 可跑；亚马逊 Ergo 开放权重对标性价比。终端大件密集：PICO Space Pro 回归（264g 分体式、15999 元起）、Meta 首款 AI 随身设备 Muse Charm（299 美元、5G 独立在线）、小米 AI 眼镜 Pro 开启预定（12 月 10 日与安卓 XR 眼镜撞档）、Claude 登上 Apple Watch、奔驰把 Meta AI 眼镜接进车机。智能体入口升温：OPPO×阿里「智能终端＋个人智能体」、魅族 Flyme AI 工作模式一键切换千问办公/WorkBuddy/百度搭子。芯片与车载：特斯拉被曝取消 AI4.5 车载芯片、炬芯存算一体出货数百万颗、九识世界模型＋VLA 全量上车万台。监管坐标：腿式机器人出口管制（12 月 29 日施行）、奥地利校园智能眼镜禁令。 今日新增：阿里 Qwen4-35B-A3B 开源、面壁 MiniCPM5-15B-A2.5B 开源、魅族 Flyme AI 工作模式、Meta Muse Charm、小米 AI 眼镜 Pro 预定开启。
 
 ## 近 7 天速览
 
@@ -17,17 +17,20 @@
 | 2026-11-30 | [高通发布 1.2 万人个人 AI 可穿戴报告：超 60% 用户每周用 AI，智能眼镜用户达 84%，近 60% 要求数据私密](https://www.qualcomm.cn/content/dam/qcomm-martech/dm-assets/documents/files/personal-ai-research-report-cn.pdf) | 高通官方/新浪财经 |
 | 2026-11-30 | [奥地利宣布 2027 年夏季学期起禁止在学校佩戴智能眼镜：欧洲监管围堵的第四国](https://www.ithome.com/1/034/303.htm) | IT之家 |
 
-### 端侧Agent（2 条）
+### 端侧Agent（3 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
+| 2026-12-04 | [魅族 Flyme AI 助手新增工作模式：对话内切换千问办公、腾讯 WorkBuddy 与百度搭子](https://www.ithome.com/1/037/120.htm) | IT之家 |
 | 2026-12-02 | [Claude 正式登陆 Apple Watch：抬手即可双向语音对话，需 watchOS 26 及以上](https://www.163.com/dy/article/LD4THVKG051191D6.html) | 36氪/网易科技 |
 | 2026-11-30 | [腾讯发布 AI 原生语音助手 Chatterfly：四端首发、鸿蒙版在路上，「不必想好，开口就好」](https://www.ithome.com/1/034/342.htm) | 腾讯官方/IT之家 |
 
-### AI硬件（14 条）
+### AI硬件（16 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
+| 2026-12-03 | [Meta 发布首款 AI 随身设备 Muse Charm：299 美元钥匙扣大小，配 5G 可脱离手机独立在线](https://www.cls.cn/detail/2552584) | 财联社/爱范儿 |
+| 2026-12-03 | [小米 AI 眼镜 Pro 开启 1 元预定：爆料称 12 月 10 日与小米 18 同台、与安卓 XR 眼镜撞档](https://www.sohu.com/a/1109994795_121423427) | IT之家/搜狐科技 |
 | 2026-12-02 | [字节 PICO 时隔两年多发布旗舰 MR 头显 Space Pro：头显 264g 分体式设计，15999 元起](https://www.thepaper.cn/newsDetail_forward_34613538) | 澎湃新闻/VR陀螺 |
 | 2026-12-02 | [NVIDIA 在 GTC 发布开放机器人模型组合：Alpamayo 2 Edge 2B 边缘导航，GR00T 2 早期访问即将开放](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries) | NVIDIA Newsroom/IT之家 |
 | 2026-12-02 | [小米开源具身多视角生成与编辑模型 Robotics-U1：1 小时真实示教把未见任务成功率从 0% 提到 88.9%](https://www.ithome.com/1/035/837.htm) | IT之家/小米机器人 |
@@ -59,10 +62,12 @@
 |------|------|------|
 | 2026-11-30 | [小米宣布开源 4B 多模态模型 Xiaomi-Lens-0：指代分割平均 cIoU 81.4%，是 HyperOS 4「灵感球」的视觉定位底座](https://github.com/xiaomi-research/xiaomi-lens-0) | 智东西/小米官方仓库 |
 
-### 大模型厂商（8 条）
+### 大模型厂商（10 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
+| 2026-12-04 | [阿里开源 Qwen4-35B-A3B：Qwen4 代际首个开放权重，3-bit 量化 18GB 内存可跑](https://zhidx.com/p/617310.html) | 智东西/阿里千问 |
+| 2026-12-04 | [面壁智能开源 MiniCPM5-15B-A2.5B：原生端侧智能体基座，iPhone 18 Pro Max 解码 52 token/s](https://tech.ifeng.com/c/8ya72R0mG2K) | IT之家/面壁智能 |
 | 2026-12-03 | [MiniMax 发布开源旗舰 M4：总参 2.74T、每 token 激活约 66B，1M 上下文原生多模态](https://platform.minimax.cn/docs/release-notes/models) | MiniMax开放平台/香港经济日报 |
 | 2026-12-02 | [谷歌发布 Gemini 4 Live 与 Live Translate：首音频延迟 0.39 秒，70 多种语言实时同传](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) | Google官方博客 |
 | 2026-12-02 | [亚马逊发布开放权重模型 Ergo：主攻智能体与编码，自称比 Kimi K3.1 Pro 快 50%、成本约低 10%](https://www.ithome.com/1/035/434.htm) | IT之家/亚马逊 |
