@@ -1,5 +1,6 @@
 /* 自动生成: scripts/archive.py (勿手改) · 历史期次索引（新→旧） */
 window.WEEKLY_ISSUES = [
+  {"no": 50, "label": "2026 · 第 50 期", "range": "2026.11.30 — 12.06", "updated": "2026-12-06", "news": 42, "papers": 10},
   {"no": 49, "label": "2026 · 第 49 期", "range": "2026.11.23 — 11.29", "updated": "2026-11-29", "news": 38, "papers": 10},
   {"no": 48, "label": "2026 · 第 48 期", "range": "2026.11.16 — 2026.11.22", "updated": "2026-11-22", "news": 45, "papers": 11},
   {"no": 47, "label": "2026 · 第 47 期", "range": "2026.11.09 — 11.15", "updated": "2026-11-15", "news": 48, "papers": 10},
