@@ -15,15 +15,75 @@ const WEEKLY_DATA = {
 
   meta: {
     issue: "2026 · 第 51 期",
-    weekRange: "2026.12.02 — 2026.12.08 · 近 7 天",
-    updated: "2026-12-08",
+    weekRange: "2026.12.03 — 2026.12.09 · 近 7 天",
+    updated: "2026-12-09",
     status: "rolling",
-    editorsNote: "近 7 天聚焦：端侧 AI 的开源与算力双线同时跨档——模型侧阿里开源 Qwen4 代际首个开放权重 35B-A3B（3-bit 量化 18GB 内存可跑、单任务成本降六分之五），面壁开源原生端侧智能体基座 MiniCPM5-15B-A2.5B（iPhone 18 Pro Max 解码 52 token/s），微信 AI 开源端侧统一模型 WePM（一套骨干撑检索/生成/决策、约 8GB 权重较三模型组合减 61.9%），MiniMax 发布 2.74T 开源旗舰 M4（AA 智能指数 47 分开源权重第一、昇腾高效推理、港股大涨），小米 openvela 开源 AIoT 底座落地超 1.8 亿台设备；MiniMax 开源 MFlashKV 引擎把 KV 缓存搬进 NVMe 固态（存储单价较 HBM 低约 99.4%、昇腾 950DT 适配），微软基于千问 3.5 底座开源端侧 GUI 智能体 Sico-GUI（0.8B-9B 四档、MIT 协议）。芯片侧高通宣布独立 AI 协处理器（近存计算、目标 2028 年手机本地跑千亿参数）并以 25.74 亿新台币收购眼动追踪公司见臻，地瓜机器人芯片累计出货破 1000 万颗、旭日 7 三款明年登场。全双工语音赛道，清华系 LingX-Live-1 在 τ-Voice 2.0 以 80.7% 超 GPT-Live-1。AI 眼镜超级周预热：雷鸟创新智能眼镜出货破 100 万台（全球第二家、中国首家）并完成 C 轮数亿元融资，PICO Space Pro 开售即售罄（12 月 20 日左右到货），Meta 口袋设备 Muse Charm、小米 AI 眼镜 Pro 定档 12 月 10 日、魅族 AI 小方块入网。智能体入口升温（OPPO×阿里「智能终端＋个人智能体」、魅族工作模式一键切换三家办公智能体）；腾讯 Apexio-1.0 把具身系统「认知成本」降约 74% 并开源。监管坐标：DeepSeek 发布开源风险分级 L1/L2/L3 政策。\n今日新增：雷鸟创新 C 轮融资与出货破 100 万台、微软开源 Sico-GUI 端侧 GUI 智能体、MiniMax 开源 MFlashKV；高通收购见臻、地瓜旭日 7 与小米 openvela 为昨日事件补录。",
+      editorsNote: "近 7 天聚焦：端侧 AI 开源与硬件双线并进——阿里开源 Qwen4 代际首个开放权重 35B-A3B（3-bit 量化 18GB 内存可跑），面壁开源原生端侧智能体基座 MiniCPM5-15B-A2.5B（iPhone 18 Pro Max 解码 52 token/s），微信 AI 开源端侧统一模型 WePM（约 8GB 权重较三模型组合减 61.9%），MiniMax 2.74T 开源旗舰 M4 在信通院 12 月「方升」评测中为前十唯一国产；MiniMax 再开源 MFlashKV 把 KV 缓存搬进 NVMe 固态（存储单价较 HBM 低约 99.4%），微软基于千问 3.5 底座开源端侧 GUI 智能体 Sico-GUI，联汇开源物理 AI 决策模型 VLX-Decide（端侧决策延迟 97 毫秒）。硬件侧彭博爆料苹果拟 2027 年推出 9 英寸屏＋机械臂桌面机器人 HomeView Max；高通宣布独立 AI 协处理器（目标 2028 年手机本地跑千亿参数）并收购眼动追踪公司见臻，地瓜机器人芯片出货破 1000 万颗，华硕 128GB 统一内存 ProArt 创14 RTX Spark 国行 37499 元开启预约。AI 眼镜超级周：雷鸟出货破 100 万台并完成 C 轮融资，莫界科技树脂光波导把有显眼镜做到 25 克（累计融资 10 亿元），PICO Space Pro 开售即售罄，Nothing 发布首款 AI 原生录音耳机 Ear (note)，Meta 个人智能体 Muse 登陆欧盟、数月内接入智能眼镜；小米 AI 眼镜 Pro 与谷歌、三星眼镜 12 月 10 日三强同日开售。监管坐标：DeepSeek 发布开源风险分级 L1/L2/L3 政策。\n今日新增：华硕 ProArt 创14 RTX Spark 国行预约与定价；Nothing Ear (note) 录音耳机、苹果桌面机器人爆料、联汇 VLX-Decide、莫界融资与 Meta Muse 扩张为昨日事件。",
 
   },
 
   /* ---------------- 板块一：本周资讯（仅最近一周） ---------------- */
 news: [
+{
+id: "n404", cat: "AI硬件", source: "快科技/京东", date: "2026-12-09",
+      title: "华硕 ProArt 创14 RTX Spark 国行开启预约：128GB 统一内存版 37499 元，12 月 11 日开售",
+      summary: "12 月 9 日华硕 ProArt 创14 RTX Spark 国行开启预约（快科技/京东/中关村在线，京东预约人数超 4400），12 月 11 日正式开售：搭载英伟达 RTX Spark N1X（6144 个 Blackwell 架构 RTX 核心＋20 核 Grace CPU，FP4 端侧 AI 算力最高 1 PFLOP），至高 128GB 9400MT/s 统一内存＋1TB PCIe 4.0 SSD，官方称可本地运行约 1200 亿参数大模型；128GB/1TB 版定价 37499 元。该机 10 月海外首发（10 月 16 日开售口径），本次为国行定档定价。",
+      detail: "预约：12 月 9 日开启京东预约、12 月 11 日开售；京东预约超 4481 人。\n定价：128GB/1TB 高配版 37499 元（京东/中关村在线口径）；32GB/1TB 版价格未完全公开。\n规格：RTX Spark N1X——6144 个 Blackwell RTX GPU 核心与 20 核 Grace CPU 封装，FP4 AI 算力最高 1 PFLOP；至高 128GB 9400MT/s 统一内存、1TB PCIe 4.0 SSD。\n屏幕/机身：14 英寸 2.8K 120Hz Lumina Pro OLED 触控屏（100% P3 色域、色准 ΔE＜1、AR 抗反射涂层、十点触控）；厚 13.9mm、重约 1.48kg；冰锋 Pro 散热（双风扇三热管、80W TDP）、90Wh 电池。\n端侧视角：37499 元买 128GB 统一内存——国行定价首次把「本地跑千亿参数模型」明码标价；RTX Spark 平台机型进入国内货架后，本地大模型硬件的竞争单位从 NPU TOPS 转向内存容量（10 月发布时口径）；12 月 11 日开售后的第三方本地模型实测是下一个观察点。",
+      tags: ["华硕", "RTX Spark", "AI PC", "统一内存", "国行定价"],
+      url: "https://news.mydrivers.com/1/1172/1172096.htm",
+      image: "images/news/n404.jpg",
+      imageCap: "华硕 ProArt 创14 RTX Spark（图源：快科技）",
+      highlight: false
+    },
+
+{
+id: "n405", cat: "AI硬件", source: "IT之家/TechCrunch", date: "2026-12-08",
+      title: "Nothing 发布首款 AI 原生设备 Ear (note) 录音耳机：199 美元，充电盒可连续录音 28 小时",
+      summary: "12 月 8 日 Nothing 发布旗下首款「AI 原生设备」Ear (note) 录音耳机（IT 之家/TechCrunch/Android Authority 多源）：售价 199 美元（英国 179 英镑），11mm 动圈＋LDAC＋主动降噪；铝合金充电盒内置「超级麦克风」可 5 米远场拾音、机身 512MB 存储约 53 小时录音、单次充电连续录音 28 小时，盒身「对话」「录音」两枚实体按键、可作外接麦克风。配套 Essential 应用（iOS/安卓/Mac/网页）提供录音转写、会议摘要与待办提取，支持 MCP 协议接入 Claude 与 ChatGPT。",
+      detail: "发布：12 月 8 日发布、12 月 9 日中文报道；199 美元／179 英镑（约合 1329 元）。\n硬件：11mm 动圈单元、LDAC 高清编码、主动降噪；铝合金方形充电盒（复古录音机造型）带「对话」「录音」实体按键；盒内 512MB 存储最多约 53 小时录音；超级麦克风最远 5 米拾音；录音时指示灯提示、录通话播放提示音告知参与者（无技术手段阻止未经同意录制）。\nAI：Essential 应用（iOS/Android/Mac/网页）——录音转写为可搜索文字、6 种摘要模板＋自定义、自动生成待办；支持 MCP（模型上下文协议）把会议上下文接入 Claude/ChatGPT；与笔记应用 Granola 合作同步线下会议转录。\n订阅：每月 300 分钟免费转写；69.99 美元/年（每月 1200 分钟）或 149.99 美元/年无限转写；硬件＋无限转录套装 249 美元（首发赠 12 个月）。\n定位：CEO 裴宗（Carl Pei）称面向专业消费者，「利用人们已在使用的现有形态」。\n端侧视角：收音与存储全部在充电盒本地完成、转写经订阅服务——AI 原生硬件「端收云算」的分工样本；独立录音按键＋实体提示灯是对录音隐私合规的设计回应；Nothing 的 Essential 生态由手机延展到穿戴配件，「AI 原生设备矩阵」开始成形。",
+      tags: ["Nothing", "Ear note", "AI耳机", "录音转写", "Essential"],
+      url: "https://www.ithome.com/1/038/957.htm",
+      image: "images/news/n405.jpg",
+      imageCap: "Nothing Ear (note) 录音耳机（图源：IT 之家）",
+      highlight: false
+    },
+
+{
+id: "n406", cat: "AI硬件", source: "彭博社（多源转述）", date: "2026-12-08",
+      title: "彭博：苹果拟 2027 年推出机械臂桌面机器人 HomeView Max，9 英寸屏可自动转向说话者",
+      summary: "12 月 8 日彭博社记者古尔曼报道（全球 15 家以上媒体转述）：苹果力争 2027 年底前推出代号 J595 的高端家用机器人设备——约 9 英寸屏幕＋机械臂（水平/垂直移动＋旋转底座），可追踪室内用户位置、声控识别说话者后自动转向，以拟人化 Siri 为交互核心；命名或为 HomeView Max/Pro、定位高于现款 HomeView（299 美元），售价传闻约 1000 美元，可能延期至 2028 年。注意：为爆料口径，未经苹果官方确认。",
+      detail: "消息源：彭博社马克·古尔曼（Mark Gurman）12 月 8 日报道（Macworld/Seeking Alpha 当日转述，国内 15 家以上媒体跟进）。\n形态：约 9 英寸屏幕＋机械臂（可水平/垂直移动＋旋转底座）；摄像头与屏幕可追踪室内用户位置、声控识别说话者后自动转向；拟人化 Siri 为交互核心、支持「主动聊天」。\n命名/定价：或名 HomeView Max／HomeView Pro；售价传闻约 1000 美元（约合 7000 元）。\n时间：力争 2027 年底前推出（有望 WWDC 亮相），古尔曼提示可能延期至 2028 年。\n背景：J595 项目 10 月首次曝光，本轮增量为明确时间表、形态与定价口径；摩根士丹利此前预测苹果机器人业务长期收入可观。\n端侧视角：苹果 AI 硬件版图从手表、音箱向「会动的家庭中枢」扩展——与谷歌 Home、亚马逊阵营的竞争从智能音箱转向机器人形态；机械臂意味着端侧实时感知＋运动控制的工程量级远超音箱，拟人化 Siri 大概率沿用本地唤醒＋云端推理的端云协同架构；对国内具身厂商而言，苹果入局会把「家庭桌面机器人」品类正式抬上牌桌。",
+      tags: ["苹果", "桌面机器人", "HomeView Max", "机械臂", "彭博爆料"],
+      url: "https://www.macworld.com/article/3309107/apple-reportedly-rushing-to-ship-its-homeview-robot-in-2027.html",
+      image: "images/news/n406.jpg",
+      imageCap: "苹果机械臂 HomeView 概念渲染（图源：Macworld）",
+      highlight: true
+    },
+
+{
+id: "n407", cat: "大模型厂商", source: "量子位/36氪", date: "2026-12-08",
+      title: "联汇开源端侧决策模型 VLX-Decide-1.0：27B/2B 双版本，决策延迟从 2 秒压至 97 毫秒",
+      summary: "12 月 8 日端侧多模态公司联汇（OmAI）发布并开源面向物理 AI 的决策模型 VLX-Decide-1.0（量子位首报、36氪全规格跟进）：27B 与 2B 双版本上架 HuggingFace 与 GitHub。官方口径 MADI 基准 85.9 分超过 Gemini 3.8 Flash（70.4）与 Jev 1.14（64.8），Decision Index 文本评测 75.1 分登顶；「直接打分」机制单次前向计算即输出最优解，把端侧决策延迟从 2000 毫秒以上压降至 97 毫秒；与 VLX-Flow/Seek/Go/VR 组成从感知到行动的五模型闭环。",
+      detail: "发布：12 月 8 日发布开源（量子位当日报道、36氪 16 时 28 分全规格）；27B/2B 双版本上架 HuggingFace 与 GitHub（om-ai-lab/VLX-Decide，仓库已验证）。\n评测（官方口径）：MADI 基准 85.9——超 Gemini 3.8 Flash 的 70.4 与 Jev 1.14 的 64.8；Decision Index 文本评测 75.1 分登顶。\n机制：「直接打分」——单次前向计算直接输出最优解，端侧决策延迟从 2000 毫秒以上降至 97 毫秒；MoR 混合决策机制＋RSI 递归自我改进体系。\n生态：与 VLX-Flow、Seek、Go、VR 构成「感知、定位 → 决策、行动」闭环；应用场景覆盖机器狗、机器人、无人机、监控摄像头与 AI PC。\n端侧视角：具身智能的「大脑」叙事里决策层最缺开源选项——把「多步推理」压成「一次打分」，97 毫秒是能在机器人控制器上实时跑的量级；2B 版本若被本体厂商在真机验证，「感知-决策-行动」的端侧全栈拼图再齐一块。",
+      tags: ["VLX-Decide", "联汇OmAI", "端侧决策", "物理AI", "开源"],
+      url: "https://www.qbitai.com/2026/12/515914.html",
+      image: "images/news/n407.jpg",
+      imageCap: "VLX-Decide 开源仓库（图源：GitHub）",
+      highlight: false
+    },
+
+{
+id: "n408", cat: "AI硬件", source: "VR陀螺/美通社", date: "2026-12-08",
+      title: "光波导厂商莫界科技累计融资 10 亿元：全贴合树脂光波导把有显 AI 眼镜做到 25 克",
+      summary: "12 月 8 日消息（VR陀螺/投资界/美通社官方通稿多源）：光波导厂商莫界科技相继完成 A 轮、B 轮融资，累计金额 10 亿元人民币（B 轮约 6 亿元，投资方含芜湖、南京国资平台与联想创投）。其全贴合树脂衍射光波导（全球首创口径）把有显 AI 眼镜整机重量从 38 克降至 25 克（业内最轻纪录）；树脂晶圆折射率达 1.8，光波导厚度较传统方案减 40% 以上、透光率 98%。",
+      detail: "融资：A 轮＋B 轮累计 10 亿元人民币（B 轮约 6 亿元）；投资方含芜湖、南京国资平台与联想创投。\n技术：全贴合树脂衍射光波导——树脂晶圆折射率 1.8；厚度较传统方案减 40% 以上；透光率 98%，改善彩虹纹与背反射。\n轻量化：有显 AI 眼镜整机从 38 克降至 25 克；12 月 3 日深圳智能穿戴新品活动上「整机小于 40 克」的展机方案即采用其波导。\n迭代：树脂晶圆第 10 代、树脂衍射光波导超 60 代、MicroLED 光引擎 8 代；已推出 9 代轻量单色＋4 代轻量彩色有显方案。\n端侧视角：有显 AI 眼镜的「重量墙」卡在光学——玻璃光波导良率与重量难两全，树脂路线把 25 克做成行业坐标；国资＋联想创投入局，说明光波导正被视为 AI 眼镜产业链里「屏幕级」的核心部件；对小米、雷鸟、三星的 12 月新品潮而言，国产树脂波导是差异化的供应链底牌。",
+      tags: ["莫界科技", "树脂光波导", "AI眼镜", "轻量化", "融资"],
+      url: "https://www.vrtuoluo.cn/546651.html",
+      image: "images/news/n408.jpg",
+      imageCap: "莫界科技树脂光波导方案（图源：美通社）",
+      highlight: false
+    },
+
 {
 id: "n401", cat: "AI硬件", source: "新京报/雷峰网", date: "2026-12-08",
       title: "雷鸟创新完成数亿元 C 轮融资：智能眼镜出货破 100 万台，全球第二家、中国首家",
@@ -69,6 +129,18 @@ id: "n398", cat: "AI硬件", source: "量子位（厂商供稿）/雷峰网", da
       url: "https://www.qbitai.com/2026/12/515608.html",
       image: "images/news/n398.jpg",
       imageCap: "openvela 首届 AI 硬件开发者大赛（图源：雷峰网）",
+      highlight: false
+    },
+
+{
+id: "n409", cat: "端侧Agent", source: "IT之家/多家", date: "2026-12-07",
+      title: "Meta 个人 AI 智能体 Muse 全球扩张：欧盟上线、接入 CarPlay，数月内登陆智能眼镜",
+      summary: "12 月 7 日起 Meta 个人 AI 智能体 Muse 进入全球扩张阶段（IT 之家等 12 家媒体多源）：正式登陆欧盟（免费版功能受限、付费版每月 17 欧元起）；可连接邮件、日历等应用执行任务；接入苹果 CarPlay（暂无法语音唤醒）；官方计划数月内接入雷朋 Meta 智能眼镜。Muse 被定位为 Meta 硬件生态（眼镜/耳机/头显）的个人智能体入口，对标谷歌 Gemini 助理。",
+      detail: "扩张：欧盟正式上线（此前已在美国等多国落地）；免费版功能受限，付费版每月 17 欧元起。\n能力：连接邮件、日历等应用执行任务；接入苹果 CarPlay（暂不支持语音唤醒，媒体实测体验一般）。\n路线：官方计划数月内接入雷朋 Meta 智能眼镜——Muse 承接 Meta 硬件生态的软件入口角色。\n端侧视角：Meta 的打法是「先做云端智能体、再灌进眼镜」——与谷歌为 12 月 10 日眼镜首发配套上线更快语音与翻译模型的路线同构；每月 17 欧元的订阅说明个人智能体开始被当作可收费的常驻服务；眼镜接入落地时，「端侧唤醒＋云端推理」的分工将成为雷朋 Meta 的实际架构。",
+      tags: ["Meta", "Muse", "个人智能体", "智能眼镜", "订阅制"],
+      url: "https://www.ithome.com/1/038/412.htm",
+      image: "images/news/n409.jpg",
+      imageCap: "Meta Muse 智能体（图源：IT 之家）",
       highlight: false
     },
 
@@ -244,108 +316,12 @@ id: "n391", cat: "大模型厂商", source: "IT之家/C114", date: "2026-12-03",
 id: "n384", cat: "大模型厂商", source: "MiniMax开放平台/香港经济日报", date: "2026-12-03",
       title: "MiniMax 发布开源旗舰 M4：总参 2.74T、每 token 激活约 66B，1M 上下文原生多模态",
       summary: "12 月 3 日晚间，MiniMax M4 上线开放平台的模型发布页、API 文档与定价页：总参数 2.74T（部分页面并存 3T 口径，如实标注）、每 token 激活约 66B、100 万 token 上下文、输出 100+ token/s；第三方 Artificial Analysis 智能指数 47 分（v5.0.2，开源权重第一、与 Kimi K3.1 Pro 最高推理档持平）；从预训练起联合处理文本、图像与视频（原生多模态 MoE），主打长程编码与软件工程。API 定价输入 0.8 美元、输出 3.1 美元每百万 token（缓存读取 0.05 美元），媒体口径约为 Claude Opus 5.5 的五分之一（厂商对比）。官方称新架构降低对 HBM 的依赖、可在多种硬件生态上释放算力；官方定位开源旗舰，截至发稿 HuggingFace 仓库仍为受限状态（401），权重公开进度以官方渠道为准。港股 MiniMax 盘中一度涨逾 20%。",
-      detail: "发布：12 月 3 日晚间，MiniMax 开放平台模型发布页/概览/定价页同步出现 M4 条目。\n规格：总参 2.74T（3T 口径在部分页面并存）、激活约 66B/token、1M 上下文、输出 100+ token/s；上代 M3 为总参 428B、激活 23B。\n评测：Artificial Analysis 智能指数 47 分（v5.0.2）——对平 Kimi K3.1 Pro 最高推理档、开源权重第一，单任务成本约 1.74 美元、约为其一半（上代 M3 为 19 分）。\n多模态：预训练起联合文本/图像/视频的原生多模态 MoE。\n定价：输入 0.8 美元/输出 3.1 美元每百万 token、缓存读取 0.05 美元；约为 Claude Opus 5.5 五分之一的对比为媒体口径。\n架构：官方称降低对 HBM 的依赖、跨硬件芯片生态释放算力——「算力约束下扩展超大模型的智能前沿」；12 月 4 日财联社、21 世纪经济报道跟进称已在国产芯片上实现高效推理。\n开源：官方定位开源旗舰，已上线 MiniMax API、M Plan 与 MiniMax Code 三端；官方材料称权重将在几周内开放，截至发稿 HuggingFace 仓库仍返回 401 受限，公开进度以官方渠道为准。\n市场：港股 MiniMax（00100）盘中一度涨逾 20%（香港经济日报）。\n端侧视角：2.74T 是云端尺度的开源旗舰，按生态级开源例外收录——「降低 HBM 依赖」的架构叙事对端侧是间接利好（HBM 正是端侧跑大模型最贵的墙）；激活 66B 的稀疏度也意味着消费级本地部署需等官方轻量线（Flash/量化变体）才有意义。",
+      detail: "发布：12 月 3 日晚间，MiniMax 开放平台模型发布页/概览/定价页同步出现 M4 条目。\n规格：总参 2.74T（3T 口径在部分页面并存）、激活约 66B/token、1M 上下文、输出 100+ token/s；上代 M3 为总参 428B、激活 23B。\n评测：Artificial Analysis 智能指数 47 分（v5.0.2）——对平 Kimi K3.1 Pro 最高推理档、开源权重第一，单任务成本约 1.74 美元、约为其一半（上代 M3 为 19 分）。\n多模态：预训练起联合文本/图像/视频的原生多模态 MoE。\n定价：输入 0.8 美元/输出 3.1 美元每百万 token、缓存读取 0.05 美元；约为 Claude Opus 5.5 五分之一的对比为媒体口径。\n架构：官方称降低对 HBM 的依赖、跨硬件芯片生态释放算力——「算力约束下扩展超大模型的智能前沿」；12 月 4 日财联社、21 世纪经济报道跟进称已在国产芯片上实现高效推理。\n开源：官方定位开源旗舰，已上线 MiniMax API、M Plan 与 MiniMax Code 三端；官方材料称权重将在几周内开放，截至发稿 HuggingFace 仓库仍返回 401 受限，公开进度以官方渠道为准。\n市场：港股 MiniMax（00100）盘中一度涨逾 20%（香港经济日报）。\n评测：12 月 9 日中国信通院公布 12 月「方升」大模型评测结果——Claude Fable 5.2 居首，M4 为榜单前十中唯一国产模型（量子位/IT 之家）。\n端侧视角：2.74T 是云端尺度的开源旗舰，按生态级开源例外收录——「降低 HBM 依赖」的架构叙事对端侧是间接利好（HBM 正是端侧跑大模型最贵的墙）；激活 66B 的稀疏度也意味着消费级本地部署需等官方轻量线（Flash/量化变体）才有意义。",
       tags: ["MiniMax", "开源旗舰", "多模态", "MoE", "长上下文"],
       url: "https://platform.minimax.cn/docs/release-notes/models",
       image: "images/news/n384.jpg",
       imageCap: "MiniMax 开源旗舰 M4（图源：HuggingFace MiniMaxAI）",
       highlight: true
-    },
-
-{
-id: "n370", cat: "AI硬件", source: "澎湃新闻/VR陀螺", date: "2026-12-02",
-      title: "字节 PICO 时隔两年多发布旗舰 MR 头显 Space Pro：头显 264g 分体式设计，15999 元起",
-      summary: "12 月 2 日 PICO 正式发布新一代旗舰 MR 分体式空间计算设备 Space Pro（澎湃/财联社/36氪/VR陀螺多源）：头显仅重 264 克、搭配独立计算盒；16GB 内存，第三代 Oryon 8 核 CPU 与 Adreno 840 GPU。定价：16GB+256GB 版 15999 元（首销价 13499 元）、512GB 版 17499 元（首销价 14999 元）；内置字节两大 AI 模型；由千余人团队历时四年打造，是 PICO 迄今最贵产品。",
-      detail: "发布：12 月 2 日，多源确认（澎湃新闻、财联社、36氪、VR陀螺）。\n形态：分体式——264g 头显＋独立计算盒；16GB 内存、第三代 Oryon 8 核 CPU、Adreno 840 GPU。\n定价：16GB+256GB 15999 元、512GB 17499 元；首销前五日每天限量 1000 台享 13499/14999 元首销价并赠 888 元配件礼包。\n背景：千余人团队四年打造，沉寂两年多后回归，定价为上一代三倍以上，面向高端 MR 市场。\n端侧视角：分体式把算力移入计算盒、头显端做轻，是 MR 旗舰的「端侧减负」路线；15999 元定价指向专业与开发者市场而非大众普及，与 Meta Quest 的消费级路线错位竞争。",
-      tags: ["PICO", "字节跳动", "MR头显", "空间计算", "Space Pro"],
-      url: "https://www.thepaper.cn/newsDetail_forward_34613538",
-      image: "images/news/n370.jpg",
-      imageCap: "PICO Space Pro（图源：VR陀螺）",
-      highlight: true
-    },
-
-{
-id: "n371", cat: "大模型厂商", source: "Google官方博客", date: "2026-12-02",
-      title: "谷歌发布 Gemini 4 Live 与 Live Translate：首音频延迟 0.39 秒，70 多种语言实时同传",
-      summary: "Google 官方博客 12 月 2 日：实时语音模型 Gemini 4 Live 首音频延迟降至 0.39 秒（较 Gemini 3.8 Live 快 3 倍以上），Tau Voice v2 评测得分 79.6%（此前 65.1%），支持可调 thinking levels 处理多步推理任务；Gemini 4 Live Translate 支持 70 多种语言实时翻译，初始翻译等待从 3 秒多降至 2 秒内并带自动回声消除。即日登陆 Gemini App 与翻译 App（全球）、Google Meet；API 与 AI Studio 开放预览；12 月 10 日随三星/谷歌智能眼镜在美国与韩国首发落地。",
-      detail: "发布：12 月 2 日，Google 官方博客。\nLive：首音频延迟 0.39 秒；Tau Voice v2 得分 79.6%（上代 65.1%）；2000 多种预设语音；自定义声音复制（限 API Tier 3 项目）；主动视频与实时视觉回应。\nTranslate：70 多种语言；初始等待 2 秒内（此前 3 秒多）；自动回声消除。\n渠道：Gemini App、Search Live（数周内全球）、翻译 App（Android/iOS）、Google Meet、Antigravity、AI Studio 与 Gemini Live API（预览）；企业版 API 即将推出；全部音频带 SynthID 水印。\n端侧视角：旗舰实时模型的落地终端清单里，智能眼镜与手机并列第一梯队——12 月 10 日眼镜首发（美韩）是「云端实时模型＋近端硬件」组合的第一次大规模消费级验证；模型本体为云端交付，端的价值在麦克风链路与低延迟交互。",
-      tags: ["谷歌", "Gemini 4 Live", "实时语音", "实时翻译", "智能眼镜"],
-      url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      image: "images/news/n371.jpg",
-      imageCap: "Gemini 4 Live 与 Live Translate（图源：Google 官方博客）",
-      highlight: true
-    },
-
-{
-id: "n372", cat: "AI硬件", source: "NVIDIA Newsroom/IT之家", date: "2026-12-02",
-      title: "NVIDIA 在 GTC 发布开放机器人模型组合：Alpamayo 2 Edge 2B 边缘导航，GR00T 2 早期访问即将开放",
-      summary: "NVIDIA Newsroom（GTC Washington 12 月 1—3 日会场发布）：Alpamayo 2 Edge——20 亿参数开放边缘模型，把自主移动能力从乘用车扩展到工业车辆、人形机器人、移动机器人与四足机器人，机器人专用版本于 12 月 1 日当周发布、支持室内外导航；通用人形机器人基础模型 GR00T 2 早期访问即将开放（此前 CoRL 发布口径：观看 5 次演示任务成功率约 95%）。富士康将把 GR00T 2 用于服务器制造自动化，西门子正在评估测试，卡特彼勒基于 Alpamayo 2 Edge 构建自主工程设备能力。",
-      detail: "场合：GTC Washington D.C.（12 月 1—3 日），NVIDIA Newsroom 发布开放企业/产业模型组合。\nAlpamayo 2 Edge：2B 参数开放边缘模型；自主导航（感知环境、绕障规划路径）；从乘用车扩展到工业车辆/人形/移动/四足机器人；机器人专用版 12 月 1 日当周发布，支持室内外。\nGR00T 2：通用人形基础模型；CoRL 11 月 9 日首发口径——零示范 50 项任务中 40 项至少成功一次、每任务 1 次示范平均成功率 71%、5 次示范约 95%；本次宣布早期访问即将开放。\n落地：富士康（服务器制造自动化）、西门子（工业场景评估测试）、卡特彼勒（自主工程设备）；同场另有通过 TÜV 安全认证的 IGX Thor 机器人芯片消息。\n端侧视角：机器人「大脑」的开放权重＋边缘化（2B 导航模型）——把智驾级自主移动栈下放到四足与人形本体，是端侧 AI 在手机、PC 之后的第三条增长曲线。",
-      tags: ["NVIDIA", "GR00T 2", "Alpamayo 2 Edge", "人形机器人", "GTC"],
-      url: "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
-      image: "images/news/n372.jpg",
-      imageCap: "NVIDIA 开放模型组合（图源：NVIDIA Newsroom）",
-      highlight: false
-    },
-
-{
-id: "n373", cat: "端侧Agent", source: "36氪/网易科技", date: "2026-12-02",
-      title: "Claude 正式登陆 Apple Watch：抬手即可双向语音对话，需 watchOS 26 及以上",
-      summary: "Anthropic 12 月 2 日宣布 Claude 登陆 Apple Watch（36氪/网易/智东西多源）：直接在手表上开口提问、收听回答，无需打字；可继续最近聊天或发起新语音对话；设置支持切换模型、选择语音/语言、调整语速。系统要求 watchOS 26 及以上，通过 iPhone 版 Claude 应用更新附带安装；据报道上线约一周后将追加 Voice Calling 实时语音通话。",
-      detail: "发布：12 月 2 日，Anthropic 宣布，36氪、网易科技、智东西等当日报道。\n功能：双向语音对话（抬手提问、收听回答）；延续既有对话或新起语音；模型/语音/语言/语速可切换。\n门槛：watchOS 26+；经 iPhone 端 Claude 应用附带安装；Voice Calling 实时语音约一周后跟进（媒体报道口径）。\n端侧视角：AI 助手「上表」潮——手表形态拼的是麦克风链路、延迟与功耗预算，推理仍在云端，「端」在这里是入口与传感器而非算力；对 Apple Watch 生态，第三方大模型原生入驻补上了 Siri AI 之外的另一个常驻选项。",
-      tags: ["Claude", "Anthropic", "Apple Watch", "语音助手", "watchOS"],
-      url: "https://www.163.com/dy/article/LD4THVKG051191D6.html",
-      image: "images/news/n373.jpg",
-      imageCap: "Claude 登陆 Apple Watch（图源：网易科技）",
-      highlight: false
-    },
-
-{
-id: "n358", cat: "大模型厂商", source: "IT之家/亚马逊", date: "2026-12-02",
-      title: "亚马逊发布开放权重模型 Ergo：主攻智能体与编码，自称比 Kimi K3.1 Pro 快 50%、成本约低 10%",
-      summary: "亚马逊在拉斯维加斯年度大会上发布开放权重模型 Ergo——「专为现实工作设计的能动推理模型」，面向企业智能体与软件开发：亚马逊口径下在 DeepSWE、AutomationBench-AA、Terminal-Bench Science 0.1 等智能体基准表现优异，七个编程基准居美国开放权重模型第一（全部开放权重模型中第一或第二）；零售到芯片设计的实际任务测试称优于全部测过的开放权重模型及 GPT-5.5 与 Opus 4.8。定价口径：AI SWE 任务平均 14.3 分钟、1.41 美元，较 Kimi K3.1 Pro 快 50%、成本约低 10%；Bedrock 托管输入 1 美元/百万 Token、输出 3 美元。权重已上 HuggingFace（Amazon-FMR/Ergo）。",
-      detail: "发布：12 月 2 日（当地时间周二），拉斯维加斯年度大会；合并簇 4 个域名 4 条报道。\n定位：能动推理模型（agentic reasoning），面向企业智能体与软件开发。\n基准（均为亚马逊口径，未经第三方验证）：DeepSWE/AutomationBench-AA/Terminal-Bench Science 0.1 智能体基准表现优异；七个编程基准居美国开放权重第一；实际任务（零售到芯片设计）称优于全部测过的开放权重模型及 GPT-5.5、Opus 4.8。\n对比：AI SWE 平均每任务 14.3 分钟、1.41 美元（约 9.4 元）——较 Kimi K3.1 Pro 快 50%、成本低约 10%（亚马逊口径）。\n托管：Amazon Bedrock 每秒超 400 输出 Token；输入 1 美元/百万 Token、输出 3 美元/百万 Token。\n权重：HuggingFace（Amazon-FMR/Ergo）；开源协议未披露。\n未知：媒体报道未提参数规模与本地运行硬件需求（此前「1.1 万亿参数」说法未经官方口径确认，不采信）。\n端侧视角：云计算巨头第一次把「开放权重＋对标中国性价比模型」当成发布会叙事——直接点名 Kimi K3.1 Pro 比快慢比价格，说明国产开源的定价锚已经打到了 AWS 的主场。对端侧的直接意义仍待验证：权重开放但参数与本地部署口径未公布，它目前是「可私有部署的云端级模型」而非端侧模型；真正值得盯的是许可证条款与后续是否出小尺寸变体。",
-      tags: ["亚马逊", "Ergo", "开放权重", "智能体", "编码模型"],
-      url: "https://www.ithome.com/1/035/434.htm",
-      image: "images/news/n358.jpg",
-      imageCap: "亚马逊 Ergo 开放权重模型（图源：IT之家）",
-      highlight: false
-    },
-
-{
-id: "n359", cat: "AI硬件", source: "IT之家/小米机器人", date: "2026-12-02",
-      title: "小米开源具身多视角生成与编辑模型 Robotics-U1：1 小时真实示教把未见任务成功率从 0% 提到 88.9%",
-      summary: "小米机器人发布并开源 Xiaomi-Robotics-U1——具身领域首个通用具身多视角生成与编辑模型：把「基于机器人状态的多视角场景生成」与「基于指令的通用多视角编辑」统一进同一模型，一句自然语言可同时作用于头部与双腕的多路 RGB 观测，支持迁移/替换/添加/移除/移动五类编辑。用于真机数据增广：小样本设置（每任务 1-8 小时示教）下，用 U1 编辑数据训练 Xiaomi-Robotics-1 VLA 模型，未见环境任务成功率从 11.1% 升至 82.2%；仅 1 小时数据的任务从 0% 升至 88.9%（120 次真机试验）。自建评测集中总分、指令遵循、多视角一致性三项均超 Nano Banana 2.1、GPT-Image-2.5 等 9 个通用编辑模型。",
-      detail: "发布：12 月 2 日，小米机器人（Xiaomi Robotics）；IT之家报道。\n能力：多视角场景生成（基于机器人状态）＋通用多视角编辑（基于指令）统一于一个模型；一句指令同时作用于头部与双腕多路 RGB 观测；五类编辑——迁移（颜色/材质/光照）、替换、添加、移除、移动。\n用途：真机数据增广，提升机器人策略的分布外（OOD）表现。\n真机验证（120 次试验）：小样本（每任务 1-8 小时真实示教）下，U1 编辑数据训练 Xiaomi-Robotics-1 VLA——未见环境任务成功率 11.1%→82.2%；仅 1 小时数据的任务（调味瓶收纳、水果装袋）0%→88.9%。\n评测：自建多视角编辑评测集，对比 9 个通用编辑模型（含 Nano Banana 2.1、GPT-Image-2.5-Sunburst 等），总分/指令遵循/多视角一致性三项均最高。\n开源：项目主页、技术报告（arXiv 2612.01730）、GitHub 代码、HuggingFace 与 ModelScope 权重全部开放。\n端侧视角：1 小时示教 + 合成增广就能把未见任务从零教会——这组数字直击具身智能最贵的成本项（真机数据采集）；与蚂蚁灵波的空间记忆（记环境）、宇树遥操（采轨迹）拼在一起看，国产具身的「数据工程」栈正在成形：记忆、遥操、生成增广各占一层。U1 的多视角统一在真机训练里跑通，也说明生成模型开始从「演示视频」变成「数据工厂」。",
-      tags: ["小米", "具身智能", "多视角生成", "数据增广", "开源"],
-      url: "https://www.ithome.com/1/035/837.htm",
-      image: "images/news/n359.jpg",
-      imageCap: "Xiaomi-Robotics-U1 编辑效果（图源：IT之家/小米）",
-      highlight: false
-    },
-
-{
-id: "n395", cat: "大模型厂商", source: "网易科技/智源社区", date: "2026-12-02",
-      title: "清华系聆芯智语发布全双工语音模型 LingX-Live-1：τ-Voice 2.0 得分 80.7% 超 GPT-Live-1",
-      summary: "12 月 2 日清华产学研孵化的聆芯智语推出自研全双工实时语音交互大模型 LingX-Live-1（网易科技/智源社区报道）：在 AA 语音智能体任务评测 τ-Voice 2.0 中得分 80.7%、超过 GPT-Live-1 的 80.4%；对话动态能力评测 98.8%（28 个模型中排第二）；航空/零售/电信三类客服场景分别为 76.7%/70.7%/94.7%。原生全双工 Thinker–Talker 架构，边听边说边办事，能区分「嗯」是附和还是抢话；前后台推理解耦，后台 Harness 承担记忆、任务管理与定时提醒。以企业级 API 服务，未开源。",
-      detail: "发布：12 月 2 日；网易科技、智源社区报道（团队此前 9 月已推出 LingX-TTS）。\n成绩：τ-Voice 2.0 得分 80.7%（GPT-Live-1 为 80.4%，榜单展示的厂商前列口径）；Conversational Dynamics 98.8%、28 个模型中排第二；航空/零售/电信客服场景 76.7%/70.7%/94.7%。\n架构：原生全双工 Thinker–Talker；前后台推理解耦——前台处理简单查询与工具调用，后台 Harness 承担记忆、任务管理与定时提醒，支持多任务并行；打断理解（区分附和与抢话）。\n团队：创始人黄民烈——清华计算机系长聘教授、2027 年度 IEEE Fellow 提名口径；曾创办聆心智能（后被智谱收购），2026 年 5 月二次创业成立聆芯智语。\n渠道：lingx.cn 可体验；企业级 API 服务，未开源。\n端侧视角：全双工语音赛道从巨头独跑变「清华系＋初创」混战——与 GPT-Live-1 差 0.3 个百分点的意义不在名次，而在国产小团队第一次在 τ-Voice 这类实测榜上够到第一梯队；前后台解耦＋Harness「后台办事」的架构，正是手机与眼镜上语音智能体需要的形态。",
-      tags: ["聆芯智语", "全双工", "语音交互", "τ-Voice", "清华"],
-      url: "https://www.163.com/dy/article/LD5OV2GD0556D8SL.html",
-      image: "images/news/n395.jpg",
-      imageCap: "LingX-Live-1（图源：网易科技）",
-      highlight: false
-    },
-
-{
-id: "n393", cat: "AI硬件", source: "IT之家/C114", date: "2026-12-02",
-      title: "魅族回应新机入网：非手机而是端侧 AI 硬件「AI 小方块」，4 英寸屏配 Flyme AIOS",
-      summary: "魅族型号 M2621Q 设备完成工信部入网（支持 4G）引发「魅族手机复活」猜测，官方回应：并非传统手机，而是端侧 AI 硬件「AI 小方块」，目前处于系统端测试阶段、预计很快上市（IT 之家/C114/蓝鲸新闻多源）。产品搭载 4 英寸屏幕、运行 Flyme AIOS，主打 AI 协同办公——在本地完成部分模型推理与交互；保护壳已先行登陆众筹平台。魅族国内手机业务此前已基本停止，该品被视为其转型 AI 硬件的重要单品。",
-      detail: "入网：型号 M2621Q，支持 4G；工信部入网引发新机猜测。\n回应：非传统手机，为端侧 AI 硬件「AI 小方块」，系统端测试中、预计很快上市。\n配置：4 英寸屏幕；Flyme AIOS；主打 AI 协同办公，本地完成部分模型推理与交互。\n花絮：保护壳先在众筹平台上线。\n背景：魅族国内手机业务基本停止后的 AI 硬件转型单品。\n端侧视角：手机厂停更手机后的第一条活路是袖珍 AI 终端——与 Meta Muse Charm（口袋随身）、PANDAER 豆小宝 Pocket AI（青少年）拼出「非手机端侧设备」新品类带；4 英寸屏＋Flyme AIOS 意味着它更像带屏智能体口袋机而非智能音箱，上市定价与端云分工待观测。",
-      tags: ["魅族", "AI小方块", "端侧AI硬件", "Flyme AIOS", "入网"],
-      url: "https://www.ithome.com/1/035/712.htm",
-      image: "images/news/n393.jpg",
-      imageCap: "魅族 AI 小方块入网信息（图源：IT 之家）",
-      highlight: false
     }
   ],
 papers: [
