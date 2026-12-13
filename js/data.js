@@ -15,20 +15,44 @@ const WEEKLY_DATA = {
 
   meta: {
     issue: "2026 · 第 51 期",
-    weekRange: "2026.12.05 — 2026.12.11 · 近 7 天",
-    updated: "2026-12-11",
-    status: "rolling",
-      editorsNote: "近 7 天聚焦：AI 眼镜超级周迎来兑现货——小米 18 与 AI 眼镜 Pro 同场发布（2nm 骁龙 8 至尊版六代、NPU 推理性能＋80%，5499 元起；眼镜 Pro 眼动追踪「见你所见」＋金融级虹膜支付，国补价 2379 元，高通官宣搭载第一代骁龙 AR1+ 支持端侧模型），三星×谷歌 Intelligent Eyewear 同日在韩美开售（Gemini 上镜、395 美元起、无屏 41 克、兼容 iPhone），雷鸟随即甩出第四代全彩光学系统「夏威夷」（0.15cm³ 全球最小量产全彩光机、DUV 光刻造波导，iO+ 眼镜 45 克春季发布），此前出货已破 100 万台并完成 C 轮融资；光波导厂商莫界科技累计融资 10 亿元、把可量产有显眼镜做到 25 克。模型侧：MiniMax MFlashKV（KV 缓存搬进 NVMe 固态、存储单价较 HBM 低约 99.4%）、微软 Sico-GUI 端侧 GUI 智能体、联汇 VLX-Decide（端侧决策 97 毫秒），小米公开首个循环大模型 MiMiMo（700B 规模、0.74% 参数增量实现 38% 深度扩展效果），宇树开源机器人技能库 UnitreeRobotSkills——免训练调现成大模型，一句话让机器人绘画下棋。芯片与整机：高通独立 AI 协处理器并收购眼动追踪公司见臻，地瓜芯片出货破 1000 万颗，华硕 128GB 统一内存 ProArt 创14 国行 38999 元（国补 37499 元）开售；Nothing 发布首款 AI 原生录音耳机 Ear (note)，Meta Muse 登陆欧盟并计划数月内接入智能眼镜，彭博爆料苹果加码 2027 机械臂版 HomeView。\n今日新增：雷鸟第四代全彩光学系统与宇树 UnitreeRobotSkills 技能库开源；本周论文换血 8 篇上新。",
+    weekRange: "2026.12.07 — 12.13",
+    updated: "2026-12-13",
+    status: "final",
+      editorsNote: "本期聚焦：AI 眼镜超级周全面兑现——小米 18 与 AI 眼镜 Pro 同场发布（2nm 骁龙 8E6、NPU 推理＋80%，5499 元起、首销当晚大内存版三平台售罄；眼镜 Pro 眼动追踪＋金融级虹膜支付国补 2379 元，高通官宣骁龙 AR1+ 端侧模型）；三星×谷歌 Intelligent Eyewear 韩美开售（395 美元起、兼容 iPhone）；雷鸟甩出第四代全彩光学「夏威夷」（0.15cm³ 全球最小量产全彩光机、DUV 光刻造波导，iO+ 45 克春季发布）；Rokid Color 双目全彩＋手势戒指上 Kickstarter（4K 拍摄、4999 元起）。端侧开源潮再加速：宇树 UnitreeRobotSkills 免训练技能库（一句话让机器人绘画下棋）、Kakao 端侧全模态 Kanana-2-o-1.3B（13 亿参数手机本地看听读、韩语基准胜 8B/9B）、微信 WeMM-Embedding-Omni 全模态向量五档（「搜声音找视频」）、硅心 aiXdecision-4B 决策模型（SWE 基准 92.5% 超 GPT-6 Luna）、Cohere Transcribe 2.0 Nano（450M 端侧语音识别击败旧版 2B）。芯片与算力：MiniMax MFlashKV 把 KV 缓存搬进 NVMe（单价较 HBM 低约 99.4%），天数智芯同期披露 KV Cache 提速 21 倍，昇腾开源软件大会披露 M4×昇腾单 Token KV 容量降 4 倍、昇腾累计发货超百万；高通收购眼动追踪公司见臻，地瓜芯片出货破 1000 万颗。OpenAI 发布新旗舰 GPT-6.3 Astra（原生音视频感知＋可自主工作超一天的持久模式），苹果 HomeView 27.3 首次向 ChatGPT/Claude/Gemini 等六款 AI 助手开屏、彭博曝光 2027 机械臂版桌面机器人；Nothing 首款 AI 原生录音耳机、Meta Muse 登陆欧盟、华硕 128GB 统一内存创 14 国行开售。",
 
   },
 
   /* ---------------- 板块一：本周资讯（仅最近一周） ---------------- */
 news: [
 {
+id: "n420", cat: "行业关注事件", source: "IT之家/凤凰科技/C114", date: "2026-12-13",
+      title: "昇腾开源软件大会：DeepSeek、Kimi、MiniMax 集体披露昇腾适配成果，单 Token KV 容量降 4 倍",
+      summary: "12 月 12 日华为在北京举办 2026 昇腾开源软件大会（主题「AI 新时代 共建新生态」），DeepSeek、Kimi、MiniMax 等头部大模型厂商 12 月 13 日集中披露与昇腾的合作成果（IT 之家/凤凰/C114 多源）：MiniMax M4 联合昇腾创新 MSA2 与 MFlashKV 技术，芯模协同＋算子优化使单 Token 所需 KV 缓存容量下降 4 倍，K3.1 Pro 已在昇腾超节点完成 0Day 推理适配；中电信 Xing4.1-Preview 千亿参数 MoE 针对昇腾超节点深度亲和设计。华为提供数十万张开发板与数万卡社区算力，称将支撑下一代 10T 级模型预训练。",
+      detail: "大会：12 月 12 日北京中关村国际创新中心，华为副总裁、计算产品线总裁张熙伟致辞；12 月 13 日合作成果集中披露。\n芯模协同：MiniMax M4×昇腾——MSA2＋MFlashKV 联合创新（KV 缓存搬进 NVMe 的技术本周已另收），芯模协同与算子优化使单 Token 所需 KV 容量下降 4 倍；K3.1 Pro 完成昇腾超节点 0Day 推理适配。\n运营商：中电信 Xing4.1-Preview（千亿参数 MoE）针对昇腾超节点深度亲和设计，后续联合研发更大规模超节点集群。\n生态：MiniMax、科大讯飞、中国联通、中国移动、中国电信等参与开源软件生态共建倡议；昇腾全面拥抱 Triton、PyTorch、vLLM、SGLang、verl 等三方开源社区。\n资源：提供数十万张开发板、数万卡社区算力资源，称支撑下一代 10T 级模型预训练；华为徐直军 12 月 12 日同期披露——昇腾累计发货已超百万，华为全年营收有望首破万亿元。\n端侧视角：「国芯训国模」从口号进入工程账本——单 Token KV 容量降 4 倍直接改写国产算力上跑长上下文的成本公式，KV 缓存正是端侧与边缘设备跑大模型的第一瓶颈；K3.1 Pro 的 0Day 适配意味着国产旗舰模型与国产算力的适配周期从月级压到天级，这条「模型-芯片」协同链路才是 MFlashKV 们持续优化的底座。",
+      tags: ["昇腾", "开源生态", "MiniMax", "芯模协同", "国产算力"],
+      url: "https://www.ithome.com/1/041/108.htm",
+      image: "images/news/n420.jpg",
+      imageCap: "2026 昇腾开源软件大会（图源：IT 之家）",
+      highlight: true
+    },
+
+{
+id: "n421", cat: "AI硬件", source: "9to5Google/海外科技媒体", date: "2026-12-12",
+      title: "Rokid Color 双目全彩 AI 眼镜上 Kickstarter：4K 拍摄＋手势戒指免语音交互，众筹价 4999 元起",
+      summary: "12 月 12 日 Rokid 新品 Rokid Color 登陆 Kickstarter（9to5Google 前瞻＋Technology Org 等多源）：双镜片全彩显示，升级现有 Rokid Glasses 的单眼绿色单色方案；配备 Dolby Audio、4K 拍照与视频、双向实时翻译（字幕上屏）与全彩导航；随附手势戒指——拇指食指搓动即可完成滚动与选择，无需语音或触摸。海外报道众筹价 4999 元人民币起、整机 55 克，官方国内定价与发售日未公布。",
+      detail: "发布：Kickstarter 众筹 12 月 12 日上线；9to5Google 12 月 11 日前瞻报道，海外媒体 12 月 13 日跟进价格口径。\n显示：双镜片全彩显示——现有 Rokid Glasses（With Display）为单眼绿色单色、仅能语音操作，Color 版显示与交互全面升级。\n交互：手势戒指——拇指与食指搓动完成滚动/滑动/选择，交互不依赖触摸戒指表面（思路接近 Meta Ray-Ban Display 的神经腕带，区别于 Even Realities G2 的触摸板戒指）；健康功能由戒指传感器承载。\n影像/音频：4K 拍照与视频；Dolby Audio 扬声器；双向实时翻译＋实时字幕上屏；全彩逐向导航。\n价格：海外报道众筹价 4999 元人民币起、整机约 55 克（shattered.io 口径）；国内定价与正式发售日未公布（9to5Google 12 月 11 日口径）。\n端侧视角：Rokid Color 把「显示派」AI 眼镜的交互从语音优先转向手势优先——戒指免语音意味着会议、图书馆等静默场景的可用性大增；与本周雷鸟「夏威夷」全彩光机、三星/谷歌无屏眼镜同框，AI 眼镜超级周把三条路线（全彩光机、双目显示、无屏拍摄）全部摆上桌面；Kickstarter 出海也是国产 AI 眼镜跳出国内价格战、试水全球市场的路径样本。",
+      tags: ["Rokid", "全彩显示", "手势戒指", "AI眼镜", "Kickstarter"],
+      url: "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
+      image: "images/news/n421.jpg",
+      imageCap: "Rokid Color 与手势戒指（图源：9to5Google）",
+      highlight: false
+    },
+
+{
 id: "n414", cat: "AI硬件", source: "IT之家/雷峰网", date: "2026-12-11",
       title: "雷鸟发布第四代全彩光学系统「夏威夷」：0.15cm³ 全球最小量产全彩光引擎，DUV 光刻造波导",
       summary: "12 月 11 日晚雷鸟创新举办 iO 系列技术发布会，发布代号「夏威夷」的第四代彩色光学系统（IT 之家/雷峰网/快科技/凤凰多源）：「萤火光引擎 2.0」把全彩光机体积压至 0.15 立方厘米——号称全球量产最小的彩色光引擎，单块 Micro LED 屏面积较上代缩小约 31.3%、峰值亮度 700 万尼特、6350 PPI；「蓝湖光波导 DUV」首次用深紫外光刻机制造光波导（光刻胶/曝光/显影/刻蚀替代纳米压印），显示区透过率 94%。量产侧光环二号合色机日产能超 200 副、精度 99.7%。",
-      detail: "发布：12 月 11 日 19 时 30 分 iO 系列技术发布会，主题「把世界压缩到 0.15cm³」。\n光引擎：萤火光引擎 2.0——全彩光机体积仅 0.15cm³（全球量产最小口径；凤凰评测口径：较上代缩小近 60%）；单块 Micro LED 屏面积较上代缩小约 31.3%、棱镜短边仅 3 毫米、杂光减少 35%；峰值亮度 700 万尼特、6350 PPI、1670 万色、色彩均匀性超 90%、60Hz 刷新、功耗降 36%。\n波导：蓝湖光波导 DUV——首次引入 DUV（深紫外）光刻机执行光刻胶/曝光/显影/刻蚀全流程，替代传统纳米压印工艺，平整性、均匀性更好且提高良率；显示区透过率 94%、非显示区 99%。\n量产：光环二号合色机日产能超 200 副、精度 99.7%；2027 年将投放至少 35 台。\n背景：与出货破 100 万台、C 轮融资同周——「里程碑-融资-技术」三连击；首发该系统的 iO+ 全彩 AI 眼镜同场亮相——整机 45 克、等效 2 米处 32 英寸 1:1 画面、峰值亮度 2200 尼特，支持双目/单目全彩切换（步行双目、骑车单目）与空间景深，星云/摩卡两配色，将于春季正式发布（IT 之家 12 月 11 日 iO+ 亮相报道）。\n端侧视角：0.15cm³ 意味着全彩光机第一次小到能藏进普通镜框——AI 眼镜「显示派」与小米 Pro 代表的「无屏派」同周正面对垒；DUV 光刻入局波导制造是真正的行业变量：把半导体量产工艺带进光学行业，良率与一致性不再靠手调；2027 年至少 35 台合色机的产能规划，就是雷鸟给「全彩普及」开出的时间表。",
+      detail: "发布：12 月 11 日 19 时 30 分 iO 系列技术发布会，主题「把世界压缩到 0.15cm³」。\n光引擎：萤火光引擎 2.0——全彩光机体积仅 0.15cm³（全球量产最小口径；凤凰评测口径：较上代缩小近 60%）；单块 Micro LED 屏面积较上代缩小约 31.3%、棱镜短边仅 3 毫米、杂光减少 35%；峰值亮度 700 万尼特、6350 PPI、1670 万色、色彩均匀性超 90%、60Hz 刷新、功耗降 36%。\n波导：蓝湖光波导 DUV——首次引入 DUV（深紫外）光刻机执行光刻胶/曝光/显影/刻蚀全流程，替代传统纳米压印工艺，平整性、均匀性更好且提高良率；显示区透过率 94%、非显示区 99%、色差 ΔE 为 2（雷峰网口径）。\n量产：光环二号合色机日产能超 200 副、精度 99.7%；2027 年将投放至少 35 台。\n背景：与出货破 100 万台、C 轮融资同周——「里程碑-融资-技术」三连击；首发该系统的 iO+ 全彩 AI 眼镜同场亮相——整机 45 克、等效 2 米处 32 英寸 1:1 画面、峰值亮度 2200 尼特，支持双目/单目全彩切换（步行双目、骑车单目）与空间景深，星云/摩卡两配色，将于春季正式发布（IT 之家 12 月 11 日 iO+ 亮相报道）。\n端侧视角：0.15cm³ 意味着全彩光机第一次小到能藏进普通镜框——AI 眼镜「显示派」与小米 Pro 代表的「无屏派」同周正面对垒；DUV 光刻入局波导制造是真正的行业变量：把半导体量产工艺带进光学行业，良率与一致性不再靠手调；2027 年至少 35 台合色机的产能规划，就是雷鸟给「全彩普及」开出的时间表。",
       tags: ["雷鸟创新", "全彩光引擎", "光波导", "DUV光刻", "AI眼镜"],
       url: "https://www.ithome.com/1/040/739.htm",
       image: "images/news/n414.jpg",
@@ -40,7 +64,7 @@ id: "n414", cat: "AI硬件", source: "IT之家/雷峰网", date: "2026-12-11",
 id: "n415", cat: "AI硬件", source: "IT之家/快科技", date: "2026-12-11",
       title: "宇树开源机器人技能库 UnitreeRobotSkills：一句话让机器人绘画下棋，免训练调用现成大模型",
       summary: "12 月 11 日宇树在 GitHub 开源机器人技能库 UnitreeRobotSkills（IT 之家/快科技/C114 多源）：每个技能由 SKILL.md 技能文档与配套代码工具构成，首批 10 个技能、8 类任务——绘画、下棋、整理桌面等，全部在 R1-D、R1-7a、G1-D 三类以上本体真机实测通过。技术路线是「无需采集数据、无需训练模型」：技能接入 DeepSeek-Harness、Claude Code、Codex 三种智能体框架，调用 DeepSeek、Qwen、Claude、GPT 等四系列现成大模型执行，官方称更多技能将持续更新。",
-      detail: "开源：12 月 11 日宣布，托管于 GitHub（unitreerobotics/unitree_robotskills）；技能由 SKILL.md 文档与相关代码工具构成。\n技能：现有 10 个技能、8 类任务——绘画、下棋、整理桌面等；宇树称后续持续更新。\n路线：无需采集数据、无需训练模型——技能接入三种智能体框架（DeepSeek-Harness、Claude Code、Codex），调用 DeepSeek、Qwen、Claude、GPT 四系列现成大模型执行任务。\n本体：R1-D、R1-7a、G1-D 三类以上机器人，每个技能均经宇树真机实测通过。\n端侧视角：技能库把「机器人学会新技能」从「采集数据-训练模型-部署」重构成「写技能文档＋调大模型接口」——大模型当大脑、本体只管执行，与 VLA 训练派的百万级真机数据路线形成正面分流；代价是技能执行依赖云端大模型的时延与网络，绘画、下棋这类低频动作可容忍，整理桌面级别的精细操作要靠端侧模型接管——技能框架开源意味着机器人技能生态第一次可以像软件包一样迭代分发。",
+      detail: "开源：12 月 11 日宣布，托管于 GitHub（unitreerobotics/unitree_robotskills），Apache-2.0 协议；技能由 SKILL.md 文档与相关代码工具构成，遵循 agentskills.io 开放 Agent Skills 标准。\n技能：发布会口径 10 个技能、8 类任务——绘画、下棋、整理桌面等；官方仓库 12 月 12 日已更新至 16 个技能、14 类任务（新增导航、做三明治、叠衬衫、开窗帘等），持续更新中。\n路线：无需采集数据、无需训练模型——技能接入三种智能体框架（DeepSeek-Harness、Claude Code、Codex），调用 DeepSeek、Qwen、Claude、GPT 四系列现成大模型执行任务。\n本体：R1-D、R1-7a、G1-D 三类以上机器人，每个技能均经宇树真机实测通过。\n端侧视角：技能库把「机器人学会新技能」从「采集数据-训练模型-部署」重构成「写技能文档＋调大模型接口」——大模型当大脑、本体只管执行，与 VLA 训练派的百万级真机数据路线形成正面分流；代价是技能执行依赖云端大模型的时延与网络，绘画、下棋这类低频动作可容忍，整理桌面级别的精细操作要靠端侧模型接管——技能框架开源意味着机器人技能生态第一次可以像软件包一样迭代分发。",
       tags: ["宇树", "UnitreeRobotSkills", "具身智能", "机器人技能", "开源"],
       url: "https://www.ithome.com/1/040/732.htm",
       image: "images/news/n415.jpg",
@@ -49,15 +73,75 @@ id: "n415", cat: "AI硬件", source: "IT之家/快科技", date: "2026-12-11",
     },
 
 {
+id: "n416", cat: "大模型厂商", source: "每日经济(韩)/DigitalToday", date: "2026-12-11",
+      title: "Kakao 开源端侧全模态模型 Kanana-2-o-1.3B：13 亿参数手机本地看听读，韩语基准胜 8B/9B 对手",
+      summary: "12 月 11 日韩国 Kakao 在 Hugging Face 开源自研端侧全模态模型 Kanana-2-o-1.3B（每日经济/DigitalToday/金融新闻三家韩媒报道）：仅 13 亿参数，可在智能手机等算力受限设备本地同时理解文本、图像与音频，全程无需外部服务器。Kakao 自测韩语图像理解 74.1 分——比 Naver 80 亿参数的 HyperCLOVA X Seed Omni 高 13.1 分；韩语音频 65.6 分，超过 Krafton 90 亿参数的 Raon Speech 9B。",
+      detail: "发布：12 月 11 日开源上架 Hugging Face；每日经济（mk.co.kr）、DigitalToday、金融新闻三家韩媒同日报道。\n规格：Kanana-2-o-1.3B——13 亿参数端侧全模态（omnimodal）模型，手机本地运行文本/图像/音频三模态推理，无需外联服务器；拍照＋语音提问即可同时理解图像与问题并作答。\n成绩：Kakao 自测基准——韩语图像理解 74.1 分（HyperCLOVA X Seed Omni 8B ＋13.1 分）、韩语音频 65.6 分（Raon Speech 9B ＋0.3 分），均以小胜大。\n自研：从视觉/音频编码器、音频分词器、解码器到语音合成模块全部自研，面向韩语优化的端侧全模态实现（Kakao 统一基座模型性能负责人 Noh Byeong-seok 口径）。\n背景：Kakao 的 Kanana 系列今年 7 月已发布四款轻量模型（1.3B/3B Base 与 Instruct），本次 2-o 为端侧全模态开源续作。\n端侧视角：13 亿参数塞下三模态，卖点不是分数而是「手机本地、无服务器」的架构承诺——照片与音频不出设备、弱网可用、省下服务器推理成本；Kakao Talk 的国民级入口一旦接入，韩国端侧 AI 分发规模一夜起量，与 Naver、Krafton 的「三国杀」把端侧全模态卷进 2B 以下区间。",
+      tags: ["Kakao", "Kanana", "端侧全模态", "开源", "韩国AI"],
+      url: "https://www.mk.co.kr/en/it/12231852",
+      image: "images/news/n416.jpg",
+      imageCap: "Kanana-2-o-1.3B（图源：每日经济）",
+      highlight: false
+    },
+
+{
+id: "n419", cat: "大模型厂商", source: "OpenAI公告/The Verge", date: "2026-12-11",
+      title: "OpenAI 发布新旗舰 GPT-6.3 Astra：原生音视频感知，持久模式可自主工作超过一天",
+      summary: "12 月 11 日 OpenAI 发布 Astra 系新旗舰 GPT-6.3 Astra（官方社区公告＋The Verge/VentureBeat 等多源）：首次原生感知动作与声音——直接理解语音、背景声、画面运动与屏幕事件之间的关联，不依赖转写与单帧截图；持久模式让模型在 Codex 与 Responses API 中独立工作「有时超过一天」自行试错打磨；API 服务提速 25%，Terminal-Bench 4.1 上以约 Claude Fable 5.2 十分之一的成本胜过 Gemini 4 Neon 与 Fable 5.2，定价不变。",
+      detail: "发布：12 月 11 日晚官方社区公告，向 ChatGPT Plus/Pro/Business/Edu/Enterprise 滚动推送；API 型号 gpt-6.3-astra。\n感知：首次原生音视频——语音、背景声、画面运动、屏幕事件进入同一上下文，可捕捉转写文本与单帧截图会漏掉的细节（官方公告口径）；音视频理解经 Responses API 与 Agents API 提供。\n持久模式：Codex 与 Responses API 引入——给模型更长的独立工作时间（有时超过一天），自行测试方案并打磨结果；中文财经报道称分析师认为长时间自主试错＋机电仿真能力将加速机器人端侧落地（分析师口径，官方公告未提机器人与端侧部署）。\n效率：API 服务速度快 25%；Terminal-Bench 4.1 胜 Gemini 4 Neon 与 Claude Fable 5.2、每任务成本约为 Fable 的十分之一；定价不变——输入 8 美元/百万 token、缓存 0.4 美元、输出 40 美元；Plus/Pro/Business 用量配额为 GPT-6.2 Astra 的 3 倍。\n端侧视角：原生音视频是给多模态管线「砍中间件」——转写、字幕、抽帧三件套不再是必需品，这对本地多模态智能体是同样的架构启示；持久模式把「一次问答」变成「一段自主工作」，智能体任务粒度从分钟级跳到天级；旗舰能力在提速与降价的双向下，正被压进终端可及的价格带。",
+      tags: ["OpenAI", "GPT-6.3", "Astra", "原生多模态", "持久模式"],
+      url: "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+      image: "images/news/n419.jpg",
+      imageCap: "GPT-6.3 Astra（图源：The Verge）",
+      highlight: true
+    },
+
+{
+id: "n417", cat: "端侧Agent", source: "智东西/GitHub", date: "2026-12-11",
+      title: "北大系创企开源 aiXdecision-4B 决策模型：SWE 决策基准 92.5% 超 GPT-6 Luna，Apache-2.0 附 Claude Code 技能",
+      summary: "12 月 11 日北大系创企硅心科技（aiXcoder）开源软件工程决策模型 aiXdecision-4B（智东西报道＋GitHub/Hugging Face 一手验证）：基于 Qwen3.5-4B 底座，在覆盖 20 类软件工程决策任务、4,000 题的 SWE4000 基准上以 92.50% 准确率居 10 款参评模型第一，超过 Jev 1.14 API（91.60%）与 GPT-6 Luna Decisions API（89.38%）；权重上架 Hugging Face，Apache-2.0 协议，同步开源推理代码、评测数据集与 6 个可接入 Claude Code 的技能。",
+      detail: "开源：12 月 11 日宣布，GitHub（aixcoder-plugin/aiXdecision-4b）与 Hugging Face（aiXdecision-261115）双上架，Apache-2.0 协议；评测数据集 SWE-DecisionBench 同步开源。\n背景：硅心科技孵化自北京大学软件工程研究所，此前已推出 aiXcoder-7B 编程模型与 aiXapply/aiXcompact/aiXpruner 等 4B 系列。\n评测：SWE4000（4,000 题、20 类任务）92.50% 第一；DecisionBench 公开集（23,900 题）81.32%，领先 Jev 1.14（73.79%）与 GPT-6 Luna Decisions（74.49%）约 7 个百分点；Decision Index 0.4.1（140,178 个请求）67.53 分；同榜 4B 对手含 Karpo、StartLux、Decision 3.0 等。\n定位：承接智能体运行中的高频结构化判断——工具选择、上下文压缩、模型调度、工程规范检查，减少无效调用与 Token 成本；支持 PyTorch 与 vLLM 双后端，可部署在企业自有算力作 IDE 本地轻量助手。\n端侧视角：通用大模型管复杂推理、4B 专用小模型管高频判断的「决策分层」架构正从论文走向工程标配；92.50% 出自自家基准且对比的是 API 闭源模型，数字需第三方复核，但权重与评测集全开源、可复现；与本周联汇 VLX-Decide（决策 97 毫秒）、宇树技能库的「现成大模型＋轻量执行层」同构，「小决策模型」正在成为端侧智能体的新品类。",
+      tags: ["aiXdecision", "决策模型", "开源", "Claude Code", "端侧Agent"],
+      url: "https://github.com/aixcoder-plugin/aiXdecision-4b",
+      image: "images/news/n417.jpg",
+      imageCap: "aiXdecision-4B（图源：GitHub 仓库）",
+      highlight: false
+    },
+
+{
+id: "n418", cat: "大模型厂商", source: "IT之家/凤凰科技/新浪科技", date: "2026-12-10",
+      title: "微信视觉团队开源全模态向量模型 WeMM-Embedding-Omni：0.9B-35B-A3B 五档，「搜声音找视频」",
+      summary: "微信视觉团队开源全模态嵌入模型系列 WeMM-Embedding-Omni（12 月 9 日技术报告、10 日上架 GitHub 与 Hugging Face，IT 之家/凤凰/新浪多源）：把文本、图像、视觉文档、音频、视频映射进同一向量空间，共 0.9B 到 35B-A3B 五个尺寸；视频可连同音轨一起编码——输出向量同时含画面与声音信息，可用文字「搜声音找视频」。35B-A3B 版 MMEB-v3 得 65.4 分超过此前所有模型，最小 0.9B 版 MMEB 58.1，Apache-2.0 协议。",
+      detail: "发布：12 月 9 日发布技术报告（arXiv 2612.15097），12 月 10 日上线 GitHub（Tencent/WeMM-Embedding）与 Hugging Face；IT 之家/凤凰/新浪 12 月 11 日报道。\n能力：统一向量空间覆盖文本/图像/视觉文档/音频/视频五态；音频波形转 Log-Mel 频谱图经 Whisper 编码器按窗切分、线性投影入主干——每个视频帧旁都有那一刻的声音 token，实现音画联合编码与「搜声音找视频」。\n评测：35B-A3B（MoE 结构）MMEB-v3 65.4 分、官方称明显超过此前所有模型；0.9B 版 MMEB 58.1、音频与音视频基准 MAEB 59.7／MVEB 63.2／MVEB-TV 62.1——整个系列较现有基线高近 10 分。\n协议：权重与微信所写代码 Apache-2.0，第三方组件保留原许可；输出向量维度可调。\n前代：WeMM-Embedding（9 月开源）只处理图像/视频/文字，Omni 版新增音频与音画联合。\n端侧视角：0.9B 档把「全模态检索」压进手机与可穿戴的算力预算内——嵌入模型是端侧记忆检索（RAG、个人知识库）的底座件，音画联合编码让眼镜、车载这类天然带麦克风的多模态终端第一次能按声音搜内容；五档尺寸同时覆盖云与端，腾讯把「向量层」做成了可整体移植的组件。",
+      tags: ["微信", "WeMM-Embedding-Omni", "全模态", "向量模型", "开源"],
+      url: "https://www.ithome.com/1/040/675.htm",
+      image: "images/news/n418.jpg",
+      imageCap: "WeMM-Embedding-Omni（图源：GitHub 仓库）",
+      highlight: false
+    },
+
+{
+id: "n422", cat: "AI硬件", source: "MacRumors/9to5Mac/PCMag", date: "2026-12-10",
+      title: "苹果 HomeView 27.3 更新：首次向第三方 AI 助手开屏，ChatGPT/Claude/Gemini/Grok 六款上桌",
+      summary: "12 月 10 日苹果智能家居显示屏 HomeView 推送 27.3 系统更新（MacRumors/9to5Mac/PCMag/The Next Web 四源）：发售以来的首次功能大更新，第一次支持运行第三方 AI 助手应用——ChatGPT、Claude、Copilot、Gemini、Grok 与 Perplexity 六款齐上；另新增声景（Soundscapes）应用与门锁 Bug 修复，更新需配对运行 iOS 27.3 的 iPhone。",
+      detail: "更新：HomeView 27.3 于 12 月 10 日推送，是这款 11 月发售的智能显示屏首个功能更新（The Next Web 口径）。\nAI 应用：首次开放第三方 AI 助手——ChatGPT（OpenAI）、Claude（Anthropic）、Copilot（微软）、Gemini（谷歌）、Grok（xAI）、Perplexity 六款；此前 HomeView 仅内置 Siri。\n其他：新增 Soundscapes 声景应用；修复门锁相关 Bug；需配对 iOS 27.3 的 iPhone。\n背景：彭博 12 月 8 日爆料苹果 2027 年机械臂版桌面机器人 J595——HomeView 是其前代形态，第三方 AI 上屏意味着苹果在为「桌面 AI 设备」铺应用生态。\n端侧视角：苹果给桌面设备开 AI 应用商店的动作，比机器人爆料更能说明方向——Siri 独占时代结束，苹果硬件第一次同时容纳六家大模型厂商同屏竞争；智能显示屏正从「音箱带屏」进化为「家庭端侧 AI 入口」，配合 2027 机械臂规划，桌面端侧 AI 的形态之争已在你家厨房台面上预演。",
+      tags: ["苹果", "HomeView", "AI应用", "智能家居", "桌面AI"],
+      url: "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update",
+      image: "images/news/n422.jpg",
+      imageCap: "HomeView 27.3（图源：9to5Mac）",
+      highlight: false
+    },
+
+{
 id: "n410", cat: "手机厂商", source: "IT之家/凤凰科技", date: "2026-12-10",
       title: "小米 18 发布：2nm 骁龙 8 至尊版六代＋徕卡双 2 亿像素，5499 元起（国补 4999 元）",
       summary: "12 月 10 日晚小米发布 2026 年度收官之作小米 18（IT 之家/凤凰科技/网易科技多源）：首发第六代骁龙 8 至尊版（2nm GAA，CPU 主频 5GHz，GPU 性能＋35%／功耗－40%，NPU 推理性能＋80%）；6.4 英寸超级像素屏（4000nits、0.99mm 四等边）；徕卡 2 亿主摄＋2 亿潜望长焦双大底；7250mAh 金沙江电池（硅碳 28%、928Wh/L）。12GB+256GB 定价 5499 元、国补后 4999 元，高配至 16GB+1TB 7499 元。",
-      detail: "发布：12 月 10 日 19 时发布会当场，IT 之家 19:40 快讯、凤凰/网易多源跟进。\n性能：第六代骁龙 8 至尊版（8E6）——2nm GAA 工艺、CPU 主频 5GHz、GPU 性能＋35% 且功耗－40%、NPU 推理性能＋80%、综合算力提升 15%。\n屏幕：6.4 英寸超级像素屏——全 RGB 无损排列、M11 发光材料、4000nits 峰值亮度、LTPO 1-120Hz、0.99mm 极窄四等边。\n影像：徕卡 2 亿像素主摄（1/1.28 英寸）＋徕卡 2 亿像素潜望长焦（1/1.56 英寸、原生 75mm、3.2 倍光学）＋5000 万超广角；传奇一瞬影像大模型、AI 光影重塑人像、35mm/75mm 镜头模拟。\n续航：7250mAh 金沙江电池——硅碳含量 28%、能量密度 928Wh/L、DOU 18.5 小时、2000 次循环后容量≥80%。\n定价：12+256GB 5499 元（国补 4999 元）；12+512GB 5999 元（首销 5799 元、首销＋国补 5299 元）；16+512GB 6499 元（首销 6299 元）；16+1TB 7499 元。\n其他：7514 超宽频赛博马达、49 个 4G/5G 频段、星辰通信覆盖 210＋国家和地区、AirPods 互联。\n端侧视角：NPU 推理性能＋80% 是本机最「端侧」的数字——旗舰 SoC 的军备竞赛正从 GPU 帧率转向 NPU 吞吐，为下一波本地多模态智能体留算力余量；4999 元国补价把 2nm 旗舰拉到「水桶机」价位段，超级小爱等端侧智能体的载体普及速度会跟着放量。",
+      detail: "发布：12 月 10 日 19 时发布会当场，IT 之家 19:40 快讯、凤凰/网易多源跟进。\n性能：第六代骁龙 8 至尊版（8E6）——2nm GAA 工艺、CPU 主频 5GHz、GPU 性能＋35% 且功耗－40%、NPU 推理性能＋80%、综合算力提升 15%。\n屏幕：6.4 英寸超级像素屏——全 RGB 无损排列、M11 发光材料、4000nits 峰值亮度、LTPO 1-120Hz、0.99mm 极窄四等边。\n影像：徕卡 2 亿像素主摄（1/1.28 英寸）＋徕卡 2 亿像素潜望长焦（1/1.56 英寸、原生 75mm、3.2 倍光学）＋5000 万超广角；传奇一瞬影像大模型、AI 光影重塑人像、35mm/75mm 镜头模拟。\n续航：7250mAh 金沙江电池——硅碳含量 28%、能量密度 928Wh/L、DOU 18.5 小时、2000 次循环后容量≥80%。\n定价：12+256GB 5499 元（国补 4999 元）；12+512GB 5999 元（首销 5799 元、首销＋国补 5299 元）；16+512GB 6499 元（首销 6299 元）；16+1TB 7499 元。\n热度：首销当晚白色大内存版本在官网、京东、天猫线上平台现货售罄，线下部分店铺仅剩少量现货（快科技口径）。\n其他：7514 超宽频赛博马达、49 个 4G/5G 频段、星辰通信覆盖 210＋国家和地区、AirPods 互联。\n端侧视角：NPU 推理性能＋80% 是本机最「端侧」的数字——旗舰 SoC 的军备竞赛正从 GPU 帧率转向 NPU 吞吐，为下一波本地多模态智能体留算力余量；4999 元国补价把 2nm 旗舰拉到「水桶机」价位段，超级小爱等端侧智能体的载体普及速度会跟着放量。",
       tags: ["小米18", "骁龙8至尊版", "2nm", "徕卡影像", "NPU"],
       url: "https://www.ithome.com/1/040/111.htm",
       image: "images/news/n410.jpg",
       imageCap: "小米 18 发布会（图源：IT 之家）",
-      highlight: false
+      highlight: true
     },
 
 {
@@ -184,11 +268,23 @@ id: "n402", cat: "端侧Agent", source: "IT之家/搜狐科技", date: "2026-12-
 id: "n403", cat: "大模型厂商", source: "IT之家/中国闪存市场", date: "2026-12-08",
       title: "MiniMax 开源 MFlashKV：GPU 直读 NVMe 固态的 KV 缓存引擎，存储单价较 HBM 低约 99.4%",
       summary: "12 月 8 日 MiniMax 开源面向 NVMe SSD 的高性能 KV 缓存 I/O 引擎 MFlashKV（IT 之家/中国闪存市场/C114 多源；MIT 协议、配套论文）：加速器（GPU/NPU）不经 CPU、直接对远端 NVMe SSD 中的 KV Block 发起异步读写；利用 MSA2 稀疏注意力提前两层选出所需 KV 块，SSD 读取与模型计算重叠，高并发下可追平 HBM 显存方案。KV 缓存存储介质单价较 HBM 降低约 99.4%（每 GB 成本：HBM 约 220 美元、DRAM 约 10-34 美元、SSD 约 1.25 美元）；已适配华为昇腾 950DT 与国产 SSD，是 M4 大模型的关键加速基础组件。",
-      detail: "开源：12 月 8 日开源并多源报道；MIT 协议；配套论文由 MiniMax 与北京高校合作发表。\n机制：GPU/NPU 绕过 CPU 直接异步读写远端 NVMe SSD 中的 KV Block；MSA2 稀疏注意力提前两层选出所需 KV 块，SSD 读取与模型计算重叠进行。\n性能：高并发测试中追平 HBM 显存方案。\n成本：KV 缓存介质单价较 HBM 降约 99.4%——每 GB 约 HBM 220 美元／DRAM 10-34 美元／SSD 1.25 美元。\n适配：华为昇腾 950DT＋国产 SSD；M4 的关键加速基础组件。\n端侧视角：KV 缓存是长上下文最吃显存的部分——把它挪到 SSD 且不牺牲吞吐，等于把「本地跑大模型的内存账」重算了一遍；M4「降低 HBM 依赖」的架构叙事这次给了开源实现，1.25 美元/GB 的存储单价对端侧工作站与车端都是实打实的成本曲线；下一个看点是 llama.cpp/MLX 侧谁能先把它带进消费级设备。",
+      detail: "开源：12 月 8 日开源并多源报道；MIT 协议；配套论文由 MiniMax 与北京高校合作发表。\n机制：GPU/NPU 绕过 CPU 直接异步读写远端 NVMe SSD 中的 KV Block；MSA2 稀疏注意力提前两层选出所需 KV 块，SSD 读取与模型计算重叠进行。\n性能：高并发测试中追平 HBM 显存方案。\n成本：KV 缓存介质单价较 HBM 降约 99.4%——每 GB 约 HBM 220 美元／DRAM 10-34 美元／SSD 1.25 美元。\n适配：华为昇腾 950DT＋国产 SSD；M4 的关键加速基础组件。\n呼应：同日国产 GPU 厂商天数智芯亦披露用 NVMe SSD 缓存 KV Cache、提速超 21 倍（快科技/新浪口径）——「KV 缓存下放存储」正从单点工程变成行业路线；昇腾大会（12 月 12 日）进一步披露 M4×昇腾芯模协同使单 Token KV 容量再降 4 倍。\n端侧视角：KV 缓存是长上下文最吃显存的部分——把它挪到 SSD 且不牺牲吞吐，等于把「本地跑大模型的内存账」重算了一遍；M4「降低 HBM 依赖」的架构叙事这次给了开源实现，1.25 美元/GB 的存储单价对端侧工作站与车端都是实打实的成本曲线；下一个看点是 llama.cpp/MLX 侧谁能先把它带进消费级设备。",
       tags: ["MiniMax", "MFlashKV", "KV缓存", "NVMe", "开源"],
       url: "https://www.ithome.com/1/038/307.htm",
       image: "images/news/n403.jpg",
       imageCap: "MiniMax MFlashKV（图源：IT 之家）",
+      highlight: false
+    },
+
+{
+id: "n423", cat: "大模型厂商", source: "Cohere官方/HuggingFace", date: "2026-12-07",
+      title: "Cohere 开源 Transcribe 2.0 Nano：450M 参数端侧语音识别，击败自家旧版 2B 模型",
+      summary: "12 月 7 日 Cohere 发布开源权重语音识别家族 Transcribe 2（官方博客+Hugging Face 权重上架）：其中 Nano 版仅 4.5 亿参数、可在消费级设备本地运行，官方称准确率超过自家上一代 20 亿参数模型；支持 14 种语言自动检测、词级时间戳与语音活动检测，与 2B 完整版同日开源。社区评价其为 Whisper 家族的有力替代。",
+      detail: "发布：12 月 7 日官方博客公布，权重上架 Hugging Face（CohereLabs/cohere-transcribe-2.0-nano），开放权重。\n规格：Nano 版 4.5 亿参数——面向边缘与本地设备设计，消费级硬件可跑；完整版 cohere-transcribe-2.0 为 20 亿参数。\n能力：14 种语言自动口语检测、词级时间戳、语音活动检测（VAD）；官方口径 Nano 准确率超过上一代 2B 模型。\n端侧视角：语音识别是端侧 AI 的高频刚需件——会议记录、采访转写这类隐私敏感场景「不出设备」是硬需求；450M 跑赢旧 2B 印证了端侧语音模型的压缩红利还在兑现，Whisper 在本地推理生态里的默认地位第一次遇到大厂开源正面对手；与本周 Kakao 1.3B 全模态、WeMM-Omni 0.9B 同框，「端侧小模型家族」正在按模态逐个补齐。",
+      tags: ["Cohere", "语音识别", "开源权重", "端侧ASR", "小模型"],
+      url: "https://cohere.com/blog/transcribe-2",
+      image: "images/news/n423.jpg",
+      imageCap: "Cohere Transcribe 2（图源：Cohere 官方博客）",
       highlight: false
     },
 
@@ -238,30 +334,6 @@ id: "n400", cat: "芯片厂商", source: "IT之家/电子发烧友", date: "2026
       image: "images/news/n400.jpg",
       imageCap: "地瓜机器人旭日 7 系列（图源：IT 之家）",
       highlight: false
-    },
-
-{
-id: "n397", cat: "AI硬件", source: "IT之家/腾讯新闻", date: "2026-12-06",
-      title: "PICO Space Pro 正式开售即售罄：多平台 10 秒告罄，当天开启新一轮预售",
-      summary: "12 月 6 日 0 点字节 PICO Space Pro 头显正式开售（IT 之家/腾讯新闻/搜狐）：多平台 10 秒内售罄，字节跳动宣布全部售罄后于上午 11 点开启新一轮预售，256GB 版 15999 元；首销期结束后按零售价预售、15999 元起。该机 12 月 2 日发布（264g 分体式、15999/17499 元两档），万元档首销告罄是国产 MR 头显的需求信号。",
-      detail: "开售：12 月 6 日 0 点正式开售；多平台 10 秒售罄（IT 之家口径）；字节宣布全部售罄、11:00 开启新一轮预售（搜狐）。\n价格：256GB 版零售价 15999 元（12 月 2 日发布时曾有限时首销价 13499 元；512GB 版 17499 元）；首销期结束按零售价限量预售 15999 元起（腾讯新闻）；预售预计 12 月 20 日左右到货、产能爬坡中。\n沿革：12 月 2 日发布——头显 264g 分体式架构，256GB 15999 元／512GB 17499 元。\n端侧视角：万元档头显「10 秒售罄」是 PICO 时隔两年多回归后的第一份需求答卷，与 2026 年高端 XR 供给回暖（谷歌智能眼镜 12 月 10 日开售、安卓 XR 生态起量）互为印证；下一观察点是预售转化与周出货口径。",
-      tags: ["PICO", "Space Pro", "MR头显", "开售", "售罄"],
-      url: "https://news.qq.com/rain/a/20261206A073DN00",
-      image: "images/news/n397.jpg",
-      imageCap: "PICO Space Pro（图源：腾讯新闻）",
-      highlight: false
-    },
-
-{
-id: "n390", cat: "芯片厂商", source: "凤凰科技/IT之家", date: "2026-12-05",
-      title: "高通宣布为手机/平板打造独立 AI 协处理器：近存计算架构，目标 2028 年本地跑千亿参数模型",
-      summary: "12 月 5 日中文多源报道（凤凰科技/快科技/搜狐/IT 之家；源头为高通 CEO 安蒙在瑞银全球科技与 AI 大会的透露、Android Headline 12 月 4 日首发）：高通正为智能手机与平板打造专用独立 AI 协处理器——作为辅助计算单元承接繁重 AI 运算，采用高带宽计算技术、处理核心贴近内存部署（近存计算思路），缩短数据传输路径以提升响应、降低延迟与功耗。目标 2028 年手机本地运行 1000 亿参数模型并实现全天候续航；芯片有望在 2027 年 3 月 MWC 推出。安蒙称本地 AI 不会取代云端，但可离线运行智能体与多步骤工作流。",
-      detail: "场合：高通 CEO 克里斯蒂亚诺·安蒙在瑞银全球科技与人工智能大会透露；Android Headline 12 月 4 日博文，中文 12 月 5 日多源跟进。\n架构：高带宽计算技术＋处理核心靠近内存（近存计算思路）——缩短数据传输路径、降延迟与功耗。\n目标：2028 年手机本地运行 1000 亿参数规模模型，全天候电池续航。\n节奏：有望 2027 年 3 月 MWC 面向手机与平板推出。\n定位：辅助计算单元承接重 AI 负载；本地不取代云端，支持离线智能体与多步骤后台工作流。\n对照：现旗舰第六代骁龙 8 超级至尊版内置 Hexagon NPU，端侧最高可跑 300 亿参数——独立协处理器把上限抬一个数量级。\n端侧视角：SoC 内置 NPU 跑到 30B 之后，高通把下一级算力做成独立伴芯——近存计算直指内存带宽这堵端侧最贵的墙；「本地千亿参数」若兑现，手机侧智能体的离线多步工作流才真正成立；MWC 2027 是第一个验收点。",
-      tags: ["高通", "AI协处理器", "近存计算", "千亿参数", "MWC"],
-      url: "https://tech.ifeng.com/c/8yalAynMZgF",
-      image: "images/news/n390.jpg",
-      imageCap: "高通独立 AI 协处理器（图源：凤凰科技）",
-      highlight: true
     }
   ],
 papers: [
