@@ -2,9 +2,9 @@
 
 > 每周只收**最近 7 天**的端侧 AI / AI 硬件 / 科研论文动态 ｜ [在线阅读](https://zzzzhenyu-spec.github.io/edgeai-weekly/)
 
-## 2026 · 第 51 期（2026.12.07 — 12.13）
+## 2026 · 第 52 期（2026.12.07 — 12.13 · 近 7 天）
 
-**近 7 天导读**：本期聚焦：AI 眼镜超级周全面兑现——小米 18 与 AI 眼镜 Pro 同场发布（2nm 骁龙 8E6、NPU 推理＋80%，5499 元起、首销当晚大内存版三平台售罄；眼镜 Pro 眼动追踪＋金融级虹膜支付国补 2379 元，高通官宣骁龙 AR1+ 端侧模型）；三星×谷歌 Intelligent Eyewear 韩美开售（395 美元起、兼容 iPhone）；雷鸟甩出第四代全彩光学「夏威夷」（0.15cm³ 全球最小量产全彩光机、DUV 光刻造波导，iO+ 45 克春季发布）；Rokid Color 双目全彩＋手势戒指上 Kickstarter（4K 拍摄、4999 元起）。端侧开源潮再加速：宇树 UnitreeRobotSkills 免训练技能库（一句话让机器人绘画下棋）、Kakao 端侧全模态 Kanana-2-o-1.3B（13 亿参数手机本地看听读、韩语基准胜 8B/9B）、微信 WeMM-Embedding-Omni 全模态向量五档（「搜声音找视频」）、硅心 aiXdecision-4B 决策模型（SWE 基准 92.5% 超 GPT-6 Luna）、Cohere Transcribe 2.0 Nano（450M 端侧语音识别击败旧版 2B）。芯片与算力：MiniMax MFlashKV 把 KV 缓存搬进 NVMe（单价较 HBM 低约 99.4%），天数智芯同期披露 KV Cache 提速 21 倍，昇腾开源软件大会披露 M4×昇腾单 Token KV 容量降 4 倍、昇腾累计发货超百万；高通收购眼动追踪公司见臻，地瓜芯片出货破 1000 万颗。OpenAI 发布新旗舰 GPT-6.3 Astra（原生音视频感知＋可自主工作超一天的持久模式），苹果 HomeView 27.3 首次向 ChatGPT/Claude/Gemini 等六款 AI 助手开屏、彭博曝光 2027 机械臂版桌面机器人；Nothing 首款 AI 原生录音耳机、Meta Muse 登陆欧盟、华硕 128GB 统一内存创 14 国行开售。
+**近 7 天导读**：近 7 天聚焦：AI 眼镜超级周全面兑现——小米 18 与 AI 眼镜 Pro 同场发布（2nm 骁龙 8E6、NPU 推理＋80%，5499 元起、首销当晚大内存版三平台售罄；眼镜 Pro 眼动追踪＋金融级虹膜支付国补 2379 元，高通官宣骁龙 AR1+ 端侧模型），三星×谷歌 Intelligent Eyewear 韩美开售（395 美元起、兼容 iPhone），雷鸟甩出第四代全彩光学「夏威夷」（0.15cm³ 全球最小量产全彩光机、DUV 光刻造波导，iO+ 45 克春季发布），Rokid Color 双目全彩＋手势戒指上 Kickstarter（4K 拍摄、4999 元起）。端侧开源潮加速：宇树 UnitreeRobotSkills 免训练技能库、Kakao 端侧全模态 Kanana-2-o-1.3B（13 亿参数手机本地看听读）、微信 WeMM-Embedding-Omni 全模态向量五档、硅心 aiXdecision-4B 决策模型（SWE 基准 92.5% 超 GPT-6 Luna）、Cohere Transcribe 2.0 Nano（450M 端侧语音识别）。芯片与算力：MiniMax MFlashKV 把 KV 缓存搬进 NVMe（单价较 HBM 低约 99.4%）、天数智芯同期提速 21 倍，昇腾开源软件大会披露 M4×昇腾单 Token KV 容量降 4 倍、昇腾累计发货超百万；高通收购眼动追踪公司见臻，地瓜芯片出货破 1000 万颗。OpenAI 新旗舰 GPT-6.3 Astra（原生音视频感知＋持久模式），苹果 HomeView 27.3 首次向六款 AI 助手开屏、彭博曝光 2027 机械臂桌面机器人；Nothing 首款 AI 原生录音耳机、Meta Muse 登陆欧盟、华硕 128GB 统一内存创 14 国行开售。 今日新增：昇腾开源软件大会、Rokid Color、Kakao Kanana-2-o、aiXdecision-4B、WeMM-Embedding-Omni、GPT-6.3 Astra、HomeView 27.3 与 Cohere Transcribe 2.0 Nano——第 51 期快照同步归档。
 
 ## 近 7 天速览
 
