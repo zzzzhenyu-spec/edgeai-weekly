@@ -15,15 +15,39 @@ const WEEKLY_DATA = {
 
   meta: {
     issue: "2026 · 第 52 期",
-    weekRange: "2026.12.07 — 12.13 · 近 7 天",
-    updated: "2026-12-13",
+    weekRange: "2026.12.08 — 2026.12.14 · 近 7 天",
+    updated: "2026-12-14",
     status: "rolling",
-      editorsNote: "近 7 天聚焦：AI 眼镜超级周全面兑现——小米 18 与 AI 眼镜 Pro 同场发布（2nm 骁龙 8E6、NPU 推理＋80%，5499 元起、首销当晚大内存版三平台售罄；眼镜 Pro 眼动追踪＋金融级虹膜支付国补 2379 元，高通官宣骁龙 AR1+ 端侧模型），三星×谷歌 Intelligent Eyewear 韩美开售（395 美元起、兼容 iPhone），雷鸟甩出第四代全彩光学「夏威夷」（0.15cm³ 全球最小量产全彩光机、DUV 光刻造波导，iO+ 45 克春季发布），Rokid Color 双目全彩＋手势戒指上 Kickstarter（4K 拍摄、4999 元起）。端侧开源潮加速：宇树 UnitreeRobotSkills 免训练技能库、Kakao 端侧全模态 Kanana-2-o-1.3B（13 亿参数手机本地看听读）、微信 WeMM-Embedding-Omni 全模态向量五档、硅心 aiXdecision-4B 决策模型（SWE 基准 92.5% 超 GPT-6 Luna）、Cohere Transcribe 2.0 Nano（450M 端侧语音识别）。芯片与算力：MiniMax MFlashKV 把 KV 缓存搬进 NVMe（单价较 HBM 低约 99.4%）、天数智芯同期提速 21 倍，昇腾开源软件大会披露 M4×昇腾单 Token KV 容量降 4 倍、昇腾累计发货超百万；高通收购眼动追踪公司见臻，地瓜芯片出货破 1000 万颗。OpenAI 新旗舰 GPT-6.3 Astra（原生音视频感知＋持久模式），苹果 HomeView 27.3 首次向六款 AI 助手开屏、彭博曝光 2027 机械臂桌面机器人；Nothing 首款 AI 原生录音耳机、Meta Muse 登陆欧盟、华硕 128GB 统一内存创 14 国行开售。\n今日新增：昇腾开源软件大会、Rokid Color、Kakao Kanana-2-o、aiXdecision-4B、WeMM-Embedding-Omni、GPT-6.3 Astra、HomeView 27.3 与 Cohere Transcribe 2.0 Nano——第 51 期快照同步归档。",
+      editorsNote: "近 7 天聚焦：AI 眼镜超级周余温与转折并存——小米 18 与 AI 眼镜 Pro 同场发布（2nm 骁龙 8E6、NPU 推理＋80%，首销当晚大内存版三平台售罄；眼镜 Pro 眼动追踪＋虹膜支付国补 2379 元），三星×谷歌眼镜韩美开售、雷鸟第四代全彩光学「夏威夷」（0.15cm³ 全球最小量产全彩光机）、Rokid Color 双目全彩上 Kickstarter；豆包手机上市仅三个月即下线系统级智能体服务，约 155 款应用拒接入的「生态墙」给智能体手机路线泼了第一盆冷水。端侧开源生态加速：讯飞星火端侧模型三个多月下载破千万（社区衍生占近六成）、宇树免训练技能库、Kakao 1.3B 端侧全模态、微信 WeMM-Omni 向量五档、硅心 aiXdecision-4B 决策模型。算力侧 MiniMax MFlashKV 把 KV 缓存搬进 NVMe（单价较 HBM 低约 99.4%），昇腾大会披露 M4×昇腾单 Token KV 容量再降 4 倍、昇腾发货超百万。OpenAI 新旗舰 GPT-6.3 Astra 原生音视频＋持久模式；苹果 HomeView 27.3 首次向七款 AI 助手开屏，古尔曼曝光 2027 苹果 AI 四件套（智能眼镜、桌面机器人、带摄像头的 AirPods），亚马逊确认 2027 便携 AI 设备——2027 端侧硬件超级年已在排队。\n今日新增：讯飞星火下载破千万、豆包智能体服务下线、苹果 2027 AI 阵容曝光与亚马逊 2027 便携设备确认。",
 
   },
 
   /* ---------------- 板块一：本周资讯（仅最近一周） ---------------- */
 news: [
+{
+id: "n426", cat: "行业关注事件", source: "财新/澎湃/财联社", date: "2026-12-14",
+      title: "豆包手机下线系统级智能体服务：上市仅三个月，「智能体手机」撞上生态墙",
+      summary: "12 月 14 日 22 时，字节跳动豆包手机助手的系统级智能体服务（含图形界面智能体）正式下线，官方口径仅「功能调整」（财新/澎湃/财联社/北京日报/潮新闻等超十家媒体跟进）：涉及努比亚 M153 与 NaviX Ultra 两款「豆包手机」，距上市仅约 90 天。业内归因生态墙——今年 10 月约 155 款第三方应用明确拒绝接入跨应用智能体操作，聊天、购物、外卖等高频场景缺入口，「端到端解决问题」的核心卖点被大幅削弱；系统级智能体调动不了应用权限、挑战沙盒隔离机制的合规争议也是背景。",
+      detail: "下线：豆包手机助手团队 12 月 14 日通知，当日 22 时停止系统级智能体服务，理由「功能调整」；努比亚客服对两款机型给出补偿方案。\n机型：努比亚 M153、NaviX Ultra——2026 年 9 月上市的两款「豆包手机」，定制系统级豆包智能体为核心卖点，上市约三个月即下线。\n原因：①生态墙——10 月约 155 款应用明确拒绝接入跨应用操作，部分应用出现登录异常、限制 AI 代操作，高频场景入口缺失；②权限与合规——智能体调动不了应用权限，系统级接管挑战应用沙盒隔离，涉及隐私、平台风控与生态边界争议（工信部信息通信经济专家委员会委员盘和林口径）。\n影响：财新评价「智能体手机难跑通」——字节软硬一体化、端到端解决问题的尝试收缩，「豆包手机」或将暂时落幕。\n端侧视角：这是端侧智能体路线迄今最清晰的一次受挫样本——技术跑得通（跨应用操作本身能实现），死在生态协同：155 款应用拒接入说明「系统级智能体」动了应用分发与账号体系的奶酪，单靠厂商一家推不动；对照同周荣耀/魅族把智能体做成「应用内切换」的温和路线、与 HomeView 借 CarPlay 通道接 AI 的苹果式迂回，「接管系统」与「被生态接纳」之间的张力要靠行业协议（如 A2A）或平台规则松绑来解，豆包交了第一笔学费。",
+      tags: ["豆包", "智能体手机", "努比亚", "生态墙", "端侧智能体"],
+      url: "https://m.thepaper.cn/newsDetail_forward_34694303",
+      image: "images/news/n426.jpg",
+      imageCap: "豆包手机助手下线通知（图源：澎湃新闻）",
+      highlight: true
+    },
+
+{
+id: "n424", cat: "大模型厂商", source: "IT之家/快科技", date: "2026-12-14",
+      title: "讯飞星火端侧模型开源三个多月下载破千万：社区衍生贡献近六成，海外小模型榜多次登顶",
+      summary: "12 月 14 日消息，据 Hugging Face 公开数据，科大讯飞星火 X2.5、X2.6 两代端侧模型（9 月 1 日首发开源）及衍生版本累计下载量达 1001.04 万次（IT 之家/快科技/搜狐/财闻网多源）：411 个社区衍生模型仓库贡献近 600 万次下载、占比 59.2%，超过官方版本约 185 万次。海外第三方实测持续背书——BenchLM 小模型指数 40.8 分居十亿参数以下组第一，iPhone 18 Pro 实测每秒 34.1 词元、峰值内存 3.85GB。",
+      detail: "数据：Hugging Face 公开数据，截至 12 月中旬——9 月 1 日星火 X2.5（4B）开源、10 月 X2.6（4B、1.7B）相继开源，三个多月累计下载 1001.04 万次（11 月 2 日破 400 万，其后一个多月再增 600 万）。\n社区：411 个衍生模型仓库贡献近 600 万次下载、占 59.2%；Osaurus 团队基于 X2.5-4B 微调 Raptor 0.6（3.7GB，8GB 内存 Mac 可跑），Linger 为 16GB Mac 推荐 X2.6-4B 四位量化版。\n实测：BenchLM 小模型指数 40.8 分、十亿参数以下组第一；Tiny Analysis 67.4 分、超轻量组第二（28 款）；Liquid AI Pipette 榜智能得分高于 Qwen3.5-4B 且快于 Gemma 4 E4B；iPhone 18 Pro 上 1024 输入/256 输出词元耗时 8.82 秒、每秒 34.1 词元、峰值内存 3.85GB；NanoBench 工具调用八位量化版 12 项过 11 项、得分 97.5。\n端侧视角：下载量结构比总量更有信号——社区衍生占近六成，说明端侧模型第一次在国内厂商手里跑出了「被二次开发」的生态飞轮，而不是官网挂权重自嗨；iPhone 上 3.85GB 峰值内存意味着 4B 端侧模型已进入 8GB 内存设备可用的区间；与本周 Kakao 1.3B、Cohere 450M 同框，端侧小模型的国际供给竞赛正在从「发模型」转向「拼生态」。",
+      tags: ["讯飞", "星火端侧模型", "开源生态", "下载破千万", "小模型"],
+      url: "https://www.ithome.com/1/041/488.htm",
+      image: "images/news/n424.jpg",
+      imageCap: "星火端侧模型下载量里程碑（图源：IT 之家）",
+      highlight: false
+    },
+
 {
 id: "n420", cat: "行业关注事件", source: "IT之家/凤凰科技/C114", date: "2026-12-13",
       title: "昇腾开源软件大会：DeepSeek、Kimi、MiniMax 集体披露昇腾适配成果，单 Token KV 容量降 4 倍",
@@ -34,6 +58,18 @@ id: "n420", cat: "行业关注事件", source: "IT之家/凤凰科技/C114", dat
       image: "images/news/n420.jpg",
       imageCap: "2026 昇腾开源软件大会（图源：IT 之家）",
       highlight: true
+    },
+
+{
+id: "n427", cat: "行业关注事件", source: "彭博/IT之家", date: "2026-12-13",
+      title: "古尔曼曝光苹果 2027 AI 硬件阵容：首款智能眼镜、HomeView 机器人版、带摄像头的 AirPods 四款",
+      summary: "彭博社 Mark Gurman 披露苹果 2027 年 AI 硬件阵容（IT 之家/凤凰科技/PConline 多源转述）：①首款智能眼镜——最早 2027 年 6 月 WWDC 亮相（前提是解决隐私担忧），对标 Meta 与谷歌；②HomeView 机器人版——屏幕可旋转、「漂浮」在空中，定位全天候家庭与工作伴侣；③带摄像头的 AirPods——让 Siri「长出双眼」感知周围世界；④家庭安防中继器。四款或在一年内密集发布，配合 iPhone 问世 20 周年节点，2027 年或成苹果史上最大规模产品更新年。",
+      detail: "爆料：Gurman 12 月 13 日披露（苹果官方未确认任何一项）；IT 之家/凤凰/PConline 等多源转述。\n四款：智能眼镜（最早 WWDC 2027 亮相、隐私过关为前提）/HomeView 机器人版（旋转屏+悬浮形态）/AirPods 摄像头版（Siri 视觉感知）/家庭安防中继器。\n节奏：「先稳后炸」双周期——2027 年 3 月前发多款平价机型（含升级 A20 芯片产品），之后密集推重磅新品；iPhone 20 周年或有多达 6 款新机。\n端侧视角：苹果第一次把「AI 硬件全家桶」摆上同一年的路线图——眼镜对标 Meta/谷歌、桌面机器人延续 HomeView、AirPods 摄像头补齐视觉入口，四款共同点是 Siri 从「听」到「看」再到「动」的具身化；对照同周亚马逊 Panay 的 2027 便携设备表态，2027 年将是苹果、亚马逊、OpenAI×Jony Ive 三线齐发的端侧 AI 硬件超级年——隐私担忧成为苹果眼镜的唯一明示闸门，恰好是 Meta 们趟过的同一条河。",
+      tags: ["苹果", "古尔曼", "AI眼镜", "AirPods", "2027路线图"],
+      url: "https://www.ithome.com/1/041/262.htm",
+      image: "images/news/n427.jpg",
+      imageCap: "苹果 2027 AI 硬件阵容爆料（图源：IT 之家）",
+      highlight: false
     },
 
 {
@@ -97,6 +133,18 @@ id: "n419", cat: "大模型厂商", source: "OpenAI公告/The Verge", date: "202
     },
 
 {
+id: "n425", cat: "行业关注事件", source: "Bloomberg采访/Ars Technica", date: "2026-12-11",
+      title: "亚马逊设备主管确认 2027 年推出便携 AI 设备「for sure」：多形态在规划中，智能眼镜在列",
+      summary: "亚马逊设备业务负责人 Panos Panay 接受彭博 Mark Gurman 采访（Ars Technica/Yahoo Finance/MLQ 等多源跟进）：确认亚马逊将从 2027 年起推出新一代便携 AI 设备——「肯定发生」，客户「想要它」；规划包含不止一种形态，智能眼镜在暗示之列，Alexa 将具备无需指令的主动式智能体能力。此前 12 月 10 日他已有同类表态，本次为口径最明确的一次。",
+      detail: "表态：Panay 在彭博 Power On 采访中确认——便携 AI 设备 2027 年起推出「for sure」，理由是客户把 Alexa 带出门的需求真实存在。\n形态：不止一种设备形态在规划中（多家转述称「多款」），智能眼镜在暗示范围内；具体品类与款数未官宣（「三款」说法仅见于单一科技博客标题，未获证实）。\n能力：agentic Alexa——无需用户指令即可主动执行的助手能力是这批设备的核心卖点。\n端侧视角：Meta、三星/谷歌、小米、Rokid 已经把 2026 年做成 AI 眼镜超级周，亚马逊是唯一还没下场的大厂——Panay 的「for sure」等于承认掉队后把入场券押在 2027；Alexa 装机量与电商生态是它的两张底牌，「主动式智能体＋随身设备」的组合瞄准的是跳出手机屏的购物入口；2027 年将同时迎来苹果机械臂 HomeView、OpenAI×Jony Ive 首款设备与亚马逊便携线，端侧 AI 硬件的下一个超级年已经在排队。",
+      tags: ["亚马逊", "Alexa", "便携AI设备", "2027", "AI眼镜"],
+      url: "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      image: "images/news/n425.jpg",
+      imageCap: "亚马逊设备主管 Panos Panay（图源：Ars Technica）",
+      highlight: false
+    },
+
+{
 id: "n417", cat: "端侧Agent", source: "智东西/GitHub", date: "2026-12-11",
       title: "北大系创企开源 aiXdecision-4B 决策模型：SWE 决策基准 92.5% 超 GPT-6 Luna，Apache-2.0 附 Claude Code 技能",
       summary: "12 月 11 日北大系创企硅心科技（aiXcoder）开源软件工程决策模型 aiXdecision-4B（智东西报道＋GitHub/Hugging Face 一手验证）：基于 Qwen3.5-4B 底座，在覆盖 20 类软件工程决策任务、4,000 题的 SWE4000 基准上以 92.50% 准确率居 10 款参评模型第一，超过 Jev 1.14 API（91.60%）与 GPT-6 Luna Decisions API（89.38%）；权重上架 Hugging Face，Apache-2.0 协议，同步开源推理代码、评测数据集与 6 个可接入 Claude Code 的技能。",
@@ -123,8 +171,8 @@ id: "n418", cat: "大模型厂商", source: "IT之家/凤凰科技/新浪科技"
 {
 id: "n422", cat: "AI硬件", source: "MacRumors/9to5Mac/PCMag", date: "2026-12-10",
       title: "苹果 HomeView 27.3 更新：首次向第三方 AI 助手开屏，ChatGPT/Claude/Gemini/Grok 六款上桌",
-      summary: "12 月 10 日苹果智能家居显示屏 HomeView 推送 27.3 系统更新（MacRumors/9to5Mac/PCMag/The Next Web 四源）：发售以来的首次功能大更新，第一次支持运行第三方 AI 助手应用——ChatGPT、Claude、Copilot、Gemini、Grok 与 Perplexity 六款齐上；另新增声景（Soundscapes）应用与门锁 Bug 修复，更新需配对运行 iOS 27.3 的 iPhone。",
-      detail: "更新：HomeView 27.3 于 12 月 10 日推送，是这款 11 月发售的智能显示屏首个功能更新（The Next Web 口径）。\nAI 应用：首次开放第三方 AI 助手——ChatGPT（OpenAI）、Claude（Anthropic）、Copilot（微软）、Gemini（谷歌）、Grok（xAI）、Perplexity 六款；此前 HomeView 仅内置 Siri。\n其他：新增 Soundscapes 声景应用；修复门锁相关 Bug；需配对 iOS 27.3 的 iPhone。\n背景：彭博 12 月 8 日爆料苹果 2027 年机械臂版桌面机器人 J595——HomeView 是其前代形态，第三方 AI 上屏意味着苹果在为「桌面 AI 设备」铺应用生态。\n端侧视角：苹果给桌面设备开 AI 应用商店的动作，比机器人爆料更能说明方向——Siri 独占时代结束，苹果硬件第一次同时容纳六家大模型厂商同屏竞争；智能显示屏正从「音箱带屏」进化为「家庭端侧 AI 入口」，配合 2027 机械臂规划，桌面端侧 AI 的形态之争已在你家厨房台面上预演。",
+      summary: "12 月 10 日苹果智能家居显示屏 HomeView 推送 27.3 系统更新（MacRumors/9to5Mac/PCMag/The Next Web 四源）：发售以来的首次功能大更新，第一次支持运行第三方 AI 助手应用——ChatGPT、Claude、Copilot、Gemini、Grok、Meta Muse 与 Perplexity 七款齐上（经 CarPlay 通道上屏，语音交互、无唤醒词）；另新增声景（Soundscapes）应用与修复门锁 Bug，更新需配对运行 iOS 27.3 的 iPhone。",
+      detail: "更新：HomeView 27.3 于 12 月 10 日推送，是这款 11 月中旬发售的智能显示屏首个功能更新（The Next Web 口径）；截至 12 月 2 日订单积压 8-10 周、排到 2 月（MacRumors 口径）。\nAI 应用：首次开放第三方 AI 助手——ChatGPT（OpenAI）、Claude（Anthropic）、Copilot（微软）、Gemini（谷歌）、Grok（xAI）、Muse（Meta）、Perplexity 共七款；机制为 CarPlay 通道——支持 CarPlay 的 AI 应用即可在 HomeView 使用，语音交互、无唤醒词、须手动启动应用；ChatGPT 用户配对 Dot 亦可从 HomeView 发起通话。\n其他：新增 Soundscapes 声景应用（炉火/森林/夜晚/海洋等七种环境声）；修复摄像头人脸认证后 Siri 无法控制 HomeKit 门锁与车库门的问题；第三方 AI 应用需配对 iOS 27.3 的 iPhone 才会出现。\n背景：彭博 12 月 8 日爆料苹果 2027 年机械臂版桌面机器人 J595——HomeView 是其前代形态，第三方 AI 上屏意味着苹果在为「桌面 AI 设备」铺应用生态。\n端侧视角：苹果给桌面设备开 AI 应用商店的动作，比机器人爆料更能说明方向——Siri 独占时代结束，苹果硬件第一次同时容纳六家大模型厂商同屏竞争；智能显示屏正从「音箱带屏」进化为「家庭端侧 AI 入口」，配合 2027 机械臂规划，桌面端侧 AI 的形态之争已在你家厨房台面上预演。",
       tags: ["苹果", "HomeView", "AI应用", "智能家居", "桌面AI"],
       url: "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update",
       image: "images/news/n422.jpg",
@@ -213,7 +261,7 @@ id: "n406", cat: "AI硬件", source: "彭博社（多源转述）", date: "2026-
       url: "https://www.macworld.com/article/3309107/apple-reportedly-rushing-to-ship-its-homeview-robot-in-2027.html",
       image: "images/news/n406.jpg",
       imageCap: "苹果机械臂 HomeView 概念渲染（图源：Macworld）",
-      highlight: true
+      highlight: false
     },
 
 {
@@ -273,66 +321,6 @@ id: "n403", cat: "大模型厂商", source: "IT之家/中国闪存市场", date:
       url: "https://www.ithome.com/1/038/307.htm",
       image: "images/news/n403.jpg",
       imageCap: "MiniMax MFlashKV（图源：IT 之家）",
-      highlight: false
-    },
-
-{
-id: "n423", cat: "大模型厂商", source: "Cohere官方/HuggingFace", date: "2026-12-07",
-      title: "Cohere 开源 Transcribe 2.0 Nano：450M 参数端侧语音识别，击败自家旧版 2B 模型",
-      summary: "12 月 7 日 Cohere 发布开源权重语音识别家族 Transcribe 2（官方博客+Hugging Face 权重上架）：其中 Nano 版仅 4.5 亿参数、可在消费级设备本地运行，官方称准确率超过自家上一代 20 亿参数模型；支持 14 种语言自动检测、词级时间戳与语音活动检测，与 2B 完整版同日开源。社区评价其为 Whisper 家族的有力替代。",
-      detail: "发布：12 月 7 日官方博客公布，权重上架 Hugging Face（CohereLabs/cohere-transcribe-2.0-nano），开放权重。\n规格：Nano 版 4.5 亿参数——面向边缘与本地设备设计，消费级硬件可跑；完整版 cohere-transcribe-2.0 为 20 亿参数。\n能力：14 种语言自动口语检测、词级时间戳、语音活动检测（VAD）；官方口径 Nano 准确率超过上一代 2B 模型。\n端侧视角：语音识别是端侧 AI 的高频刚需件——会议记录、采访转写这类隐私敏感场景「不出设备」是硬需求；450M 跑赢旧 2B 印证了端侧语音模型的压缩红利还在兑现，Whisper 在本地推理生态里的默认地位第一次遇到大厂开源正面对手；与本周 Kakao 1.3B 全模态、WeMM-Omni 0.9B 同框，「端侧小模型家族」正在按模态逐个补齐。",
-      tags: ["Cohere", "语音识别", "开源权重", "端侧ASR", "小模型"],
-      url: "https://cohere.com/blog/transcribe-2",
-      image: "images/news/n423.jpg",
-      imageCap: "Cohere Transcribe 2（图源：Cohere 官方博客）",
-      highlight: false
-    },
-
-{
-id: "n398", cat: "AI硬件", source: "量子位（厂商供稿）/雷峰网", date: "2026-12-07",
-      title: "小米 openvela 开源底座落地超 1.8 亿台设备：首届 AI 硬件开发者大赛揭晓，50 个项目覆盖十余家芯片平台",
-      summary: "12 月 7 日小米公布开源轻量化 AIoT 操作系统 openvela 的生态数据与首届 AI 硬件全球开发者大赛成果（量子位·厂商供稿口径/雷峰网/北京日报/凤凰多源）：openvela 源自 Xiaomi Vela（MCU 领域首个通过 POSIX PSE52 兼容性认证的轻量 OS），已支撑超 1.8 亿台设备、适配 1500 余款智能硬件、生态伙伴 120 余家。历时五个月的大赛吸引 700 余支队伍、1200 余名开发者，50 支获奖，覆盖乐鑫、瑞芯微、全志、恒玄、晶晨、意法半导体等十余家芯片平台——一等奖「Nyabula 星喵」桌面 AI 伙伴基于 RK3576 实现 4×A53 跑 openvela＋4×A72 跑 Linux 的异构架构。",
-      detail: "发布：12 月 7 日，首届 AI 硬件全球开发者大赛成果揭晓；量子位（小米厂商供稿、授权转载口径）、雷峰网、北京日报、凤凰科技多源报道。\n定位：openvela 为源自 Xiaomi Vela 的轻量化开源 AIoT 操作系统；Xiaomi Vela 是 MCU 领域首个通过 POSIX PSE52 兼容性认证的轻量 OS。\n生态：支撑超 1.8 亿台设备、适配 1500 余款智能硬件、生态伙伴 120 余家（润芯微、中科创达、华勤、兆易创新、声网、嘉立创等）。\n大赛：6 月 8 日启动、历时五个月；700 余支队伍、1200 余名开发者、75 支进决赛、50 支获奖；发放 300 余套开发板，联合 Xiaomi MIMO 开放算力、嘉立创提供打样补贴。\n代表项目：一等奖 Nyabula 星喵桌面 AI 伙伴（RK3576，A53 跑 openvela＋A72 跑 Linux 异构）；二等奖「傻妞」桌面 AI 伙伴（BK7258 跑两套 openvela、23KB 唤醒模型）与 AISIA 皮肤管理云台；另有全离线骑行码表、STM32N647 首次适配眼动控制等。\n后续：开放小米生态孵化通道与应用商店上架绿色通道，开源更多运动健康算法。\n端侧视角：AI 硬件创业的真正瓶颈不在模型而在「底座」——openvela 用 1.8 亿台已验证设备＋十余家芯片平台的适配，把「做个 AI 玩具、码表、桌面伙伴」的工程门槛压到千元级；与 WePM、MiniCPM5 同周出现，端侧的「模型—OS—硬件」三层正在同时长齐。",
-      tags: ["小米", "openvela", "AIoT", "开源", "AI硬件"],
-      url: "https://www.qbitai.com/2026/12/515608.html",
-      image: "images/news/n398.jpg",
-      imageCap: "openvela 首届 AI 硬件开发者大赛（图源：雷峰网）",
-      highlight: false
-    },
-
-{
-id: "n409", cat: "端侧Agent", source: "IT之家/多家", date: "2026-12-07",
-      title: "Meta 个人 AI 智能体 Muse 全球扩张：欧盟上线、接入 CarPlay，数月内登陆智能眼镜",
-      summary: "12 月 7 日起 Meta 个人 AI 智能体 Muse 进入全球扩张阶段（VR陀螺/澎湃/财联社/凤凰等多源）：正式面向欧盟 18 岁以上用户开放（iOS/安卓应用、官网及 WhatsApp 内可用）——基础功能免费（每周用量上限），付费 Power 套餐每月 17 欧元起、另有更高档 Massimo 套餐；可连接邮件、日历等应用执行多步骤任务；接入苹果 CarPlay（暂无法语音唤醒）；官方计划数月内接入 Meta AI 智能眼镜（Muse Charm 随身硬件暂未同步登陆欧盟）。",
-      detail: "扩张（欧盟，12 月 7 日）：面向欧盟 18 岁以上用户开放；iOS/Android 应用、官网 muse.ai 及 WhatsApp 内可与同一个 Muse 对话；基础功能免费（每周用量上限），付费 Power 套餐每月 17 欧元起、另有更高档 Massimo 套餐（此前已在美国等多国落地）。\n能力：能规划并执行多步骤任务，可连接邮件、日历等应用；接入苹果 CarPlay（苹果未向第三方开放语音唤醒接口，暂需手动进入应用，媒体实测体验一般）。\n路线：官方计划数月内让 Muse 登陆 Meta AI 智能眼镜——承接 Meta 硬件生态的软件入口角色；Muse Charm 随身硬件暂未同步登陆欧盟。\n端侧视角：Meta 的打法是「先做云端智能体、再灌进眼镜」——与谷歌为 12 月 10 日眼镜首发配套上线更快语音与翻译模型的路线同构；每月 17 欧元起的订阅说明个人智能体开始被当作可收费的常驻服务；眼镜接入落地时，「端侧唤醒＋云端推理」的分工将成为雷朋 Meta 的实际架构。",
-      tags: ["Meta", "Muse", "个人智能体", "智能眼镜", "订阅制"],
-      url: "https://www.vrtuoluo.cn/546653.html",
-      image: "images/news/n409.jpg",
-      imageCap: "Meta Muse 智能体（图源：IT 之家）",
-      highlight: false
-    },
-
-{
-id: "n399", cat: "芯片厂商", source: "IT之家/数位时代", date: "2026-12-07",
-      title: "高通 25.74 亿新台币全资收购台湾眼动追踪公司见臻科技：补齐 AI 眼镜交互的关键拼图",
-      summary: "12 月 7 日高通宣布全资收购台湾眼动追踪新创见臻科技（IT之家/数位时代/INSIDE 多源）：交易约 25.74 亿新台币（约 5.21 亿元人民币），经高通英国全资子公司取得全数股份，台湾经济部投资审议会 12 月 4 日核准。见臻由台大教授创办，产品含面向智能眼镜与 XR 的眼动追踪软硬件方案 Aurora 及研究级穿戴眼动仪 Sol Glasses——高通称将补齐 Snapdragon XR 平台在智能眼镜上的眼动追踪能力。值得注意的是，见臻 10 月刚加入骁龙伙伴生态、两个月即被整体收购；眼动追踪被视为 AI 眼镜人机交互与注视点渲染的关键输入技术。",
-      detail: "交易：12 月 7 日宣布；约 25.74 亿新台币（约 5.21 亿元人民币）；经高通英国全资子公司取得全数股份；台湾经济部投审会 12 月 4 日核准。\n标的公司：见臻科技（Ganzin Technology），台大教授创办；Aurora 眼动追踪软硬件方案（智能眼镜/XR）＋研究级穿戴眼动仪 Sol Glasses。\n节奏：10 月加入高通 Snapdragon 伙伴计划，12 月被整体收购。\n目的：补齐 Snapdragon XR 的眼动追踪层——AI 眼镜交互与注视点渲染的关键输入。\n端侧视角：AI 眼镜的三大输入（语音/手势/眼动）里眼动最难自研——高通买下见臻，等于为 XR 眼镜起量潮和自家 XR 平台补上交互拼图；与本周披露的独立 AI 协处理器同向落子，高通在把「眼镜怎么用」与「本地跑多大」两件事一起攥在手里。",
-      tags: ["高通", "见臻科技", "眼动追踪", "AI眼镜", "收购"],
-      url: "https://www.ithome.com/1/038/256.htm",
-      image: "images/news/n399.jpg",
-      imageCap: "高通收购见臻科技（图源：凤凰科技）",
-      highlight: false
-    },
-
-{
-id: "n400", cat: "芯片厂商", source: "IT之家/电子发烧友", date: "2026-12-07",
-      title: "地瓜机器人芯片累计出货破 1000 万颗：DDC 大会发布旭日 7 三款（最高 100 TOPS）与 Agentic Making 体系",
-      summary: "12 月 7 日 DDC 2026 地瓜机器人开发者大会（IT 之家/电子发烧友/腾讯新闻多源）：CEO 王丛披露机器人芯片累计出货突破 1000 万颗、覆盖 100 多个品类，具身智能领域客户覆盖率超 50%、全球 400 余家机器人客户完成量产验证，2026 年营收与出货量均实现翻倍以上增长；公司已完成 C 轮 4 亿美元融资（累计超 25 亿元，沙特阿美、高瓴等投资）。大会发布明年上半年推出的旭日 7 系列三款芯片——基于黎曼（Riemann）BPU 架构、面向物理 AI，覆盖 16／50／100 TOPS 三档；同步推出 Agentic Making 软硬协同开发体系。旭日 S600 已与 20 余家头部客户合作、与珞石机器人达成万台级出货，宇树 T1 已全面适配旭日 S100。",
-      detail: "大会：12 月 7 日 DDC 2026 地瓜机器人开发者大会；IT 之家、电子发烧友、腾讯新闻等多源报道。\n出货：芯片累计突破 1000 万颗、覆盖 100 多个品类；具身智能客户覆盖率超 50%；全球 400 余家机器人客户量产验证；2026 年营收与出货量均翻倍以上。\n资本：C 轮 4 亿美元完成（累计融资超 25 亿元人民币；沙特阿美、高瓴等）。\n旭日 7：明年上半年推三款——黎曼 BPU 架构、面向物理 AI 的旗舰定位、采用国内当前最先进制程；7M 16 TOPS／7H 50 TOPS／7P 100 TOPS。\n体系：Agentic Making 开发体系，软硬协同赋能具身机器人。\n生态：旭日 S600 与 20 余家头部客户合作、与珞石机器人万台级出货；宇树 T1 全面适配旭日 S100。\n端侧视角：机器人「大脑」芯片的出货量级第一次摸到千万颗——地瓜把智驾 BPU 的成熟工艺复用到本体侧，100 TOPS 的 7P 对标 VLA 本体推理；与宇树、珞石的绑定说明国产本体的算力供应链正收敛到少数芯片平台，旭日 7 的制程与定价将影响下一轮本体成本曲线。",
-      tags: ["地瓜机器人", "旭日7", "机器人芯片", "物理AI", "BPU"],
-      url: "https://www.ithome.com/1/037/903.htm",
-      image: "images/news/n400.jpg",
-      imageCap: "地瓜机器人旭日 7 系列（图源：IT 之家）",
       highlight: false
     }
   ],
