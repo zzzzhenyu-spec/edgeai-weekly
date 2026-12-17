@@ -62,6 +62,18 @@ id: "n415", cat: "AI硬件", source: "IT之家/快科技", date: "2026-12-11",
     },
 
 {
+id: "n425", cat: "行业关注事件", source: "Bloomberg采访/Ars Technica", date: "2026-12-11",
+      title: "亚马逊设备主管确认 2027 年推出便携 AI 设备「for sure」：多形态在规划中，智能眼镜在列",
+      summary: "亚马逊设备业务负责人 Panos Panay 接受彭博 Mark Gurman 采访（Ars Technica/Yahoo Finance/MLQ 等多源跟进）：确认亚马逊将从 2027 年起推出新一代便携 AI 设备——「肯定发生」，客户「想要它」；规划包含不止一种形态，智能眼镜在暗示之列，Alexa 将具备无需指令的主动式智能体能力。此前 12 月 10 日他已有同类表态，本次为口径最明确的一次。",
+      detail: "表态：Panay 在彭博 Power On 采访中确认——便携 AI 设备 2027 年起推出「for sure」，理由是客户把 Alexa 带出门的需求真实存在。\n形态：不止一种设备形态在规划中（多家转述称「多款」），智能眼镜在暗示范围内；具体品类与款数未官宣（「三款」说法仅见于单一科技博客标题，未获证实）。\n能力：agentic Alexa——无需用户指令即可主动执行的助手能力是这批设备的核心卖点。\n端侧视角：Meta、三星/谷歌、小米、Rokid 已经把 2026 年做成 AI 眼镜超级周，亚马逊是唯一还没下场的大厂——Panay 的「for sure」等于承认掉队后把入场券押在 2027；Alexa 装机量与电商生态是它的两张底牌，「主动式智能体＋随身设备」的组合瞄准的是跳出手机屏的购物入口；2027 年将同时迎来苹果机械臂 HomeView、OpenAI×Jony Ive 首款设备与亚马逊便携线，端侧 AI 硬件的下一个超级年已经在排队。",
+      tags: ["亚马逊", "Alexa", "便携AI设备", "2027", "AI眼镜"],
+      url: "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      image: "images/news/n425.jpg",
+      imageCap: "亚马逊设备主管 Panos Panay（图源：Ars Technica）",
+      highlight: false
+    },
+
+{
 id: "n416", cat: "大模型厂商", source: "每日经济(韩)/DigitalToday", date: "2026-12-11",
       title: "Kakao 开源端侧全模态模型 Kanana-2-o-1.3B：13 亿参数手机本地看听读，韩语基准胜 8B/9B 对手",
       summary: "12 月 11 日韩国 Kakao 在 Hugging Face 开源自研端侧全模态模型 Kanana-2-o-1.3B（每日经济/DigitalToday/金融新闻三家韩媒报道）：仅 13 亿参数，可在智能手机等算力受限设备本地同时理解文本、图像与音频，全程无需外部服务器。Kakao 自测韩语图像理解 74.1 分——比 Naver 80 亿参数的 HyperCLOVA X Seed Omni 高 13.1 分；韩语音频 65.6 分，超过 Krafton 90 亿参数的 Raon Speech 9B。",

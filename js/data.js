@@ -15,10 +15,10 @@ const WEEKLY_DATA = {
 
   meta: {
     issue: "2026 · 第 52 期",
-    weekRange: "2026.12.11 — 2026.12.17 · 近 7 天",
-    updated: "2026-12-17",
+    weekRange: "2026.12.12 — 2026.12.18 · 近 7 天",
+    updated: "2026-12-18",
     status: "rolling",
-      editorsNote: "近 7 天聚焦：端侧智能体本周完成「四端齐发」——上车（豆包座舱助手「双擎版」无唤醒词「一直听」＋「一直看」，AIVA ME7 首发搭载）、上桌（本地大模型主机三日三连发：华硕 RTX Spark、联想 P7 此芯＋后摩 17999 元、七彩虹灵创 192GB 统一内存 59999 元）、上腿（赛力斯 AIROB 消费级四足机器人 Brio 首秀，端云协同＋五条隐私红线）、上脸（Meta 把 Muse 智能体推上智能眼镜，自定义唤醒词＋后台调摄像头麦克风）。端侧 AI 两个「国家级」落点仍在窗口：Apple 智能正式登陆中国（Siri、写作工具、视觉智能调用千问，国产模型首次系统级进入亿级 iPhone），DeepSeek V4.1-Flash 英伟达＋昇腾双芯联合训练、权重开源。AI 眼镜线：雷鸟第四代全彩光学「夏威夷」（0.15cm³ 全球最小量产全彩光机）、Rokid Color 宣布将上 Kickstarter（预告前 2000 名 479 美元）；豆包手机智能体因「生态墙」下线（155 款应用拒接入）的教训仍在发酵。端侧开源生态：讯飞星火下载破千万、宇树免训练技能库、Kakao 1.3B 全模态、昇腾 M4×单 Token KV 容量降 4 倍；OpenAI GPT-6.3 Astra 持久模式，古尔曼曝光 2027 苹果 AI 四件套、亚马逊确认 2027 便携设备——2027 端侧硬件超级年排队中。\n今日新增：Meta Muse 上智能眼镜、七彩虹灵创 Mini Pro AI 主机与赛力斯 AIROB 四足机器人 Brio 首秀；论文板块换血 8 篇（端侧 VLM 推理延迟、KV 压缩逐输入校准、边缘模型放置经济性等）。",
+      editorsNote: "近 7 天聚焦：端侧智能体本周完成「四端齐发」——上车（豆包座舱助手「双擎版」无唤醒词「一直听」＋「一直看」，AIVA ME7 首发搭载）、上桌（本地大模型主机三日三连发：华硕 RTX Spark、联想 P7 此芯＋后摩 17999 元、七彩虹灵创 192GB 统一内存 59999 元）、上腿（赛力斯 AIROB 消费级四足机器人 Brio 首秀，端云协同＋五条隐私红线）、上脸（Meta 把 Muse 智能体推上智能眼镜，自定义唤醒词＋后台调摄像头麦克风）；OpenAI Skydive 还被开发者用来操作宇树 G1 机器人（37 秒把汽水罐放进抽屉），「屏幕」正在成为具身智能的通用接口。端侧 AI 两个「国家级」落点仍在窗口：Apple 智能正式登陆中国（Siri、写作工具、视觉智能调用千问，国产模型首次系统级进入亿级 iPhone），DeepSeek V4.1-Flash 英伟达＋昇腾双芯联合训练、权重开源。模型层多点开花：谷歌发布首款全双工模型 Gemini Live Duplex 1（同时看听说、实时可打断），字节与阿里世界模型同周亮相（Seed-World 1.0 单图建世界、HappyOyster 1.5 实时交互 720p 音画同出），英伟达开源首款决策模型 Nemotron 3.5 Decision（8B 给智能体当路由器），Gradium 把 TTS 卷到 11.5MB。AI 眼镜线：雷鸟第四代全彩光学「夏威夷」、Rokid Color 宣布将上 Kickstarter；豆包手机智能体因「生态墙」下线（155 款应用拒接入）的教训仍在发酵；讯飞星火下载破千万、昇腾 M4×单 Token KV 容量降 4 倍；古尔曼曝光 2027 苹果 AI 四件套、亚马逊确认 2027 便携设备——2027 端侧硬件超级年排队中。\n近两日新增：Skydive 操作宇树 G1、Seed-World 1.0、Gemini Live Duplex 1、HappyOyster 1.5、Nemotron 3.5 Decision 与 Gradium Phonon 超小 TTS（用户点名对账补录 6 条）。",
 
   },
 
@@ -61,6 +61,42 @@ id: "n432", cat: "端侧Agent", source: "IT之家/财联社", date: "2026-12-17"
     },
 
 {
+id: "n435", cat: "行业关注事件", source: "C114/EET China", date: "2026-12-17",
+      title: "OpenAI Skydive 破圈操作宇树 G1：37 秒把汽水罐放进抽屉，「屏幕」正在成为具身智能通用接口",
+      summary: "OpenAI 本周发布的电脑操作工具 Skydive 被开发者用于控制机器人，两天内形成社区破圈（C114/EET China/搜狐多源）：有团队把摄像头画面与机器人控制按钮投到电脑屏幕上，Skydive 通过观察画面点击按钮、换算三维空间位置，操控仿真的宇树 G1 人形机器人仅 37 秒将汽水罐放进抽屉；北京大学 DAGroup 实验室的 PyRUA-Skydive 是首个开源项目（视觉-动作实时映射＋文字指令解析），GitHub 上的 Awesome Skydive Robotics 清单已收录 174 个项目——积木装盒、礼盒组装、G1 开抽屉等任务接连被复现。",
+      detail: "机制：摄像头画面＋机器人遥操作界面同时上屏——Skydive 观察画面理解控制按钮功能、判断物体与夹爪的空间关系，把屏幕点击换算成三维空间动作，文字指令与快捷键同样映射为机器人动作；面对不同机器人、摄像头视角与遥操作界面需自行理解并按结果调整。\n案例：仿真宇树 G1 机器人 37 秒完成「汽水罐放入抽屉」；积木装盒、礼盒组装等任务被多团队复现。\n生态：PyRUA-Skydive（北大 DAGroup）为首个开源项目，支持视觉-动作实时映射与文字指令解析；Awesome Skydive Robotics 清单收录 174 个项目。\n端侧视角：这一破圈把「电脑操作 agent」和「机器人」用一个屏幕接口接通了——机器人本体的运动控制在本地，agent 只需会「用屏幕」，任何带控制面板的设备（机械臂、实验室仪器、工控屏）都成了 agent 可操作对象；「屏幕即具身接口」若成立，具身智能的生态位竞争会从本体制造商蔓延到操作界面层，端侧的机器人控制栈与云端的通用 agent 各守一端。",
+      tags: ["Skydive", "宇树G1", "具身智能", "遥操作", "OpenAI"],
+      url: "https://www.c114.net.cn/industry/160212.html",
+      image: "images/news/n435.jpg",
+      imageCap: "Awesome Skydive Robotics 社区项目清单（图源：GitHub）",
+      highlight: false
+    },
+
+{
+id: "n436", cat: "大模型厂商", source: "IT之家/快科技", date: "2026-12-16",
+      title: "字节发布豆包世界模型 Seed-World 1.0 Preview：单张图片构建可交互世界，火山方舟开放邀测",
+      summary: "12 月 16 日火山引擎 FORCE 原动力大会上，字节跳动首次官方亮相世界模型 Seed-World 1.0 Preview（IT之家/快科技/36氪/EET China 多源）：支持以单张图片构建可交互、可探索的虚拟场景，用户可通过键盘鼠标移动、对话指令或拖拽改变场景，长时间交互中保持空间结构与主体特征一致；API 已在火山方舟开放邀测。与豆包座舱助手「双擎版」同场发布，字节完成「模型—座舱—机器人—世界模拟」的生态拼图。",
+      detail: "发布：12 月 16 日 FORCE 原动力大会，字节世界模型首次官方亮相，Preview 版。\n能力：单图构建可交互可探索虚拟场景；键盘鼠标移动、对话指令、拖拽三类控制；长时间交互保持空间结构与主体特征一致性。\n开放：API 在火山方舟开放邀测。\n定位：实现世界的设计与搭建、自由的交互与控制、高仿真的世界表现。\n端侧视角：世界模型是具身智能的「训练场」——机器人技能可以在仿真世界里预演再迁移真机（sim2real），字节同期发布座舱端侧助手与轮足机器人，Seed-World 补上场景生成一层；阿里 HappyOyster 1.5 同周升级实时交互版，世界模型赛道从「离线生成视频」转向「可交互世界」，这条线与端侧的连接点是：未来端侧机器人上的技能，很多会在这些世界模型里先练成。",
+      tags: ["字节跳动", "世界模型", "Seed-World", "火山方舟"],
+      url: "https://www.ithome.com/1/042/670.htm",
+      image: "images/news/n436.jpg",
+      imageCap: "豆包世界模型 Seed-World 1.0（图源：EET China）",
+      highlight: false
+    },
+
+{
+id: "n437", cat: "大模型厂商", source: "cnBeta/新浪财经", date: "2026-12-16",
+      title: "谷歌发布首款全双工模型 Gemini Live Duplex 1：同时看、听、说，随口一声「嗯」不再卡壳",
+      summary: "12 月 16 日谷歌发布两款实时语音模型（cnBeta/新浪财经/多源）：Gemini Live Duplex 1 是谷歌首款「全双工」AI 模型——在同一个连续时间轴上运行全双工音视频流，可以同时看、听、说，允许对话双方实时打断（说话的同时还能听用户说话并响应，随口一声「嗯」不会打断流程），目前主要针对英语优化、属实验性模型；同期发布的 Gemini Live 1 面向正式上线语音 Agent 的新一代语音模型。两者与 DeepMind Project Astra 一脉相承。",
+      detail: "发布：12 月 16 日双发——Gemini Live Duplex 1（实验性、英语优化）与 Gemini Live 1（面向正式上线语音 Agent）。\n能力：Duplex 1 在同一连续时间轴上运行全双工音视频流——边看、边听、边说，实时可打断；传统「轮替式」语音模型需等用户说完（或静音检测），全双工让「嗯」「对」这类附和声成为对话的自然部分而非中断信号。\n脉络：与 Project Astra（通用 AI 助手研究项目）一脉相承，主动视频交互与全双工对话是其方向。\n端侧视角：全双工是语音交互从「对讲机」到「同席对话」的范式切换——本周产业侧豆包座舱「一直听」（无唤醒词＋多人对话分辨）与 MOSS-Live 1.1（停顿抢话率 1.44% vs GPT-Live-1 的 10.37%）都在攻同一命题，谷歌用「同时看听说」把视频流也纳入全双工；端侧实时语音模型（一直听）与云端全双工（Duplex 1）是同一能力在两个执行位置的投影，端侧版决定隐私与延迟、云端版决定理解深度。",
+      tags: ["谷歌", "Gemini", "全双工", "实时语音", "Project Astra"],
+      url: "https://www.cnbeta.com.tw/articles/tech/1591124.htm",
+      image: "images/news/n437.jpg",
+      imageCap: "Gemini Live Duplex 1 全双工交互示意（图源：cnBeta）",
+      highlight: false
+    },
+
+{
 id: "n430", cat: "大模型厂商", source: "IT之家(厂商供稿转载)/创业邦", date: "2026-12-16",
       title: "火山引擎发布豆包座舱助手「双擎版」：豆包大模型首次车载端侧部署，AIVA ME7 首发搭载",
       summary: "12 月 16 日火山引擎 FORCE 原动力大会发布豆包座舱助手「双擎版」（IT之家/创业邦多源，IT 家居稿系厂商供稿转载口径）：新增端侧 AI 引擎——豆包端侧语音模型「一直听」（无唤醒词、多人对话分得清该回应谁）＋豆包端侧多模态模型「一直看」（看清车内外全局环境、也可局部聚焦），画面与声音全部端侧处理、可随时手动关闭；端云协同按复杂度分配意图，端侧端到端 1 秒响应。首搭车型 AIVA ME7 同场亮相——AIVA 为赛力斯、宁德时代等产业资本组建的新品牌，火山引擎与其联合定义 AI 座舱 2 年。",
@@ -93,6 +129,42 @@ id: "n429", cat: "手机厂商", source: "凤凰科技/财联社/36氪", date: "
       url: "https://feng.ifeng.com/c/8yrt74PpZ2o",
       image: "images/news/n429.jpg",
       imageCap: "Apple 智能国行上线（图源：凤凰科技）",
+      highlight: false
+    },
+
+{
+id: "n438", cat: "大模型厂商", source: "证券时报/VR陀螺", date: "2026-12-15",
+      title: "阿里发布实时交互世界模型 HappyOyster 1.5：3 分钟 720p 音画同出，指令 1 秒改剧情",
+      summary: "12 月 15 日阿里巴巴 ATH 创新事业部团队发布实时视频生成世界模型 HappyOyster 1.5（「快乐生蚝」，证券时报/36氪/界面/凤凰财经/VR陀螺多源），号称全球首个主动式实时交互的开放式世界模型：支持文本、图像与语音多模态输入，可持续实时生成超过 3 分钟的 720p 视频并同步输出音频；新增实时文本指令控制——从输入指令到画面响应最快 1 秒，可边看数字世界生成边修改人物行为与剧情走向；引入 3D 增强型时空记忆机制维持长程空间一致性。初代 HappyOyster 于今年 4 月发布。",
+      detail: "发布：12 月 15 日，阿里 ATH 团队，1.5 版（初代今年 4 月）。\n能力：多模态输入（文本/图像/语音）；连续实时生成 3 分钟以上 720p 视频、音画同出；实时文本指令控制（画面响应最快 1 秒）——生成中可调整人物行为、剧情走向与场景内容，可进入虚拟场景互动或以创作者视角调度。\n画质：优化长程生成中的画面闪烁与纹理漂移；3D 增强型时空记忆机制维持长程空间一致性；在原有移动与视角控制基础上新增文本指令控制。\n端侧视角：与字节 Seed-World 1.0 同周发布，世界模型双雄把赛道从「离线生成视频」推向「实时可交互」——Seed-World 主打单图建世界、HappyOyster 主打长程实时生成＋音画同步；对端侧而言，世界模型的终极用法是给端侧机器人造「预演场」，而 1 秒指令响应的实时性让「人在环上指挥仿真里的机器人练技能」成为可能，sim2real 链路两端的时间成本都在被压缩。",
+      tags: ["阿里巴巴", "世界模型", "实时视频生成", "HappyOyster"],
+      url: "https://www.stcn.com/article/detail/4382148.html",
+      image: "images/news/n438.jpg",
+      imageCap: "阿里通义（图源：通义官网）",
+      highlight: false
+    },
+
+{
+id: "n439", cat: "大模型厂商", source: "IT之家/英伟达官方", date: "2026-12-15",
+      title: "英伟达开源首款决策模型 Nemotron 3.5 Decision：80 亿参数单次前向直出选择，给智能体当「路由器」",
+      summary: "12 月 15 日（当地时间周二）英伟达发布首款开源决策模型 Nemotron 3.5 Decision（IT之家/凤凰科技/英伟达官方博客多源）：80 亿参数、权重在 Hugging Face 免费开放并支持自有数据后训练；专注「选择题式决策」——输入材料、问题与选项，单次前向传播直接输出选择而非长文生成，用于智能体架构中的任务路由、安全评估与工具调用（文档/工单分类、选择模型或工具、判断操作是否合规、低概率决策转交更大模型或人工）；对标今年 9 月 TypeSafe AI 定义「决策模型」品类的 Jev。",
+      detail: "发布：12 月 15 日，英伟达开放模型体系新增决策专用档；Jev（TypeSafe AI，前 OpenAI 研究员创立，9 月定义「决策模型」品类）为对标。\n机制：选择题式决策——材料＋问题＋选项进，结构化决策结果出；单次前向传播直出选项与评分，避免长文生成的算力浪费（第三方口径约 120 毫秒级响应）。\n用途：智能体架构的路由层——任务路由、安全评估、工具调用选择、文档工单分类、何时升级到更大模型或转人工。\n生态：Hugging Face 免费下载＋自有工作流示例后训练定制；已上线 OpenRouter、Baseten、Lambda；CrowdStrike、SAP、ServiceNow 等企业在用；针对英伟达自家硬件调优。\n端侧视角：决策模型是 agent 架构里最该下沉到端侧的一层——路由与安全判断高频、轻量、低容错，8B 规模恰好在旗舰手机与车载算力可跑区间，可常驻端侧当「守门员」，大模型只在被路由命中时上场；「先生成再判断」到「直接输出选择」的转变，把智能体调度成本砍掉一个数量级，这与豆包座舱「端侧快速思考＋云端深度推理」的分工是同一设计思想在模型层的落地。",
+      tags: ["英伟达", "Nemotron", "决策模型", "智能体路由", "开源"],
+      url: "https://www.ithome.com/1/042/532.htm",
+      image: "images/news/n439.jpg",
+      imageCap: "NVIDIA Nemotron 3.5 Decision（图源：IT之家）",
+      highlight: false
+    },
+
+{
+id: "n440", cat: "大模型厂商", source: "IT之家/搜狐科技", date: "2026-12-15",
+      title: "Gradium 开源全球最小 TTS 模型 Phonon 4.5M：11.5MB 装进手机浏览器，离线语音合成卷到「兆」级",
+      summary: "12 月 15 日法国语音 AI 公司 Gradium 开源三款超轻量级端侧英文 TTS 模型 Phonon 系列（IT之家/搜狐科技）：Phonon 4.5M（450 万参数，q8 量化后仅 11.5MB，号称全球最小 TTS 模型）、Phonon 6.8M 与 Phonon 13M；全部可在手机（iPhone 16 Pro 实测约 86 倍实时）、笔记本 CPU 甚至浏览器标签页离线运行，无需服务器与网络，完全开源——端侧语音合成的体积单位从「GB」卷到「MB」。",
+      detail: "开源：12 月 15 日，三款——Phonon 4.5M/6.8M/13M；4.5M 版 q8 量化仅 11.5MB（全球最小 TTS 模型口径）。\n运行：端侧离线（无需服务器与网络）；iPhone 16 Pro 实测约 86 倍实时（第三方口径）、笔记本 CPU 与浏览器标签页均可跑。\n限制：目前仅支持英文。\n端侧视角：11.5MB 意味着 TTS 可以像图标一样嵌进任何 IoT 设备——耳机、玩具、仪表盘都能内置离线语音；端侧语音链路三件套（唤醒/ASR/TTS）里，ASR 与唤醒早已完成轻量化，TTS 是最后一块「大」的拼图，Phonon 把它压到兆级；与讯飞星火端侧模型下载破千万对照看，端侧语音的完整离线栈正在成为现实，剩下的短板是中文与多语种覆盖。",
+      tags: ["Gradium", "TTS", "语音合成", "端侧开源", "轻量化"],
+      url: "https://www.ithome.com/1/042/823.htm",
+      image: "images/news/n440.jpg",
+      imageCap: "Phonon 端侧 TTS 模型三款（图源：IT之家）",
       highlight: false
     },
 
@@ -165,78 +237,6 @@ id: "n421", cat: "AI硬件", source: "9to5Google/Rokid官方", date: "2026-12-12
       url: "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
       image: "images/news/n421.jpg",
       imageCap: "Rokid Color 与手势戒指（图源：9to5Google）",
-      highlight: false
-    },
-
-{
-id: "n414", cat: "AI硬件", source: "IT之家/雷峰网", date: "2026-12-11",
-      title: "雷鸟发布第四代全彩光学系统「夏威夷」：0.15cm³ 全球最小量产全彩光引擎，DUV 光刻造波导",
-      summary: "12 月 11 日晚雷鸟创新举办 iO 系列技术发布会，发布代号「夏威夷」的第四代彩色光学系统（IT 之家/雷峰网/快科技/凤凰多源）：「萤火光引擎 2.0」把全彩光机体积压至 0.15 立方厘米——号称全球量产最小的彩色光引擎，单块 Micro LED 屏面积较上代缩小约 31.3%、峰值亮度 700 万尼特、6350 PPI；「蓝湖光波导 DUV」首次用深紫外光刻机制造光波导（光刻胶/曝光/显影/刻蚀替代纳米压印），显示区透过率 94%。量产侧光环二号合色机日产能超 200 副、精度 99.7%。",
-      detail: "发布：12 月 11 日 19 时 30 分 iO 系列技术发布会，主题「把世界压缩到 0.15cm³」。\n光引擎：萤火光引擎 2.0——全彩光机体积仅 0.15cm³（全球量产最小口径；凤凰评测口径：较上代缩小近 60%）；单块 Micro LED 屏面积较上代缩小约 31.3%、棱镜短边仅 3 毫米、杂光减少 35%；峰值亮度 700 万尼特、6350 PPI、1670 万色、色彩均匀性超 90%、60Hz 刷新、功耗降 36%。\n波导：蓝湖光波导 DUV——首次引入 DUV（深紫外）光刻机执行光刻胶/曝光/显影/刻蚀全流程，替代传统纳米压印工艺，平整性、均匀性更好且提高良率；显示区透过率 94%、非显示区 99%、色差 ΔE 为 2（雷峰网口径）。\n量产：光环二号合色机日产能超 200 副、精度 99.7%；2027 年将投放至少 35 台。\n背景：与出货破 100 万台、C 轮融资同周——「里程碑-融资-技术」三连击；首发该系统的 iO+ 全彩 AI 眼镜同场亮相——整机 45 克、等效 2 米处 32 英寸 1:1 画面、峰值亮度 2200 尼特，支持双目/单目全彩切换（步行双目、骑车单目）与空间景深，星云/摩卡两配色，将于春季正式发布（IT 之家 12 月 11 日 iO+ 亮相报道）。\n端侧视角：0.15cm³ 意味着全彩光机第一次小到能藏进普通镜框——AI 眼镜「显示派」与小米 Pro 代表的「无屏派」同周正面对垒；DUV 光刻入局波导制造是真正的行业变量：把半导体量产工艺带进光学行业，良率与一致性不再靠手调；2027 年至少 35 台合色机的产能规划，就是雷鸟给「全彩普及」开出的时间表。",
-      tags: ["雷鸟创新", "全彩光引擎", "光波导", "DUV光刻", "AI眼镜"],
-      url: "https://www.ithome.com/1/040/739.htm",
-      image: "images/news/n414.jpg",
-      imageCap: "雷鸟第四代彩色光学系统（图源：IT 之家）",
-      highlight: true
-    },
-
-{
-id: "n415", cat: "AI硬件", source: "IT之家/快科技", date: "2026-12-11",
-      title: "宇树开源机器人技能库 UnitreeRobotSkills：一句话让机器人绘画下棋，免训练调用现成大模型",
-      summary: "12 月 11 日宇树在 GitHub 开源机器人技能库 UnitreeRobotSkills（IT 之家/快科技/C114 多源）：每个技能由 SKILL.md 技能文档与配套代码工具构成，首批 10 个技能、8 类任务——绘画、下棋、整理桌面等，全部在 R1-D、R1-7a、G1-D 三类以上本体真机实测通过。技术路线是「无需采集数据、无需训练模型」：技能接入 DeepSeek-Harness、Claude Code、Codex 三种智能体框架，调用 DeepSeek、Qwen、Claude、GPT 等四系列现成大模型执行，官方称更多技能将持续更新。",
-      detail: "开源：12 月 11 日宣布，托管于 GitHub（unitreerobotics/unitree_robotskills），Apache-2.0 协议；技能由 SKILL.md 文档与相关代码工具构成，遵循 agentskills.io 开放 Agent Skills 标准。\n技能：发布会口径 10 个技能、8 类任务——绘画、下棋、整理桌面等；官方仓库 12 月 12 日已更新至 16 个技能、14 类任务（新增导航、做三明治、叠衬衫、开窗帘等），持续更新中。\n路线：无需采集数据、无需训练模型——技能接入三种智能体框架（DeepSeek-Harness、Claude Code、Codex），调用 DeepSeek、Qwen、Claude、GPT 四系列现成大模型执行任务。\n本体：R1-D、R1-7a、G1-D 三类以上机器人，每个技能均经宇树真机实测通过。\n端侧视角：技能库把「机器人学会新技能」从「采集数据-训练模型-部署」重构成「写技能文档＋调大模型接口」——大模型当大脑、本体只管执行，与 VLA 训练派的百万级真机数据路线形成正面分流；代价是技能执行依赖云端大模型的时延与网络，绘画、下棋这类低频动作可容忍，整理桌面级别的精细操作要靠端侧模型接管——技能框架开源意味着机器人技能生态第一次可以像软件包一样迭代分发。",
-      tags: ["宇树", "UnitreeRobotSkills", "具身智能", "机器人技能", "开源"],
-      url: "https://www.ithome.com/1/040/732.htm",
-      image: "images/news/n415.jpg",
-      imageCap: "UnitreeRobotSkills 技能库（图源：GitHub 仓库）",
-      highlight: false
-    },
-
-{
-id: "n416", cat: "大模型厂商", source: "每日经济(韩)/DigitalToday", date: "2026-12-11",
-      title: "Kakao 开源端侧全模态模型 Kanana-2-o-1.3B：13 亿参数手机本地看听读，韩语基准胜 8B/9B 对手",
-      summary: "12 月 11 日韩国 Kakao 在 Hugging Face 开源自研端侧全模态模型 Kanana-2-o-1.3B（每日经济/DigitalToday/金融新闻三家韩媒报道）：仅 13 亿参数，可在智能手机等算力受限设备本地同时理解文本、图像与音频，全程无需外部服务器。Kakao 自测韩语图像理解 74.1 分——比 Naver 80 亿参数的 HyperCLOVA X Seed Omni 高 13.1 分；韩语音频 65.6 分，超过 Krafton 90 亿参数的 Raon Speech 9B。",
-      detail: "发布：12 月 11 日开源上架 Hugging Face；每日经济（mk.co.kr）、DigitalToday、金融新闻三家韩媒同日报道。\n规格：Kanana-2-o-1.3B——13 亿参数端侧全模态（omnimodal）模型，手机本地运行文本/图像/音频三模态推理，无需外联服务器；拍照＋语音提问即可同时理解图像与问题并作答。\n成绩：Kakao 自测基准——韩语图像理解 74.1 分（HyperCLOVA X Seed Omni 8B ＋13.1 分）、韩语音频 65.6 分（Raon Speech 9B ＋0.3 分），均以小胜大。\n自研：从视觉/音频编码器、音频分词器、解码器到语音合成模块全部自研，面向韩语优化的端侧全模态实现（Kakao 统一基座模型性能负责人 Noh Byeong-seok 口径）。\n背景：Kakao 的 Kanana 系列今年 7 月已发布四款轻量模型（1.3B/3B Base 与 Instruct），本次 2-o 为端侧全模态开源续作。\n端侧视角：13 亿参数塞下三模态，卖点不是分数而是「手机本地、无服务器」的架构承诺——照片与音频不出设备、弱网可用、省下服务器推理成本；Kakao Talk 的国民级入口一旦接入，韩国端侧 AI 分发规模一夜起量，与 Naver、Krafton 的「三国杀」把端侧全模态卷进 2B 以下区间。",
-      tags: ["Kakao", "Kanana", "端侧全模态", "开源", "韩国AI"],
-      url: "https://www.mk.co.kr/en/it/12231852",
-      image: "images/news/n416.jpg",
-      imageCap: "Kanana-2-o-1.3B（图源：每日经济）",
-      highlight: false
-    },
-
-{
-id: "n419", cat: "大模型厂商", source: "OpenAI公告/The Verge", date: "2026-12-11",
-      title: "OpenAI 发布新旗舰 GPT-6.3 Astra：原生音视频感知，持久模式可自主工作超过一天",
-      summary: "12 月 11 日 OpenAI 发布 Astra 系新旗舰 GPT-6.3 Astra（官方社区公告＋The Verge/VentureBeat 等多源）：首次原生感知动作与声音——直接理解语音、背景声、画面运动与屏幕事件之间的关联，不依赖转写与单帧截图；持久模式让模型在 Codex 与 Responses API 中独立工作「有时超过一天」自行试错打磨；API 服务提速 25%，Terminal-Bench 4.1 上以约 Claude Fable 5.2 十分之一的成本胜过 Gemini 4 Neon 与 Fable 5.2，定价不变。",
-      detail: "发布：12 月 11 日晚官方社区公告，向 ChatGPT Plus/Pro/Business/Edu/Enterprise 滚动推送；API 型号 gpt-6.3-astra。\n感知：首次原生音视频——语音、背景声、画面运动、屏幕事件进入同一上下文，可捕捉转写文本与单帧截图会漏掉的细节（官方公告口径）；音视频理解经 Responses API 与 Agents API 提供。\n持久模式：Codex 与 Responses API 引入——给模型更长的独立工作时间（有时超过一天），自行测试方案并打磨结果；中文财经报道称分析师认为长时间自主试错＋机电仿真能力将加速机器人端侧落地（分析师口径，官方公告未提机器人与端侧部署）。\n效率：API 服务速度快 25%；Terminal-Bench 4.1 胜 Gemini 4 Neon 与 Claude Fable 5.2、每任务成本约为 Fable 的十分之一；定价不变——输入 8 美元/百万 token、缓存 0.4 美元、输出 40 美元；Plus/Pro/Business 用量配额为 GPT-6.2 Astra 的 3 倍。\n端侧视角：原生音视频是给多模态管线「砍中间件」——转写、字幕、抽帧三件套不再是必需品，这对本地多模态智能体是同样的架构启示；持久模式把「一次问答」变成「一段自主工作」，智能体任务粒度从分钟级跳到天级；旗舰能力在提速与降价的双向下，正被压进终端可及的价格带。",
-      tags: ["OpenAI", "GPT-6.3", "Astra", "原生多模态", "持久模式"],
-      url: "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
-      image: "images/news/n419.jpg",
-      imageCap: "GPT-6.3 Astra（图源：The Verge）",
-      highlight: true
-    },
-
-{
-id: "n425", cat: "行业关注事件", source: "Bloomberg采访/Ars Technica", date: "2026-12-11",
-      title: "亚马逊设备主管确认 2027 年推出便携 AI 设备「for sure」：多形态在规划中，智能眼镜在列",
-      summary: "亚马逊设备业务负责人 Panos Panay 接受彭博 Mark Gurman 采访（Ars Technica/Yahoo Finance/MLQ 等多源跟进）：确认亚马逊将从 2027 年起推出新一代便携 AI 设备——「肯定发生」，客户「想要它」；规划包含不止一种形态，智能眼镜在暗示之列，Alexa 将具备无需指令的主动式智能体能力。此前 12 月 10 日他已有同类表态，本次为口径最明确的一次。",
-      detail: "表态：Panay 在彭博 Power On 采访中确认——便携 AI 设备 2027 年起推出「for sure」，理由是客户把 Alexa 带出门的需求真实存在。\n形态：不止一种设备形态在规划中（多家转述称「多款」），智能眼镜在暗示范围内；具体品类与款数未官宣（「三款」说法仅见于单一科技博客标题，未获证实）。\n能力：agentic Alexa——无需用户指令即可主动执行的助手能力是这批设备的核心卖点。\n端侧视角：Meta、三星/谷歌、小米、Rokid 已经把 2026 年做成 AI 眼镜超级周，亚马逊是唯一还没下场的大厂——Panay 的「for sure」等于承认掉队后把入场券押在 2027；Alexa 装机量与电商生态是它的两张底牌，「主动式智能体＋随身设备」的组合瞄准的是跳出手机屏的购物入口；2027 年将同时迎来苹果机械臂 HomeView、OpenAI×Jony Ive 首款设备与亚马逊便携线，端侧 AI 硬件的下一个超级年已经在排队。",
-      tags: ["亚马逊", "Alexa", "便携AI设备", "2027", "AI眼镜"],
-      url: "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      image: "images/news/n425.jpg",
-      imageCap: "亚马逊设备主管 Panos Panay（图源：Ars Technica）",
-      highlight: false
-    },
-
-{
-id: "n417", cat: "端侧Agent", source: "智东西/GitHub", date: "2026-12-11",
-      title: "北大系创企开源 aiXdecision-4B 决策模型：SWE 决策基准 92.5% 超 GPT-6 Luna，Apache-2.0 附 Claude Code 技能",
-      summary: "12 月 11 日北大系创企硅心科技（aiXcoder）开源软件工程决策模型 aiXdecision-4B（智东西报道＋GitHub/Hugging Face 一手验证）：基于 Qwen3.5-4B 底座，在覆盖 20 类软件工程决策任务、4,000 题的 SWE4000 基准上以 92.50% 准确率居 10 款参评模型第一，超过 Jev 1.14 API（91.60%）与 GPT-6 Luna Decisions API（89.38%）；权重上架 Hugging Face，Apache-2.0 协议，同步开源推理代码、评测数据集与 6 个可接入 Claude Code 的技能。",
-      detail: "开源：12 月 11 日宣布，GitHub（aixcoder-plugin/aiXdecision-4b）与 Hugging Face（aiXdecision-261115）双上架，Apache-2.0 协议；评测数据集 SWE-DecisionBench 同步开源。\n背景：硅心科技孵化自北京大学软件工程研究所，此前已推出 aiXcoder-7B 编程模型与 aiXapply/aiXcompact/aiXpruner 等 4B 系列。\n评测：SWE4000（4,000 题、20 类任务）92.50% 第一；DecisionBench 公开集（23,900 题）81.32%，领先 Jev 1.14（73.79%）与 GPT-6 Luna Decisions（74.49%）约 7 个百分点；Decision Index 0.4.1（140,178 个请求）67.53 分；同榜 4B 对手含 Karpo、StartLux、Decision 3.0 等。\n定位：承接智能体运行中的高频结构化判断——工具选择、上下文压缩、模型调度、工程规范检查，减少无效调用与 Token 成本；支持 PyTorch 与 vLLM 双后端，可部署在企业自有算力作 IDE 本地轻量助手。\n端侧视角：通用大模型管复杂推理、4B 专用小模型管高频判断的「决策分层」架构正从论文走向工程标配；92.50% 出自自家基准且对比的是 API 闭源模型，数字需第三方复核，但权重与评测集全开源、可复现；与本周联汇 VLX-Decide（决策 97 毫秒）、宇树技能库的「现成大模型＋轻量执行层」同构，「小决策模型」正在成为端侧智能体的新品类。",
-      tags: ["aiXdecision", "决策模型", "开源", "Claude Code", "端侧Agent"],
-      url: "https://github.com/aixcoder-plugin/aiXdecision-4b",
-      image: "images/news/n417.jpg",
-      imageCap: "aiXdecision-4B（图源：GitHub 仓库）",
       highlight: false
     }
   ],
