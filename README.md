@@ -4,7 +4,7 @@
 
 ## 2026 · 第 52 期（2026.12.12 — 2026.12.18 · 近 7 天）
 
-**近 7 天导读**：近 7 天聚焦：端侧智能体本周完成「四端齐发」——上车（豆包座舱助手「双擎版」无唤醒词「一直听」＋「一直看」，AIVA ME7 首发搭载）、上桌（本地大模型主机三日三连发：华硕 RTX Spark、联想 P7 此芯＋后摩 17999 元、七彩虹灵创 192GB 统一内存 59999 元）、上腿（赛力斯 AIROB 消费级四足机器人 Brio 首秀，端云协同＋五条隐私红线）、上脸（Meta 把 Muse 智能体推上智能眼镜，自定义唤醒词＋后台调摄像头麦克风）；OpenAI Skydive 还被开发者用来操作宇树 G1 机器人（37 秒把汽水罐放进抽屉），「屏幕」正在成为具身智能的通用接口。端侧 AI 两个「国家级」落点仍在窗口：Apple 智能正式登陆中国（Siri、写作工具、视觉智能调用千问，国产模型首次系统级进入亿级 iPhone），DeepSeek V4.1-Flash 英伟达＋昇腾双芯联合训练、权重开源。模型层多点开花：谷歌发布首款全双工模型 Gemini Live Duplex 1（同时看听说、实时可打断），字节与阿里世界模型同周亮相（Seed-World 1.0 单图建世界、HappyOyster 1.5 实时交互 720p 音画同出），英伟达开源首款决策模型 Nemotron 3.5 Decision（8B 给智能体当路由器），Gradium 把 TTS 卷到 11.5MB。AI 眼镜线：雷鸟第四代全彩光学「夏威夷」、Rokid Color 宣布将上 Kickstarter；豆包手机智能体因「生态墙」下线（155 款应用拒接入）的教训仍在发酵；讯飞星火下载破千万、昇腾 M4×单 Token KV 容量降 4 倍；古尔曼曝光 2027 苹果 AI 四件套、亚马逊确认 2027 便携设备——2027 端侧硬件超级年排队中。 近两日新增：Skydive 操作宇树 G1、Seed-World 1.0、Gemini Live Duplex 1、HappyOyster 1.5、Nemotron 3.5 Decision 与 Gradium Phonon 超小 TTS（用户点名对账补录 6 条）。
+**近 7 天导读**：近 7 天聚焦：端侧智能体本周完成「四端齐发」——上车（豆包座舱助手「双擎版」无唤醒词「一直听」＋「一直看」，AIVA ME7 首发搭载）、上桌（本地大模型主机三日三连发：华硕 RTX Spark、联想 P7 此芯＋后摩 17999 元、七彩虹灵创 192GB 统一内存 59999 元）、上腿（赛力斯 AIROB 消费级四足机器人 Brio 首秀，端云协同＋五条隐私红线）、上脸（Meta 把 Muse 智能体推上智能眼镜，自定义唤醒词＋后台调摄像头麦克风）；OpenAI Skydive 还被开发者用来操作宇树 G1 机器人（37 秒把汽水罐放进抽屉），「屏幕」正在成为具身智能的通用接口。端侧 AI 两个「国家级」落点仍在窗口：Apple 智能正式登陆中国（Siri、写作工具、视觉智能调用千问，国产模型首次系统级进入亿级 iPhone），DeepSeek V4.1-Flash 英伟达＋昇腾双芯联合训练、权重开源。模型层多点开花：谷歌发布首款全双工模型 Gemini Live Duplex 1（同时看听说、实时可打断），字节与阿里世界模型同周亮相（Seed-World 1.0 单图建世界、HappyOyster 1.5 实时交互 720p 音画同出），英伟达与谷歌同日押注「决策模型」（Nemotron 3.5 Decision 与 Gemini Decision 2——不生成、只判断，给智能体当路由器），Gradium 把 TTS 卷到 11.5MB。具身侧还有行元智能「人机共驾」部署系统 Duet（机器人 5 天上岗、人工接管仅占 1.46%）与墨奇机器人世界模型 MoRA-World；随身陪伴硬件上，Soul 联合华为云、元汐推出「元力星星」对标 Meta Muse Charm；脑机接口公司 Sabi 携手 AMD，用通义千问底座的端侧模型在本地解码脑电。AI 眼镜线：雷鸟第四代全彩光学「夏威夷」、Rokid Color 宣布将上 Kickstarter；豆包手机智能体因「生态墙」下线（155 款应用拒接入）的教训仍在发酵；讯飞星火下载破千万、昇腾 M4×单 Token KV 容量降 4 倍；古尔曼曝光 2027 苹果 AI 四件套、亚马逊确认 2027 便携设备——2027 端侧硬件超级年排队中。 近两日新增：Skydive 操作宇树 G1、Seed-World 1.0、Gemini Live Duplex 1、HappyOyster 1.5、谷歌与英伟达的决策模型、Gradium 超小 TTS、Soul 随身陪伴终端「元力星星」、行元智能人机共驾系统、墨奇机器人世界模型与 Sabi×AMD 脑机接口端侧解码。
 
 ## 近 7 天速览
 
@@ -17,20 +17,23 @@
 | 2026-12-13 | [昇腾开源软件大会：DeepSeek、Kimi、MiniMax 集体披露昇腾适配成果，单 Token KV 容量降 4 倍](https://www.ithome.com/1/041/108.htm) | IT之家/凤凰科技/C114 |
 | 2026-12-13 | [古尔曼曝光苹果 2027 AI 硬件阵容：首款智能眼镜、HomeView 机器人版、带摄像头的 AirPods 四款](https://www.ithome.com/1/041/262.htm) | 彭博/IT之家 |
 
-### 端侧Agent（2 条）
+### 端侧Agent（3 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
 | 2026-12-17 | [Meta 把 Muse AI 智能体推上智能眼镜：自定义唤醒词、后台调用摄像头麦克风，9 月承诺兑现](https://www.ithome.com/1/043/311.htm) | IT之家/Livemint |
 | 2026-12-17 | [赛力斯 AIROB 首款消费级四足机器人 Brio 首秀：豆包大模型上车之后上「腿」，端云协同的物理 AI 助手](https://www.ithome.com/1/043/534.htm) | IT之家/财联社 |
+| 2026-12-15 | [行元智能发布「人机共驾」机器人部署系统 Duet：机器人 5 天上岗，人工接管仅占 1.46%](https://news.mydrivers.com/1/1173/1173551.htm) | 快科技/凤凰网科技 |
 
-### AI硬件（3 条）
+### AI硬件（5 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
 | 2026-12-17 | [七彩虹发布灵创 Mini Pro AI 智能体主机：AMD 锐龙 AI Max+ 495＋192GB 统一内存，59999 元本地跑 3000 亿参数大模型](https://zhidx.com/p/621355.html) | 智东西/IT之家 |
 | 2026-12-16 | [联想 AI 主机 P7 首发上市：此芯 P1＋后摩 M50 异构双 NPU，17999 元至高可跑 125B MoE 大模型](https://www.ithome.com/1/042/945.htm) | IT之家/DoNews |
+| 2026-12-15 | [Soul 联合华为云、元汐发布随身 AI 陪伴终端「元力星星」：触摸即唤醒，对标 Meta Muse Charm](https://www.bjnews.com.cn/detail/1797318915129894.html) | 新京报贝壳财经 |
 | 2026-12-12 | [Rokid Color 双目全彩 AI 眼镜宣布将上 Kickstarter：4K 拍摄＋手势戒指免语音交互](https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/) | 9to5Google/Rokid官方 |
+| 2026-12-12 | [脑机接口公司 Sabi 携手 AMD：「针织帽」非侵入式采集脑电，端侧模型本地解码意念打字](https://news.mydrivers.com/1/1173/1173735.htm) | 财联社/快科技 |
 
 ### 手机厂商（1 条）
 
@@ -38,7 +41,7 @@
 |------|------|------|
 | 2026-12-15 | [Apple 智能今起登陆中国大陆：iOS 27.3 正式版推送，Siri 可调用千问大模型](https://feng.ifeng.com/c/8yrt74PpZ2o) | 凤凰科技/财联社/36氪 |
 
-### 大模型厂商（8 条）
+### 大模型厂商（10 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
@@ -48,8 +51,10 @@
 | 2026-12-15 | [阿里发布实时交互世界模型 HappyOyster 1.5：3 分钟 720p 音画同出，指令 1 秒改剧情](https://www.stcn.com/article/detail/4382148.html) | 证券时报/VR陀螺 |
 | 2026-12-15 | [英伟达开源首款决策模型 Nemotron 3.5 Decision：80 亿参数单次前向直出选择，给智能体当「路由器」](https://www.ithome.com/1/042/532.htm) | IT之家/英伟达官方 |
 | 2026-12-15 | [Gradium 开源全球最小 TTS 模型 Phonon 4.5M：11.5MB 装进手机浏览器，离线语音合成卷到「兆」级](https://www.ithome.com/1/042/823.htm) | IT之家/搜狐科技 |
+| 2026-12-15 | [谷歌发布 Gemini Decision 2 决策模型：零输出 token、端到端 120–170 毫秒，Decision Index 并列第一](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2) | 谷歌官方博客/凤凰科技 |
 | 2026-12-14 | [DeepSeek 发布 V4.1-Flash-1214：英伟达＋昇腾双芯联合训练，新增 CUA 自主操作电脑，权重开源](https://api-docs.deepseek.com/zh-cn/news/news261214) | DeepSeek官方/OSChina |
 | 2026-12-14 | [讯飞星火端侧模型开源三个多月下载破千万：社区衍生贡献近六成，海外小模型榜多次登顶](https://www.ithome.com/1/041/488.htm) | IT之家/快科技 |
+| 2026-12-14 | [墨奇智能发布机器人世界模型 MoRA-World：单帧约 15 毫秒实时生成，代码与权重承诺 12 月开放](https://news.qq.com/rain/a/20261214A0BAOA00) | 机器之心/腾讯新闻 |
 
 ## 科研前沿（10 篇）
 

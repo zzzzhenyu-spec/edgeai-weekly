@@ -98,6 +98,18 @@ id: "n419", cat: "大模型厂商", source: "OpenAI公告/The Verge", date: "202
     },
 
 {
+id: "n445", cat: "行业关注事件", source: "Fortune独家/凤凰网科技", date: "2026-12-11",
+      title: "OpenAI 首款消费级 AI 硬件推迟至 2027 年亮相：Altman 恳请媒体「让我们给你惊喜」",
+      summary: "12 月 11 日《财富》杂志独家报道，OpenAI 确认其神秘的首款消费级硬件设备将推迟到 2027 年才揭晓（Fortune/凤凰网科技/腾讯新闻多源）——当天 GPT-6.3 Astra 发布电话会上，CEO Altman 感叹「全新的产品形态并不常见」，并恳请记者不要报道可能出现的泄露。设备由 OpenAI 与前苹果首席设计师 Jony Ive 联合打造，彭博社称可能是无屏幕的家用音箱、外形像冰球，围绕智能体助手 Dots 构建；销售原本就计划在 2027 年开始，推迟的只是「揭晓」环节。",
+      detail: "表态：12 月 11 日 Altman 在 GPT-6.3 Astra 发布电话会上称「全新的产品形态并不常见」，请求媒体「请让我们给你惊喜」，并表示「希望如果你们看到泄露——这可能开始发生——不要去写它」。\n合作：2025 年 5 月 OpenAI 收购 Jony Ive 的设计公司 io，当时称「期待明年与你们分享我们的工作」；Ive 担任设备设计负责人，Fortune 7 月 22 日报道称首款设备的设计在 2026 年 7 月前已定稿。\n传闻：彭博社报道可能是无屏幕的家用音箱、外形像冰球，围绕智能体助手 Dots 构建，OpenAI 计划逐步推出一个设备「家族」；官方几乎未透露细节，仅称将带来新的消费体验。\n时间线：2026 年 1 月首席全球事务官 Chris Lehane 对 Axios 表示设备按计划 2026 年亮相；7 月彭博社称仍目标 2026 年揭晓、2027 年发售。\n推迟原因（媒体推测、未获官方证实）：①与苹果的商业秘密诉讼——OpenAI 在 11 月 27 日法庭文件中称，一家供应商因担心失去苹果业务而停止合作，另一家把工作移到夜班；②Dots 策略调整（9 月底面向 Pro 用户推出，12 月初扩展到 Plus 套餐）；③变现压力——CFO 称 12 亿周活用户中 90% 不付费；④首次做硬件缺乏经验。\n端侧视角：2027 端侧硬件超级年又少了一张按时交付的牌——同周 Meta 已把 Muse Charm（299 美元钥匙扣）摆上货架，苹果 2027 四件套、亚马逊便携设备都在排队；OpenAI 的入场券押在与 Ive 合作的「全新形态」上，但供应商因苹果诉讼而却步，说明端侧硬件的壁垒不只是设计，供应链站队才是硬约束。",
+      tags: ["OpenAI", "Jony Ive", "消费级硬件", "Dots", "2027"],
+      url: "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen",
+      image: "images/news/n445.jpg",
+      imageCap: "Sam Altman 与 Jony Ive（图源：Fortune）",
+      highlight: false
+    },
+
+{
 id: "n417", cat: "端侧Agent", source: "智东西/GitHub", date: "2026-12-11",
       title: "北大系创企开源 aiXdecision-4B 决策模型：SWE 决策基准 92.5% 超 GPT-6 Luna，Apache-2.0 附 Claude Code 技能",
       summary: "12 月 11 日北大系创企硅心科技（aiXcoder）开源软件工程决策模型 aiXdecision-4B（智东西报道＋GitHub/Hugging Face 一手验证）：基于 Qwen3.5-4B 底座，在覆盖 20 类软件工程决策任务、4,000 题的 SWE4000 基准上以 92.50% 准确率居 10 款参评模型第一，超过 Jev 1.14 API（91.60%）与 GPT-6 Luna Decisions API（89.38%）；权重上架 Hugging Face，Apache-2.0 协议，同步开源推理代码、评测数据集与 6 个可接入 Claude Code 的技能。",
