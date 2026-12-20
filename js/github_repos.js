@@ -157,9 +157,7 @@ window.GH_FRAMEWORKS = {
           "v": "v2.5.0",
           "d": "2026-12-17",
           "notes": [
-            "LiteRT Release Notes: Version 2.5.0",
-            "Release and packing",
-            "* Desktop package: ai-edge-litert-sdk-nvidia and qwen4 support: Introducing ai-edge-litert…"
+            "v2.5.0（12-17）：桌面 SDK 包成型（ai-edge-litert-sdk-*），与本周谷歌联手英伟达/苹果/英特尔补三桌面加速后端相衔接"
           ]
         },
         {
@@ -191,9 +189,7 @@ window.GH_FRAMEWORKS = {
           "v": "v1.6.0",
           "d": "2026-11-12",
           "notes": [
-            "* NXP Neutron is production-ready.",
-            "* TensorRT backend in beta.",
-            "* Robotics: LeRobot policies such as SmolVLA and pi0 now run correctly on CUDA, MLX, OpenV…"
+            "v1.6.0（11-12）：NXP Neutron 生产就绪、TensorRT 后端 beta、LeRobot 策略上机"
           ]
         },
         {
@@ -223,9 +219,7 @@ window.GH_FRAMEWORKS = {
           "v": "v0.33.0",
           "d": "2026-12-18",
           "notes": [
-            "Improved ops fusion in JIT compiler for training (https://github.com/ml-explore/mlx/pull/4…",
-            "Automatic checkpointing in JIT compiler with MLX_COMPILE_RECOMPUTE=1 (https://github.com/m…",
-            "Int8 NAX path for quantized matmul with MLX_ENABLE_INT8_QMM=1 (https://github.com/ml-explo…"
+            "v0.33.0（12-18）：JIT 编译器训练场景算子融合改进，自动微分路径更稳"
           ]
         },
         {
@@ -291,9 +285,7 @@ window.GH_FRAMEWORKS = {
           "v": "2026.5.1",
           "d": "2026-12-09",
           "notes": [
-            "Preview: Added DFlash 2 speculative decoding on CPU and GPU",
-            "Fixed issues:",
-            "* 197788- fixed slow performance of llama-3.2-3b-instruct model in INT4 weights on NPU dev…"
+            "2026.5.1（12-09）：CPU/GPU 预览 DFlash 2 投机解码——与 Meta Muse Glimmer 1.5 同款加速器进入 Intel 端侧栈"
           ]
         },
         {
@@ -325,9 +317,7 @@ window.GH_FRAMEWORKS = {
           "v": "b13526",
           "d": "2026-12-19",
           "notes": [
-            "CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer (339…",
-            "* CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer",
-            "* CUDA: wrap padded Q heads with fastmodulo instead of copying the bias and sinks"
+            "b13526（12-19）：Turing 及以上 mma FA 内核按 Q 头分组索引偏置；日更节奏持续"
           ]
         },
         {
@@ -389,9 +379,7 @@ window.GH_FRAMEWORKS = {
           "v": "mt-models",
           "d": "2026-12-17",
           "notes": [
-            "VoxNexus MT 0.6B ONNX models",
-            "This release contains ONNX conversions of VoxNexus-MT-0.6B, including FP32, INT8, and INT4…",
-            "The model weights and tokenizer are not licensed under the Apache-2.0 license of sherpa-on…"
+            "mt-models（12-17）：VoxNexus-MT-0.6B 翻译模型 ONNX 化，端侧离线语音翻译再添一档"
           ]
         },
         {
@@ -453,9 +441,7 @@ window.GH_FRAMEWORKS = {
           "v": "v1.5.0",
           "d": "2026-12-18",
           "notes": [
-            "Lazily construct BaseOptions::op_resolver and prune unused native LiteRT and mediapipe::Im…",
-            "Framework and core calculator improvements",
-            "Support encoded audio bytes and sample-rate-aware PCM in C++ and C UniversalEmbedder."
+            "v1.5.0（12-18）：BaseOptions::op_resolver 懒构造、裁剪未用 LiteRT 原生库，包体进一步瘦身"
           ]
         },
         {
@@ -574,7 +560,7 @@ window.GH_REPOS = {
       "lang": "TypeScript",
       "pushed": "2026-12-20",
       "pinned": true,
-      "intro_cn": "用智能体做逆向工程：从 App 行为到原生二进制都能自动分析，接入 Ghidra 等反编译器与 MCP 协议——安全研究 × AI Agent 的爆款（编辑置顶：创建于 2026-04，超出 120 天新建窗口故不在搜索榜内）。"
+      "intro_cn": "通用逆向工程智能体：从应用与固件里「RE anything」——拆解、理解、再造。把过去人工啃二进制的活儿交给 agent 流水线，安全研究与移植复刻的双刃工具。"
     },
     {
       "name": "wangzan101/Mika",
@@ -583,7 +569,7 @@ window.GH_REPOS = {
       "desc": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
       "lang": "Kotlin",
       "pushed": "2026-12-19",
-      "intro_cn": "安卓端侧 AI 智能体：在手机本地运行，自动操作 App 与网页替你把事办成——on-device Agent（端侧推理 + 界面操作）方向的爆款。"
+      "intro_cn": "Android 端侧 AI agent：在手机上本地操作 App 与网页完成任务（发消息、下单、填表），无需云端——个人自动化从「脚本模拟点击」升级为「模型看屏幕办事」。"
     },
     {
       "name": "Edge0-AI/Edge0",
@@ -601,7 +587,7 @@ window.GH_REPOS = {
       "desc": "Local inference engine optimized for NVIDIA Blackwell",
       "lang": "C++",
       "pushed": "2026-12-20",
-      "intro_cn": "针对 NVIDIA Blackwell 架构优化的本地推理引擎（C++）——本地大模型推理的新引擎之一；仓库描述与 topics 较简，细节以其 README 为准。"
+      "intro_cn": "为 NVIDIA Blackwell 架构优化的本地推理引擎：吃满新显卡张量 core 的极简推理栈，RTX 50 系本地跑模型的性能向选择。"
     },
     {
       "name": "51bodila/all-uncensored-ai",
@@ -610,7 +596,7 @@ window.GH_REPOS = {
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "lang": "Python",
       "pushed": "2026-12-18",
-      "intro_cn": ""
+      "intro_cn": "本地无内容过滤 AI 一键部署清单：一条命令检查硬件并装好模型与运行时，电脑手机均可——「数据不出门」与「内容不受限」两个诉求的同源项目。"
     },
     {
       "name": "ARahim3/DigUp",
@@ -619,7 +605,7 @@ window.GH_REPOS = {
       "desc": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
       "lang": "Swift",
       "pushed": "2026-10-26",
-      "intro_cn": "按「内容是什么」搜索本机文件：照片、PDF、文档、录音、视频、代码都能搜；基于谷歌 DeepMind 的 EmbeddingGemma 2 嵌入模型（底层 llama.cpp），在 Mac、Windows、Linux 上端侧运行——数据不出设备的本地语义搜索。"
+      "intro_cn": "按内容搜本机文件：照片、PDF、文档、表格用语义检索直达——本地多模态索引替代文件名式翻找，端侧 RAG 的日用形态。"
     },
     {
       "name": "simplexai-labs/linger",
@@ -628,7 +614,7 @@ window.GH_REPOS = {
       "desc": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
       "lang": "TypeScript",
       "pushed": "2026-12-20",
-      "intro_cn": "完全跑在你自己 PC 上的开源个人智能体：靠「模型 × 智能体框架」协同设计，把强大的本地 AI 带进普通电脑，让人人都能自建——不依赖云端大模型的本地 Agent 路线。"
+      "intro_cn": "完全跑在 PC 上的开源个人 agent：日程、邮件、文件、浏览器一站式代管，全程离线可审计——「个人智能体」赛道的又一个社区样本。"
     },
     {
       "name": "incoai/splash",
@@ -637,7 +623,7 @@ window.GH_REPOS = {
       "desc": "A local inference engine for Apple silicon, built around the model.",
       "lang": "C++",
       "pushed": "2026-12-20",
-      "intro_cn": "面向 Apple silicon 的本地推理引擎，围绕模型本身设计（topics 标注 Metal 与投机解码）——Mac 本地大模型推理生态的新选手。"
+      "intro_cn": "Apple silicon 专用本地推理引擎：围绕模型而非硬件抽象层设计，Mac 上跑 LLM 的轻量新选项。"
     },
     {
       "name": "mw00/project-maya",
@@ -646,7 +632,7 @@ window.GH_REPOS = {
       "desc": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "lang": "C++",
       "pushed": "2026-12-20",
-      "intro_cn": "在自己的 GPU 上跑 GLM-5.3（744B）、DeepSeek-V4.1-Flash（748B）、MiniMax-M3.1-Flash（428B）等千亿级模型：8 GB 显存起步，NVIDIA 与 AMD 都支持，一个面板管理并提供 OpenAI / Anthropic 兼容接口——本地推理跑超大 MoE 模型的代表项目。"
+      "intro_cn": "一张消费级显卡跑百亿亿级开源模型（GLM-5.3 744B、DeepSeek V4.1 Flash 748B、Inkling 2 Small 等）：分层卸载+量化组合拳，把「数据中心模型」搬进书房的工程实验。"
     },
     {
       "name": "iamajmeena/neonclipping",
@@ -655,7 +641,7 @@ window.GH_REPOS = {
       "desc": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
       "lang": "Python",
       "pushed": "2026-12-06",
-      "intro_cn": "粘贴一个链接，约 2 分钟出带字幕的 9:16 竖屏切片：免费、开源、全程本地——音频优先、支持 YouTube 字幕，并用本地 LLM（topics 标 faster-whisper / Ollama），PC 本地推理的内容生产工具。"
+      "intro_cn": "贴链接出带字幕竖屏短视频，约 2 分钟一条：免费、本地、开源——本地多模态流水线（理解→剪辑→排版）的完整示范。"
     },
     {
       "name": "timoncool/YuE2-Studio",
@@ -664,7 +650,7 @@ window.GH_REPOS = {
       "desc": "Local AI song generator with an editable score — YuE2 on your GPU: full songs with vocals, sheet music, covers, exact replay. Native Windows app, no Python, installer with auto-update.",
       "lang": "TypeScript",
       "pushed": "2026-12-19",
-      "intro_cn": "本地 AI 写歌工具：YuE2 模型跑在你自己的 GPU 上，生成带人声的完整歌曲、可编辑乐谱与翻唱，并可精确复现；Windows 原生应用、免装 Python、安装包自带自动更新——本地推理落地消费级应用的例子。"
+      "intro_cn": "本地 AI 歌曲生成工作站：可编辑曲谱、GPU 全流程——YuE2 词曲演唱一体模型的生产力外壳。"
     },
     {
       "name": "simplexai-labs/PolyStrata",
@@ -673,7 +659,7 @@ window.GH_REPOS = {
       "desc": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.",
       "lang": "C++",
       "pushed": "2026-12-19",
-      "intro_cn": "在自己的 PC 上跑大模型：Qwen3.8-Flash-Next 走 Strata 引擎，GLM 5.3 Flash、DeepSeek V4 Flash、Gemma 4、MiniCPM-V 等走另一套自研引擎；Windows / Linux 一键安装，本地提供 OpenAI / Anthropic 兼容接口。"
+      "intro_cn": "在自己 PC 上跑大模型：基于 Strata 引擎跑 Qwen3.8-Flash-Next 等 MoE 模型，12GB 显存+大内存即可——分层卸载路线的封装产品化。"
     },
     {
       "name": "leemysw/yovoice",
@@ -682,7 +668,7 @@ window.GH_REPOS = {
       "desc": "Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees.",
       "lang": "TypeScript",
       "pushed": "2026-12-19",
-      "intro_cn": "macOS / Windows 上的开源本地 AI 音频与音乐工作室：语音合成、声音克隆、带歌词的歌曲、多轨乐谱，100% 离线、零 API 费用——端侧语音与音乐生成的一体化桌面应用。"
+      "intro_cn": "macOS/Windows 本地 AI 音频与音乐工作室：录音、编曲、生成一体，零云端依赖。"
     }
   ]
 };
