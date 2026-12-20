@@ -1,6 +1,6 @@
 /* 自动生成: scripts/fetch_github.py (勿手改) · 端侧框架精选(curated, 星标实时) + 近120天高星新仓库(端侧相关,置顶除外) + 本周全站涨星Top10 */
 window.GH_FRAMEWORKS = {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "frameworks": [
     {
       "repo": "alibaba/MNN",
@@ -12,7 +12,7 @@ window.GH_FRAMEWORKS = {
       "one": "阿里轻量级端侧推理引擎，CV 与 LLM 通吃",
       "intro": "阿里开源的深度学习推理引擎，覆盖手机、嵌入式与 IoT 全场景，自带模型转换、量化与训练压缩工具链。\n端侧视角：既能跑传统 CV 模型也支持端侧大模型推理（MNN-LLM），安卓/iOS/离线场景一把梭，是国产端侧部署的头部选择。\n适合想在国内移动生态做本地推理的工程团队。",
       "url": "https://github.com/alibaba/MNN",
-      "stars": 16812,
+      "stars": 16820,
       "lang": "C++",
       "pushed": "2026-12-18",
       "updates": [
@@ -45,7 +45,7 @@ window.GH_FRAMEWORKS = {
       "one": "手机端 CV 推理事实标准之一，无第三方依赖",
       "intro": "腾讯优图开源的手机端前向推理框架，零第三方依赖、包体小，CPU 指令级优化极深。\n端侧视角：移动端 CV 模型部署（检测/分割/超分）的老牌事实标准，与 MNN 同为国产端侧双雄；对 LLM 支持弱，定位偏传统 CV。\n适合对包体与 CPU 兼容性敏感的移动端 CV 项目。",
       "url": "https://github.com/Tencent/ncnn",
-      "stars": 24214,
+      "stars": 24218,
       "lang": "C++",
       "pushed": "2026-12-18",
       "updates": [
@@ -149,9 +149,9 @@ window.GH_FRAMEWORKS = {
       "one": "原 TensorFlow Lite，安卓端侧部署事实标准",
       "intro": "Google 的端侧推理运行时（原 TensorFlow Lite），支持 NNAPI/GPU/加速器委托，安卓装机量最大的端侧推理框架。\n端侧视角：安卓系统级 AI 能力（ML Kit、AICore 之外的自研路径）绕不开的基础设施；模型经 TFLite Converter 转换与量化。\n适合安卓端任何轻量级本地模型部署。",
       "url": "https://github.com/google-ai-edge/LiteRT",
-      "stars": 3735,
+      "stars": 3751,
       "lang": "C++",
-      "pushed": "2026-12-19",
+      "pushed": "2026-12-20",
       "updates": [
         {
           "v": "v2.5.0",
@@ -183,9 +183,9 @@ window.GH_FRAMEWORKS = {
       "one": "PyTorch 官方端侧运行时，torch.export 直达设备",
       "intro": "PyTorch 官方的端侧部署运行时：torch.export 导出模型，经 Ahead-of-Time 编译落到移动/嵌入式设备，与 Qualcomm QNN、Core ML 等后端委托打通。\n端侧视角：研究侧 PyTorch 模型「原样」上端侧的最短路径，量化与算子下沉持续演进。\n适合模型在 PyTorch 训练、要下到手机/可穿戴的团队。",
       "url": "https://github.com/pytorch/executorch",
-      "stars": 5238,
+      "stars": 5245,
       "lang": "Python",
-      "pushed": "2026-12-19",
+      "pushed": "2026-12-20",
       "updates": [
         {
           "v": "v1.6.0",
@@ -215,9 +215,9 @@ window.GH_FRAMEWORKS = {
       "one": "苹果官方 Apple silicon 本地推理框架",
       "intro": "苹果机器学习团队开源的数组计算框架与 LLM 推理栈，为统一内存架构设计，CPU/GPU 可混用同一块内存。\n端侧视角：Mac 本地大模型生态的事实基建之一（mlx-lm 之上长出 LM Studio 等产品），Apple silicon 跑大模型的「官方答案」。\n适合在 Mac 生态做本地推理与模型移植的工程师。",
       "url": "https://github.com/ml-explore/mlx",
-      "stars": 29541,
+      "stars": 29549,
       "lang": "C++",
-      "pushed": "2026-12-18",
+      "pushed": "2026-12-20",
       "updates": [
         {
           "v": "v0.33.0",
@@ -249,9 +249,9 @@ window.GH_FRAMEWORKS = {
       "one": "跨平台推理引擎，端侧中间格式事实标准",
       "intro": "微软维护的高性能跨平台推理引擎，配合 ONNX 交换格式成为「各框架训练、统一部署」的中间层事实标准，提供 Mobile/Web/直连各 NPU 的执行提供者。\n端侧视角：模型跨端迁移（训练框架无关）的默认答案；Windows AI 与不少手机厂商部署链路里都有它。\n适合多框架来源模型、多目标平台的部署团队。",
       "url": "https://github.com/microsoft/onnxruntime",
-      "stars": 220,
+      "stars": 228,
       "lang": "C++",
-      "pushed": "2026-12-19",
+      "pushed": "2026-12-20",
       "updates": [
         {
           "v": "plugin-ep-webgpu/v0.6.0",
@@ -283,9 +283,9 @@ window.GH_FRAMEWORKS = {
       "one": "Intel 端侧引擎，CPU/iGPU/NPU 一套 API",
       "intro": "Intel 的端侧推理与优化工具套件，一套 API 调度 x86 CPU、核显与 NPU，模型优化器负责转换与量化。\n端侧视角：AI PC（酷睿 Ultra NPU）与边缘盒子的官方路线，Windows/Linux 本地部署英特尔多核场景几乎默认选它。\n适合面向 AI PC 与 Intel 边缘硬件的应用。",
       "url": "https://github.com/openvinotoolkit/openvino",
-      "stars": 13899,
+      "stars": 13901,
       "lang": "C++",
-      "pushed": "2026-12-18",
+      "pushed": "2026-12-19",
       "updates": [
         {
           "v": "2026.5.1",
@@ -317,26 +317,26 @@ window.GH_FRAMEWORKS = {
       "one": "本地 LLM 推理事实标准，GGUF 量化生态源头",
       "intro": "Georgi Gerganov 发起的纯 C/C++ 大模型推理引擎，GGML/GGUF 量化格式的源头，CPU 也能跑大模型，日常小版本日更。\n端侧视角：本地大模型开源生态的地基——Ollama 等主流本地运行时底层都用它；新模型社区支持几乎第一时间到位。\n适合一切想离线跑 LLM 的设备与场景。",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 139785,
+      "stars": 139908,
       "lang": "C++",
-      "pushed": "2026-12-19",
+      "pushed": "2026-12-20",
       "updates": [
         {
-          "v": "b13494",
+          "v": "b13526",
           "d": "2026-12-19",
           "notes": [
-            "webgpu : enable tuning wg_size for MMVQ path (33423)",
-            "Website:",
-            "<https://llama.app>"
+            "CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer (339…",
+            "* CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer",
+            "* CUDA: wrap padded Q heads with fastmodulo instead of copying the bias and sinks"
           ]
         },
         {
-          "v": "b13492",
+          "v": "b13525",
           "d": "2026-12-19",
           "notes": [
-            "sycl : add to support bf16 in GEMV and support permuted tensors of fp16 and bf16 (34671)",
-            "Co-authored-by: Neo <na@example.com>",
-            "Website:"
+            "ggml : fix 1 + erf cancellation in the exact GELU (35117)",
+            "* ggml : fix 1 + erf cancellation in the exact GELU",
+            "Assisted-by: Claude Opus 5"
           ]
         }
       ]
@@ -351,7 +351,7 @@ window.GH_FRAMEWORKS = {
       "one": "深度学习编译器，模型编译到各类端侧硬件",
       "intro": "Apache 顶级的深度学习编译器框架，把模型编译优化到 CPU/GPU/NPU 等各类硬件后端。\n端侧视角：编译器路线的端侧部署重镇——MLC LLM 即基于 TVM 把大模型编译上手机/浏览器；自动调优（auto-tuning）是它的独门能力。\n适合需要为新硬件/长尾硬件适配模型性能的团队。",
       "url": "https://github.com/apache/tvm",
-      "stars": 13966,
+      "stars": 13967,
       "lang": "Python",
       "pushed": "2026-12-13",
       "updates": [
@@ -381,9 +381,9 @@ window.GH_FRAMEWORKS = {
       "one": "端侧离线语音识别/合成框架",
       "intro": "Next-gen Kaldi 系的端侧语音框架，支持流式/离线 ASR、TTS、说话人识别，模型走 ONNX、无需联网服务。\n端侧视角：设备本地语音交互（眼镜/耳机/IoT）常用底座，跨安卓/iOS/Linux/嵌入式，配套模型生态完整。\n适合做离线语音助手与实时字幕类应用。",
       "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "stars": 16706,
+      "stars": 16726,
       "lang": "C++",
-      "pushed": "2026-12-19",
+      "pushed": "2026-12-20",
       "updates": [
         {
           "v": "mt-models",
@@ -415,7 +415,7 @@ window.GH_FRAMEWORKS = {
       "one": "Whisper 的 C/C++ 端侧移植，本地听写标配",
       "intro": "OpenAI Whisper 语音识别的纯 C/C++ 移植，量化后可在手机与笔记本上实时转写。\n端侧视角：本地听写/会议转写/字幕类应用的默认选择之一，与 llama.cpp 同社区同工程风格。\n适合一切需要离线语音转文字的端侧应用。",
       "url": "https://github.com/ggml-org/whisper.cpp",
-      "stars": 56241,
+      "stars": 56275,
       "lang": "C++",
       "pushed": "2026-12-11",
       "updates": [
@@ -445,7 +445,7 @@ window.GH_FRAMEWORKS = {
       "one": "谷歌端侧 CV/多模态管线框架",
       "intro": "Google 的跨平台端侧 ML 管线框架，内置人脸/手势/姿态等大量成品方案，图式编排（Graph）组装多模型流水线。\n端侧视角：安卓端 CV 能力（相机特效、手势交互）最常用的现成积木，也逐步接入 LLM/多模态任务。\n适合要快速集成成熟端侧 CV 能力的应用。",
       "url": "https://github.com/google-ai-edge/mediapipe",
-      "stars": 38236,
+      "stars": 38244,
       "lang": "C++",
       "pushed": "2026-12-18",
       "updates": [
@@ -564,31 +564,31 @@ window.GH_FRAMEWORKS = {
   ]
 };
 window.GH_REPOS = {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "repos": [
     {
       "name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "stars": 504078,
+      "stars": 504906,
       "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "lang": "TypeScript",
-      "pushed": "2026-12-19",
+      "pushed": "2026-12-20",
       "pinned": true,
       "intro_cn": "用智能体做逆向工程：从 App 行为到原生二进制都能自动分析，接入 Ghidra 等反编译器与 MCP 协议——安全研究 × AI Agent 的爆款（编辑置顶：创建于 2026-04，超出 120 天新建窗口故不在搜索榜内）。"
     },
     {
       "name": "wangzan101/Mika",
       "url": "https://github.com/wangzan101/Mika",
-      "stars": 11717,
+      "stars": 11781,
       "desc": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
       "lang": "Kotlin",
-      "pushed": "2026-12-18",
+      "pushed": "2026-12-19",
       "intro_cn": "安卓端侧 AI 智能体：在手机本地运行，自动操作 App 与网页替你把事办成——on-device Agent（端侧推理 + 界面操作）方向的爆款。"
     },
     {
       "name": "Edge0-AI/Edge0",
       "url": "https://github.com/Edge0-AI/Edge0",
-      "stars": 10875,
+      "stars": 11064,
       "desc": "Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows.",
       "lang": "C++",
       "pushed": "2026-12-01",
@@ -597,16 +597,16 @@ window.GH_REPOS = {
     {
       "name": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
-      "stars": 8343,
+      "stars": 8671,
       "desc": "Local inference engine optimized for NVIDIA Blackwell",
       "lang": "C++",
-      "pushed": "2026-12-19",
+      "pushed": "2026-12-20",
       "intro_cn": "针对 NVIDIA Blackwell 架构优化的本地推理引擎（C++）——本地大模型推理的新引擎之一；仓库描述与 topics 较简，细节以其 README 为准。"
     },
     {
       "name": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "stars": 7975,
+      "stars": 8159,
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "lang": "Python",
       "pushed": "2026-12-18",
@@ -615,7 +615,7 @@ window.GH_REPOS = {
     {
       "name": "ARahim3/DigUp",
       "url": "https://github.com/ARahim3/DigUp",
-      "stars": 7054,
+      "stars": 7078,
       "desc": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
       "lang": "Swift",
       "pushed": "2026-10-26",
@@ -624,34 +624,34 @@ window.GH_REPOS = {
     {
       "name": "simplexai-labs/linger",
       "url": "https://github.com/simplexai-labs/linger",
-      "stars": 7000,
+      "stars": 7027,
       "desc": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
       "lang": "TypeScript",
-      "pushed": "2026-12-18",
+      "pushed": "2026-12-20",
       "intro_cn": "完全跑在你自己 PC 上的开源个人智能体：靠「模型 × 智能体框架」协同设计，把强大的本地 AI 带进普通电脑，让人人都能自建——不依赖云端大模型的本地 Agent 路线。"
     },
     {
       "name": "incoai/splash",
       "url": "https://github.com/incoai/splash",
-      "stars": 4460,
+      "stars": 4514,
       "desc": "A local inference engine for Apple silicon, built around the model.",
       "lang": "C++",
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-20",
       "intro_cn": "面向 Apple silicon 的本地推理引擎，围绕模型本身设计（topics 标注 Metal 与投机解码）——Mac 本地大模型推理生态的新选手。"
     },
     {
       "name": "mw00/project-maya",
       "url": "https://github.com/mw00/project-maya",
-      "stars": 4230,
+      "stars": 4278,
       "desc": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "lang": "C++",
-      "pushed": "2026-12-19",
+      "pushed": "2026-12-20",
       "intro_cn": "在自己的 GPU 上跑 GLM-5.3（744B）、DeepSeek-V4.1-Flash（748B）、MiniMax-M3.1-Flash（428B）等千亿级模型：8 GB 显存起步，NVIDIA 与 AMD 都支持，一个面板管理并提供 OpenAI / Anthropic 兼容接口——本地推理跑超大 MoE 模型的代表项目。"
     },
     {
       "name": "iamajmeena/neonclipping",
       "url": "https://github.com/iamajmeena/neonclipping",
-      "stars": 3689,
+      "stars": 3702,
       "desc": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
       "lang": "Python",
       "pushed": "2026-12-06",
@@ -660,16 +660,16 @@ window.GH_REPOS = {
     {
       "name": "timoncool/YuE2-Studio",
       "url": "https://github.com/timoncool/YuE2-Studio",
-      "stars": 3154,
+      "stars": 3178,
       "desc": "Local AI song generator with an editable score — YuE2 on your GPU: full songs with vocals, sheet music, covers, exact replay. Native Windows app, no Python, installer with auto-update.",
       "lang": "TypeScript",
-      "pushed": "2026-12-18",
+      "pushed": "2026-12-19",
       "intro_cn": "本地 AI 写歌工具：YuE2 模型跑在你自己的 GPU 上，生成带人声的完整歌曲、可编辑乐谱与翻唱，并可精确复现；Windows 原生应用、免装 Python、安装包自带自动更新——本地推理落地消费级应用的例子。"
     },
     {
       "name": "simplexai-labs/PolyStrata",
       "url": "https://github.com/simplexai-labs/PolyStrata",
-      "stars": 2888,
+      "stars": 2941,
       "desc": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.",
       "lang": "C++",
       "pushed": "2026-12-19",
@@ -678,7 +678,7 @@ window.GH_REPOS = {
     {
       "name": "leemysw/yovoice",
       "url": "https://github.com/leemysw/yovoice",
-      "stars": 2595,
+      "stars": 2599,
       "desc": "Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees.",
       "lang": "TypeScript",
       "pushed": "2026-12-19",
@@ -687,89 +687,89 @@ window.GH_REPOS = {
   ]
 };
 window.GH_TRENDING = {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "mode": "weekly",
   "repos": [
     {
       "name": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
-      "stars": 194785,
-      "weekly": 16761,
+      "stars": 197033,
+      "weekly": 16621,
       "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available o",
       "lang": "TypeScript"
     },
     {
       "name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "stars": 504078,
-      "weekly": 6481,
+      "stars": 504906,
+      "weekly": 6319,
       "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Disc",
       "lang": "TypeScript"
     },
     {
       "name": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 216103,
-      "weekly": 5336,
+      "stars": 216732,
+      "weekly": 4490,
       "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "lang": "JavaScript"
     },
     {
       "name": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "stars": 340505,
-      "weekly": 3578,
+      "stars": 340951,
+      "weekly": 3536,
       "desc": "An agentic skills framework & software development methodology that works.",
       "lang": "Shell"
     },
     {
       "name": "debpalash/VoiceStudio",
       "url": "https://github.com/debpalash/VoiceStudio",
-      "stars": 129914,
-      "weekly": 3396,
+      "stars": 130535,
+      "weekly": 3352,
       "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbin",
       "lang": "Python"
     },
     {
       "name": "deepseek-ai/deepseek-harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "stars": 297289,
-      "weekly": 3190,
+      "stars": 297656,
+      "weekly": 3075,
       "desc": "DeepSeek Harness: Everything is a Plugin.",
       "lang": "TypeScript"
     },
     {
       "name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 274320,
-      "weekly": 3131,
+      "stars": 274632,
+      "weekly": 2879,
       "desc": "The agent that grows with you",
       "lang": "Python"
     },
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 324754,
-      "weekly": 2838,
+      "stars": 325217,
+      "weekly": 2710,
       "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first dev",
       "lang": "JavaScript"
     },
     {
-      "name": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "stars": 88815,
-      "weekly": 2430,
-      "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "name": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "stars": 131402,
+      "weekly": 2382,
+      "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of gen",
       "lang": "JavaScript"
     },
     {
-      "name": "msitarzewski/agency-agents",
-      "url": "https://github.com/msitarzewski/agency-agents",
-      "stars": 176850,
-      "weekly": 2412,
-      "desc": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy inject",
-      "lang": "Shell"
+      "name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "stars": 128582,
+      "weekly": 2369,
+      "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, cat",
+      "lang": "Rust"
     }
   ],
-  "baseline": "2026-12-13"
+  "baseline": "2026-12-14"
 };

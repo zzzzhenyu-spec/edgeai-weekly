@@ -26,6 +26,18 @@ id: "n420", cat: "行业关注事件", source: "IT之家/凤凰科技/C114", dat
     },
 
 {
+id: "n427", cat: "行业关注事件", source: "彭博/IT之家", date: "2026-12-13",
+      title: "古尔曼曝光苹果 2027 AI 硬件阵容：首款智能眼镜、HomeView 机器人版、带摄像头的 AirPods 四款",
+      summary: "彭博社 Mark Gurman 披露苹果 2027 年 AI 硬件阵容（IT 之家/凤凰科技/PConline 多源转述）：①首款智能眼镜——最早明年 6 月全球开发者大会亮相，对标 Meta 与谷歌，摄像头产品的隐私影响仍是待解问题；②HomeView 机器人版——屏幕可旋转、「漂浮」在空中，定位全天候家庭与工作伴侣；③带摄像头的 AirPods——让 Siri「长出双眼」感知周围世界；④家庭安防中继器。四款或在一年内密集推出，古尔曼称这对苹果来说「几乎是前所未有」的节奏。",
+      detail: "爆料：Gurman 12 月 13 日《Power On》专栏披露（苹果官方未确认任何一项）；IT 之家/凤凰/PConline 等多源转述。\n四款：智能眼镜（最早明年 6 月 WWDC 亮相；苹果还需解决智能眼镜及其他摄像头产品的隐私影响）/HomeView 机器人版（屏幕可旋转并漂浮在空中、全天的家庭和工作伴侣）/AirPods 摄像头版（让 Siri 对周围世界拥有双眼）/家庭安防与传感器中继器（配合 HomeView 与 Apple Home Collection）。\n节奏：一年内推出四款新设备，古尔曼称对公司而言「几乎是前所未有的」；部分设备遇到开发瓶颈但未正式推迟；对苹果 AI 模型明年秋季能否成熟、消费者需求强度仍存疑问。\n端侧视角：苹果第一次把「AI 硬件全家桶」摆上同一年的路线图——眼镜对标 Meta/谷歌、桌面机器人延续 HomeView、AirPods 摄像头补齐视觉入口，四款共同点是 Siri 从「听」到「看」再到「动」的具身化；对照同周亚马逊 Panay 的 2027 便携设备表态，2027 年将是苹果、亚马逊、OpenAI×Jony Ive 三线齐发的端侧 AI 硬件超级年——隐私影响是苹果眼镜明示的待解问题，恰好是 Meta 们趟过的同一条河。",
+      tags: ["苹果", "古尔曼", "AI眼镜", "AirPods", "2027路线图"],
+      url: "https://www.ithome.com/1/041/262.htm",
+      image: "images/news/n427.jpg",
+      imageCap: "苹果 2027 AI 硬件阵容爆料（图源：IT 之家）",
+      highlight: false
+    },
+
+{
 id: "n421", cat: "AI硬件", source: "9to5Google/海外科技媒体", date: "2026-12-12",
       title: "Rokid Color 双目全彩 AI 眼镜上 Kickstarter：4K 拍摄＋手势戒指免语音交互，众筹价 4999 元起",
       summary: "12 月 12 日 Rokid 新品 Rokid Color 登陆 Kickstarter（9to5Google 前瞻＋Technology Org 等多源）：双镜片全彩显示，升级现有 Rokid Glasses 的单眼绿色单色方案；配备 Dolby Audio、4K 拍照与视频、双向实时翻译（字幕上屏）与全彩导航；随附手势戒指——拇指食指搓动即可完成滚动与选择，无需语音或触摸。海外报道众筹价 4999 元人民币起、整机 55 克，官方国内定价与发售日未公布。",
