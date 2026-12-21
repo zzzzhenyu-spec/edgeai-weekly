@@ -2,13 +2,13 @@
 
 > 每周只收**最近 7 天**的端侧 AI / AI 硬件 / 科研论文动态 ｜ [在线阅读](https://zzzzhenyu-spec.github.io/edgeai-weekly/)
 
-## 2026 · 第 53 期（2026.12.14 — 2026.12.20 · 近 7 天）
+## 2026 · 第 53 期（2026.12.15 — 2026.12.21 · 近 7 天）
 
-**近 7 天导读**：近 7 天聚焦：端侧智能体本周完成「四端齐发」——上车（豆包座舱助手「双擎版」无唤醒词「一直听」＋「一直看」，AIVA ME7 首发搭载；地平线征程 7P 携国内首个物理 AI 原生计算架构 BPU 黎曼同期亮相，2027 年上市）、上桌（本地大模型主机三连发：华硕 RTX Spark、联想 P7、七彩虹灵创 192GB 统一内存 59999 元；LG 更把端侧模型装进 990 克 gram Pro）、上脸（Meta 把 Muse 智能体推上智能眼镜，美区自定义唤醒词）、上腿（π¹ 连续作业时长提升 10.6 倍）。模型层 Meta 再补一记重锤：开源 Muse Glimmer 1.5（30B 稠密、17 项测评 15 项最优、24GB 显存单卡跑百万词元上下文），30B 级本地智能体成为开放权重新主场。供给链两条约束浮出水面：路透独家英伟达停供四款对华 AI 芯片（合规特供版 RTX Pro 6000D 亦在列、实体清单同周加码 47 家），美光财报会开出「存储账单」（人形机器人超 100GB DRAM、AI 工作站 192GB 内存、HBM4E 晶圆挤压 4:1）。国家级落点密集：Apple 智能正式登陆中国、工信部等九部门印发人形机器人标准体系指南（2028 年至少 100 项标准）、欧洲 104 名议员联名呼吁儿童 AI 玩具下架、Android 18 被拆包曝出为第三方智能体预留系统角色；豆包手机智能体则因「生态墙」下线——智能体手机的第一次公开挫折。世界模型三日三发（Seed-World、HappyOyster 1.5、Gemini Live Duplex 全双工），「决策模型」同日双开（Nemotron 3.5 Decision 与 Gemini Decision 2），DeepSeek 披露 V4 系列 KV 缓存命中率 97.6% 行业新高，LiteRT 补齐三桌面加速后端，JEPA 争议两天催生两个开源复现，GPT-6.3 Astra 实测热潮与 OpenAI 自研芯片 Jalapeño 基准齐爆。 今日新增：周日快照完成覆盖复查补录 6 条——Meta 开源 Muse Glimmer 1.5（30B 本地智能体模型，此前误与 8 月旧版并簇漏收）、豆包座舱助手双擎版（豆包大模型首次车载端侧部署）、路透独家英伟达停供四款对华 AI 芯片、美光财报会「人形机器人 100GB DRAM」存储账单、LG gram Pro 2027 AI（990 克装下 ExaOne 端侧模型）、地平线征程 7P（BPU 黎曼架构首搭）。
+**近 7 天导读**：近 7 天聚焦：端侧 AI 竞争本周进入「入口与基座」双线开打——入口侧，拆包发现 OpenAI 正为三星 Galaxy 开发「Hey ChatGPT」语音唤醒并打通日历、相册等五款原生应用（继 Android 18 为第三方智能体预留系统角色后，AI 助手争夺系统级入口的第二块拼图）；基座侧，具身智能迎来「国产双发」——中国移动「灵韬」TAO-0.5（4.5B 参数专攻家庭角色技能，削黄瓜成功率 96.7% 超 GR00T N1.7 二十个百分点）与紫东太初开源 ZDTaichu5.1-4B（物理世界理解＋长程规划＋失败恢复，适配昇腾/壁仞/海光国产算力）同日亮相，「端侧 AI ASIC 第一股」曦华科技也启动招股（38.88 港元，感控芯片营收一年从 2.6% 升至 49.8%）。模型与硬件主线延续上周热度：Meta 开源 Muse Glimmer 1.5（30B 本地智能体、24GB 显存单卡跑百万词元），Muse 智能体上眼镜后 Hologram 虚拟分身通话接棒落地；本地大模型主机三连发（华硕、联想、七彩虹灵创 192GB）之外，LG 把端侧模型装进 990 克轻薄本；供给链约束持续——英伟达停供四款对华 AI 芯片后美国参议院再全票通过 S.6088 出口管制法案（断供立法化），美光「存储账单」（机器人 100GB DRAM、HBM 挤压 4:1）同框。车载与标准侧：豆包大模型首次车载端侧部署（座舱双擎版 AIVA ME7 首搭）、地平线征程 7P 携国内首个物理 AI 原生计算架构 BPU 黎曼亮相、工信部人形机器人标准体系指南印发；推理侧 DeepSeek V4 系列 KV 缓存命中率 97.6% 行业新高；IDC 三季度数据给眼镜热泼冷水——全球智能眼镜出货 408.5 万台同比降 7.9%，但 3000 元以上占比近翻倍，品类在换血而非退潮。 今日新增：中国移动发布「灵韬」TAO-0.5 具身基座（4.5B 家庭角色技能，五大架构创新）、紫东太初开源 ZDTaichu5.1-4B 具身基座（国产算力适配）、拆包发现 OpenAI 为三星开发「Hey ChatGPT」语音唤醒、「端侧 AI ASIC 第一股」曦华科技启动招股（回捞条件命中）、IDC 智能眼镜三季度出货报告（品类结构调整）。
 
 ## 近 7 天速览
 
-### 行业关注事件（5 条）
+### 行业关注事件（4 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
@@ -16,7 +16,6 @@
 | 2026-12-17 | [OpenAI Skydive 破圈操作宇树 G1：37 秒把汽水罐放进抽屉，「屏幕」正在成为具身智能通用接口](https://www.c114.net.cn/industry/160212.html) | C114/EET China |
 | 2026-12-16 | [欧洲 104 名议员联名呼吁儿童 AI 玩具暂时下架：法国要求平台停售、亚马逊欧洲收紧，监管围堵从纽约蔓延到欧盟](https://www.mlex.com/mlex/artificial-intelligence/articles/2567973/eu-sales-of-ai-powered-toys-should-be-suspended-lawmakers-say) | MLex/La Croix/CNET France |
 | 2026-12-15 | [路透独家：英伟达暂停对华出货四款 AI 芯片，合规特供版 RTX Pro 6000D 亦在停供之列](https://www.c114.net.cn/industry/159443.html) | 路透/SCMP |
-| 2026-12-14 | [豆包手机下线系统级智能体服务：上市仅三个月，「智能体手机」撞上生态墙](https://m.thepaper.cn/newsDetail_forward_34694303) | 财新/澎湃/财联社 |
 
 ### 端侧Agent（8 条）
 
@@ -40,23 +39,27 @@
 | 2026-12-16 | [联想 AI 主机 P7 首发上市：此芯 P1＋后摩 M50 异构双 NPU，17999 元至高可跑 125B MoE 大模型](https://www.ithome.com/1/042/945.htm) | IT之家/DoNews |
 | 2026-12-15 | [Soul 联合华为云、元汐发布随身 AI 陪伴终端「元力星星」：触摸即唤醒，对标 Meta Muse Charm](https://www.bjnews.com.cn/detail/1797318915129894.html) | 新京报贝壳财经 |
 
-### 芯片厂商（2 条）
+### 芯片厂商（3 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
+| 2026-12-21 | [「端侧 AI ASIC 第一股」曦华科技启动招股：38.88 港元/股，感控芯片营收占比一年从 2.6% 升至 49.8%](https://www.cls.cn/detail/2567173) | 财联社/智通财经 |
 | 2026-12-18 | [地平线发布征程 7P 与国内首个物理 AI 原生计算架构 BPU 黎曼：视觉链路延时降至 1/50，2027 年上市](https://www.ithome.com/1/043/934.htm) | 地平线/IT之家 |
 | 2026-12-17 | [美光财报会：高端人形机器人需超 100GB DRAM，HBM 晶圆挤压效应升至 4:1，存储紧张或延续至 2028](https://www.thepaper.cn/newsDetail_forward_34727659) | 美光财报会/澎湃 |
 
-### 手机厂商（1 条）
+### 手机厂商（2 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
+| 2026-12-20 | [拆包发现 OpenAI 为三星开发「Hey ChatGPT」语音唤醒：打通日历相册笔记，直取系统级入口](https://www.ithome.com/1/045/036.htm) | AndroidAuthority/IT之家 |
 | 2026-12-15 | [Apple 智能今起登陆中国大陆：iOS 27.3 正式版推送，Siri 可调用千问大模型](https://feng.ifeng.com/c/8yrt74PpZ2o) | 凤凰科技/财联社/36氪 |
 
-### 大模型厂商（13 条）
+### 大模型厂商（12 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
+| 2026-12-21 | [中国移动发布具身基座模型「灵韬」TAO-0.5：4.5B 参数专攻家庭角色技能，削黄瓜成功率超 GR00T 十六个百分点](https://www.ithome.com/1/045/254.htm) | 中国移动/IT之家 |
+| 2026-12-21 | [紫东太初开源 ZDTaichu5.1-4B 具身基座：物理世界理解＋长程任务规划，适配昇腾壁仞海光国产算力](https://www.stcn.com/article/detail/4389487.html) | 紫东太初/证券时报 |
 | 2026-12-19 | [DeepSeek 披露 V4 系列生产环境 KV 缓存命中率：Pro 平均 97.6% 行业新高，100PiB 存储专做缓存](https://www.ithome.com/1/044/511.htm) | DeepSeek 3FS论文/IT之家 |
 | 2026-12-18 | [Meta 开源 Muse Glimmer 1.5：30B 稠密本地智能体模型，24GB 显存单卡装下百万词元上下文](https://www.ithome.com/1/044/486.htm) | Meta官方/IT之家 |
 | 2026-12-16 | [字节发布豆包世界模型 Seed-World 1.0 Preview：单张图片构建可交互世界，火山方舟开放邀测](https://www.ithome.com/1/042/670.htm) | IT之家/快科技 |
@@ -67,14 +70,12 @@
 | 2026-12-15 | [英伟达开源首款决策模型 Nemotron 3.5 Decision：80 亿参数单次前向直出选择，给智能体当「路由器」](https://www.ithome.com/1/042/532.htm) | IT之家/英伟达官方 |
 | 2026-12-15 | [Gradium 开源全球最小 TTS 模型 Phonon 4.5M：11.5MB 装进手机浏览器，离线语音合成卷到「兆」级](https://www.ithome.com/1/042/823.htm) | IT之家/搜狐科技 |
 | 2026-12-15 | [谷歌发布 Gemini Decision 2 决策模型：零输出 token、端到端 120–170 毫秒，Decision Index 并列第一](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2) | 谷歌官方博客/凤凰科技 |
-| 2026-12-14 | [DeepSeek 发布 V4.1-Flash-1214：英伟达＋昇腾双芯联合训练，新增 CUA 自主操作电脑，权重开源](https://api-docs.deepseek.com/zh-cn/news/news261214) | DeepSeek官方/OSChina |
-| 2026-12-14 | [讯飞星火端侧模型开源三个多月下载破千万：社区衍生贡献近六成，海外小模型榜多次登顶](https://www.ithome.com/1/041/488.htm) | IT之家/快科技 |
-| 2026-12-14 | [墨奇智能发布机器人世界模型 MoRA-World：单帧约 15 毫秒实时生成，代码与权重承诺 12 月开放](https://news.qq.com/rain/a/20261214A0BAOA00) | 机器之心/腾讯新闻 |
 
-### 行业动态（3 条）
+### 行业动态（4 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
+| 2026-12-21 | [IDC：三季度全球智能眼镜出货 408.5 万台同比降 7.9%，中国市场降 22.4%，三千元以上占比接近翻倍](https://www.ithome.com/1/045/091.htm) | IDC/IT之家 |
 | 2026-12-17 | [浙大博士生宣称「彻底解决 JEPA」：LeCun 到评论区围观，原版改口暂不开源，社区两天冒出两个开源复现](https://www.ithome.com/1/043/216.htm) | 雷峰网/IT之家 |
 | 2026-12-16 | [GPT-6.3 Astra 发布一周实测热潮：「看笔杆猜字」、隔屏猜出手机密码 5 次中 4 次，均无方法说明](https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam) | Tom's Hardware/9to5Mac/澎湃新闻 |
 | 2026-12-16 | [OpenAI 首款自研推理芯片 Jalapeño 交出第三方基准成绩：每瓦性能最高约为英伟达 Vera Rubin NVL72 的 17 倍](https://www.ithome.com/1/042/607.htm) | IT之家/快科技 |
@@ -91,4 +92,4 @@
 
 - 每周更新，数据窗口严格为运行日往前 7 天；来源仅简体中文与英文；
 - 论文收录标准：SCI 二区以上期刊 / CCF-B 以上会议；arXiv 新作以预印本标记跟踪（DBLP 核对 venue）；
-- 数据更新于 2026-12-20。
+- 数据更新于 2026-12-21。
