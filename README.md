@@ -2,43 +2,43 @@
 
 > 每周只收**最近 7 天**的端侧 AI / AI 硬件 / 科研论文动态 ｜ [在线阅读](https://zzzzhenyu-spec.github.io/edgeai-weekly/)
 
-## 2026 · 第 53 期（2026.12.21 — 12.27）
+## 2026 · 第 54 期（2026.12.22 — 2026.12.28 · 近 7 天）
 
-**近 7 天导读**：本期聚焦：开源 Flash 档三家混战是本周主线——智谱 GLM-5.4（754B Loop Transformer、MXFP8 上架、适配昇腾）与蚂蚁百灵 Ling-3.3-flash（AA 41 分登顶开源 Flash、适配平头哥真武芯片）相继开源，加上 Kimi K3.2 Flash（AA 43 分），三家都在用「国产芯片适配清单」卡端侧生态位；面壁首届 Tech Day 三连发（MiniCPM-o 5.5 实时交互 75.1 分压过豆包与 Gemini 4 Live、AgentCPM 智能体生产系统、Explore 4B 开源）把端侧智能体推向系统级。具身智能进入基础设施期：Figure AI 公布 The Loop 研究中心（400 台人形机器人每 5 分钟汇总群体经验），月之暗面组建具身团队，TurboRUA 与 Phai-E1 两个 4B 相继开源（执行层/规划层解耦），小团子以 4B 端侧认知模型+多智能体 Harness 交出 30 日留存超 40% 的消费级样本。监管与市场进入对账期：荷兰法院以 GDPR 叫停 Meta 智能眼镜在荷销售（每日罚 10 万欧元、全球最严司法禁令）；AI 眼镜三口径并存——商务部零售额同比增 83.3%、IDC 出货降 7.9%、电商退货率约 30%，放量与洗牌同步；Plaud 中国区巨震（裁员后官方回应「战略调整而非退出」）标志 AI 硬件第一波退潮，VILO 与 AIVELA 两款新戒指给出品类新解法。车载侧谷歌×通用 OnStar 以「车云混合、控制留在端侧」立新范式，高通 Adreno 驱动修复 30B 掉速（回升 350%）则提醒：端侧体验的下限仍在软件栈。
+**近 7 天导读**：近 7 天聚焦：开源 Flash 档三家混战是本周主线——智谱 GLM-5.4（754B Loop Transformer、MXFP8 上架、适配昇腾）与蚂蚁百灵 Ling-3.3-flash（AA 41 分登顶开源 Flash、适配平头哥真武芯片）相继开源，加上 Kimi K3.2 Flash（AA 43 分），三家都在用「国产芯片适配清单」卡端侧生态位；面壁首届 Tech Day 三连发（MiniCPM-o 5.5 实时交互 75.1 分压过豆包与 Gemini 4 Live、AgentCPM 智能体生产系统、Explore 4B 开源）把端侧智能体推向系统级。具身智能进入基础设施期：Figure AI 公布 The Loop 研究中心（400 台人形机器人每 5 分钟汇总群体经验），月之暗面组建具身团队，TurboRUA 与 Phai-E1 两个 4B 相继开源（执行层/规划层解耦），小团子以 4B 端侧认知模型+多智能体 Harness 交出 30 日留存超 40% 的消费级样本。监管与市场进入对账期：荷兰法院以 GDPR 叫停 Meta 智能眼镜在荷销售（每日罚 10 万欧元、全球最严司法禁令）；AI 眼镜三口径并存——商务部零售额同比增 83.3%、IDC 出货降 7.9%、电商退货率约 30%，放量与洗牌同步；Plaud 中国区巨震（裁员后官方回应「战略调整而非退出」）标志 AI 硬件第一波退潮，VILO 与 AIVELA 两款新戒指给出品类新解法。车载侧谷歌×通用 OnStar 以「车云混合、控制留在端侧」立新范式，高通 Adreno 驱动修复 30B 掉速（回升 350%）则提醒：端侧体验的下限仍在软件栈。 12 月 28 日补录（断更恢复，复核 12 月 21 至 27 日）：三星 Exynos 2700 发布并已量产（第二代 2nm GAA、NPU 智能体任务能效最高提升 50%，明年初上中国与北美以外市场的 Galaxy S27 系列）；海思开发者大会三连——穿戴 RISC-V 芯片 Hi3322V（不到 2 美元、带 50 GOPS 的 Nano NPU）、星闪 Mesh 正式开放（37 个候选信道）、开源鸿蒙智能硬件突破 13.5 亿台；比亚迪给约 300 万天神之眼 C 用户 OTA 推送城市领航纯视觉版（终身免费、不依赖高精地图）；IDC 发布《智能座舱大模型能力评估，2026》（评三家方案商与五家车企，称中国智能座舱已达到 L3 任务自动化水平）；美团「小美」独立 App 上线个人智能体与 AI 钱包（总额度上限 500 元，收录于第 53 期）；端侧推理与存储两条工程线——Fermion Neutrino-2 把 26.4B 推理模型压到 4.8GB、16GB 无风扇 MacBook Air 跑出 102 词元/秒，雷克沙首发 SD/microSD 9.0 存储卡（1.97GB/s）把 KV 缓存与专家参数卸载出内存；AI 硬件退潮与监管对账——韩国 AI 眼镜厂商 Seerslab 破产拍卖、Oura 诉三星 Galaxy Ring 专利案二度延期、儿童 AI 聊天玩具被亚马逊与 eBay 下架；具身智能进厂与算账——Humanoid 轮式人形机器人明年 1 月进驻舍弗勒德国工厂，赛迪与 IDC 给出人形机器人产量 10 万台对出货 7 万台两套口径。
 
 ## 近 7 天速览
 
-### 行业关注事件（3 条）
+### 行业关注事件（4 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
 | 2026-12-24 | [Figure AI 公布全球最大机器人学习研究中心 The Loop：400 台人形机器人同场练家务，每 5 分钟汇总一次群体经验](https://www.ithome.com/1/046/735.htm) | Figure AI/IT之家 |
 | 2026-12-24 | [荷兰法院叫停 Meta 智能眼镜在荷销售：违反 GDPR 未经同意处理路人数据，1 月 18 日起每日罚 10 万欧元](https://www.ithome.com/1/047/182.htm) | 荷兰法院/IT之家 |
+| 2026-12-24 | [儿童 AI 聊天玩具被平台下架：ABC 实测两款玩具给出化学武器配方与性话题，亚马逊澳洲启动品牌预审、eBay 全面禁售](https://www.aa.com.tr/en/economy/amazon-pulls-ai-toys-in-australia-over-child-safety-concerns/4169963) | ABC/阿纳多卢通讯社 |
 | 2026-12-22 | [OpenAI 发布 Voyager 计划首发模型 GPT-Ada：AI 从零设计 RISC-V 核心吞吐达参考 5 倍，帮 Kimi 砍掉 7200 万美元硬件账单](https://www.ithome.com/1/045/470.htm) | OpenAI/IT之家 |
 
-### 端侧Agent（3 条）
+### 端侧Agent（2 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
 | 2026-12-25 | [范式智能开源 4B 端侧机器人规划模型 Phai-E1：无网环境长程任务规划，官方称逼近云端旗舰直驱方案](https://www.qbitai.com/2026/12/519396.html) | 范式智能/量子位 |
 | 2026-12-23 | [三校联合开源 4B 机器人智能体 TurboRUA：LIBERO 74.7% 超越 27B PEAR，43 小时训练省 76% 算力](https://www.c114.net.cn/ainews/162389.html) | 上海交大等/机器之心 |
-| 2026-12-21 | [小冰之父李笛推出「小团子」App：4B 端侧认知模型搭多智能体 Harness，内测 30 日留存超 40%](https://www.ithome.com/1/045/194.htm) | 明日新程/IT之家 |
 
-### AI硬件（3 条）
+### AI硬件（2 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
 | 2026-12-25 | [AI 纪要硬件公司 Plaud 中国区巨震：被曝 5 分钟会议宣布放弃市场、多部门裁员，官方回应「战略调整而非退出」](https://www.ithome.com/1/047/610.htm) | 雷峰网鲸犀/IT之家 |
 | 2026-12-24 | [AIVELA Ring Pro 免订阅 AI 戒指上架日本 Makuake：249 美元，OFN 手势控手机+双 AI 健康助手](https://www.vrtuoluo.cn/546801.html) | AIVELA/VR陀螺 |
-| 2026-12-21 | [Oura 大中华区团队创业 VILO：发布健康智能体系统 Signal OS 与智能戒指 R1，续航目标 16 天](https://www.36kr.com/p/4121476587409673) | VILO/36氪 |
 
-### 芯片厂商（3 条）
+### 芯片厂商（4 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
+| 2026-12-26 | [华为海思发布穿戴 RISC-V 芯片 Hi3322V：双核 MCPU+自研 2.5D 图形引擎+Nano NPU 50 GOPS，支持星闪 2.0，价格不到 2 美元](https://www.ithome.com/1/047/896.htm) | 华为海思/IT之家 |
+| 2026-12-24 | [雷克沙全球首发 SD/microSD 9.0 存储卡：PCIe Gen4 ×1 接口带宽 1.97GB/s，把大模型 KV 缓存与专家参数卸载到存储卡](https://www.ithome.com/1/047/333.htm) | 雷克沙/IT之家 |
 | 2026-12-23 | [高通发布 Adreno 新驱动修复本地大模型掉速：30B 模型生成速度提升 350%，llama.cpp 同周适配 Adreno GPU](https://finance.sina.com.cn/tech/roll/2026-12-23/doc-inkfasht6786229.shtml) | 高通/新浪科技 |
-| 2026-12-21 | [江波龙发布首款 LPDIMM 端侧 AI 内存：兼容标准 SODIMM 插槽，一颗 DRAM 驱动端侧 AI 设备](https://www.ithome.com/1/045/369.htm) | 江波龙/IT之家 |
-| 2026-12-21 | [「端侧 AI ASIC 第一股」曦华科技启动招股：38.88 港元/股，感控芯片营收占比一年从 2.6% 升至 49.8%](https://www.cls.cn/detail/2567173) | 财联社/智通财经 |
+| 2026-12-22 | [三星发布 Exynos 2700 并已量产：第二代 2nm GAA、十核 4.24GHz，NPU 智能体任务能效最高提升 50%，明年初上中国与北美以外市场的 Galaxy S27](https://www.ithome.com/1/045/542.htm) | 三星/IT之家 |
 
 ### 手机厂商（1 条）
 
@@ -46,7 +46,7 @@
 |------|------|------|
 | 2026-12-22 | [REDMI Note 18 系列发布：AI 防诈全系标配、Pro Max 首搭跌倒风险预警，AI 功能下探 1784 元档](https://www.ithome.com/1/045/913.htm) | 小米/IT之家 |
 
-### 大模型厂商（8 条）
+### 大模型厂商（7 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
@@ -54,18 +54,23 @@
 | 2026-12-24 | [晚点独家：月之暗面正式组建具身智能团队，购机械臂建专门实验室，大模型厂商入局具身再下一城](https://www.ithome.com/1/047/100.htm) | 晚点LatePost/IT之家 |
 | 2026-12-23 | [面壁首届 Tech Day 三连发：MiniCPM-o 5.5 全双工全模态刷新开源 SOTA，AgentCPM 让智能体进入生产](https://www.ithome.com/1/046/442.htm) | 面壁智能/IT之家 |
 | 2026-12-23 | [智谱开源 GLM-5.4 权重：754B 总参 Loop Transformer 旗舰上架 Hugging Face，MXFP8 量化、vLLM 当日支持](https://tech.ifeng.com/c/8z6EUrTtFbD) | 智谱/凤凰科技 |
+| 2026-12-23 | [Fermion Research 开源 Neutrino-2：26.4B 推理模型压到 4.8GB，16GB 无风扇 MacBook Air 跑出 102 词元/秒](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops) | Fermion Research/Tom's Hardware |
 | 2026-12-22 | [月之暗面发布首个 Flash 模型 Kimi K3.2 Flash：百万词元上下文，输出价降约 88%，适配昇腾与平头哥国产芯片](https://www.ithome.com/1/045/486.htm) | 月之暗面/财联社 |
 | 2026-12-22 | [APUS 开源决策模型 Reflex 4：35B-A3B 稀疏架构、原生 1000 万 Token 上下文，端侧智能体迈入「本地决策」](http://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261222_3338645.shtml) | APUS/中国经济网 |
-| 2026-12-21 | [中国移动发布具身基座模型「灵韬」TAO-0.5：4.5B 参数专攻家庭角色技能，削黄瓜成功率超 GR00T 十六个百分点](https://www.ithome.com/1/045/254.htm) | 中国移动/IT之家 |
-| 2026-12-21 | [紫东太初开源 ZDTaichu5.1-4B 具身基座：物理世界理解＋长程任务规划，适配昇腾壁仞海光国产算力](https://www.stcn.com/article/detail/4389487.html) | 紫东太初/证券时报 |
 
-### 行业动态（3 条）
+### 行业动态（9 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
+| 2026-12-27 | [比亚迪给约 300 万天神之眼 C 用户 OTA 推送城市领航纯视觉版：终身免费、不依赖高精地图，三批推送到明年 2 月底](https://www.ithome.com/1/048/226.htm) | 比亚迪/IT之家 |
 | 2026-12-26 | [谷歌联手通用汽车重塑 OnStar 助手：车云混合架构，本地指令端侧执行、断网可回退，首发凯迪拉克 LYRIQ](https://www.ithome.com/1/047/967.htm) | 谷歌云×通用/IT之家 |
+| 2026-12-26 | [海思星闪 Mesh 正式开放：候选信道 37 个、干扰中断时长仅为传统方案 1/8；开源鸿蒙智能硬件突破 13.5 亿台、星闪芯片出货超 3.8 亿颗](https://www.ithome.com/1/048/007.htm) | 华为海思/IT之家 |
+| 2026-12-26 | [两家机构给人形机器人对账：赛迪称我国全年产量将破 10 万台、出货占全球九成以上，IDC 口径全球出货约 7 万台](https://www.ithome.com/1/047/869.htm) | 赛迪研究院/IT之家 |
+| 2026-12-25 | [Oura 诉三星 Galaxy Ring 专利案初裁二度延期至 2027 年 1 月 11 日，双方在 ITC 交叉起诉、败诉方戒指或被禁止进口美国](https://www.ithome.com/1/047/258.htm) | IT之家 |
+| 2026-12-25 | [韩国 AI 眼镜厂商 Seerslab 被宣告破产：眼镜软件与 4 项商标起拍 5.157 亿韩元，因欠约 1000 万韩元服务器费停服](https://www.vrtuoluo.cn/546805.html) | VR陀螺/搜狐 |
+| 2026-12-25 | [英国 Humanoid 轮式人形机器人明年 1 月进驻舍弗勒两座德国工厂：每天须稳定运行 16 小时，英伟达芯片算 AI、博世代工](https://www.ithome.com/1/047/770.htm) | Humanoid/IT之家 |
 | 2026-12-23 | [「卖三副退一副」：调查显示 AI 眼镜电商退货率约 30%、直播渠道达 40%—50%，续航与重量是主因](https://m.sohu.com/a/1118839775_250147) | 蓝鲸新闻/搜狐科技 |
-| 2026-12-21 | [IDC：三季度全球智能眼镜出货 408.5 万台同比降 7.9%，中国市场降 22.4%，三千元以上占比接近翻倍](https://www.ithome.com/1/045/091.htm) | IDC/IT之家 |
+| 2026-12-22 | [IDC 发布《智能座舱大模型能力评估，2026》：评三家方案商与五家车企，称中国智能座舱已达到 L3「任务自动化」水平](https://www.idc.com/resource-center/blog/%E5%BA%A7%E8%88%B1ai%E4%BB%8E%E5%90%AC%E5%BE%97%E6%87%82%E8%B5%B0%E5%90%91%E5%8A%9E%E5%BE%97%E6%88%90%EF%BC%9Aidc%E5%8F%91%E5%B8%83%E3%80%8A%E6%99%BA%E8%83%BD/) | IDC |
 
 ## 科研前沿（10 篇）
 
@@ -79,4 +84,4 @@
 
 - 每周更新，数据窗口严格为运行日往前 7 天；来源仅简体中文与英文；
 - 论文收录标准：SCI 二区以上期刊 / CCF-B 以上会议；arXiv 新作以预印本标记跟踪（DBLP 核对 venue）；
-- 数据更新于 2026-12-27。
+- 数据更新于 2026-12-28。
