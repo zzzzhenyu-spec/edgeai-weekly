@@ -14,6 +14,18 @@ WEEKLY_ARCHIVE[52] = {
   /* ---------------- 板块一：本周资讯（仅最近一周） ---------------- */
 news: [
 {
+id: "n468", cat: "手机厂商", source: "AndroidAuthority/IT之家", date: "2026-12-20",
+      title: "拆包发现 OpenAI 为三星开发「Hey ChatGPT」语音唤醒：打通日历相册笔记，直取系统级入口",
+      summary: "Android Authority 当地时间 12 月 20 日拆解 ChatGPT 安卓版 v1.2026.349 安装包发现（IT之家/36氪/cnBeta 多源转述）：OpenAI 正在为三星 Galaxy 设备开发专属「Hey ChatGPT」语音唤醒功能——无需打开应用或按键即可语音唤起 ChatGPT，代码含设备支持检测逻辑与声纹录入（对标谷歌 Voice Match），部分低风险指令免声纹也可执行；同时准备将 ChatGPT 与三星日历、时钟、相册、笔记、提醒五款原生应用打通。功能尚未上线、仍在开发中；三星 Galaxy S26 已先例支持「Hey Plex」唤醒 Perplexity。",
+      detail: "发现：Android Authority 12 月 20 日拆解 ChatGPT 安卓 v1.2026.349——三星 Galaxy 专属唤醒词「Hey ChatGPT」+设备兼容检测+声纹录入代码；无开发者选项开关，指向三星合作版而非通用功能。\n整合：计划打通三星日历/时钟/相册/笔记/提醒——查日程、找照片、管闹钟全语音完成；声纹未验证时部分低风险指令仍可执行（不涉及已存数据与隐私信息，推测口径）。\n先例：Galaxy S26 系列已支持「Hey Plex」唤醒 Perplexity——三星对第三方 AI 入口的开放姿态是这次合作的基础；OpenAI 同期还在测试 Dots 智能体代用户拨打电话、接入谷歌健康服务。\n未上线：功能仍在开发中，不排除不对外发布。\n端侧视角：这是继 Android 18 为第三方智能体预留系统角色之后，AI 助手争夺「系统级入口」的第二块拼图——唤醒词常驻监听+原生应用读写权限，正是上周豆包手机智能体因 155 款应用拒绝接入而倒下的那道「生态墙」的镜像：三星主动递门，OpenAI 接不接得住要看隐私与误触发的答卷；对国产厂商的启示是，入口之争已从「预装 App」升级到「唤醒词+原生 API」层，Bixby 们第一次在自己的主场被挑战。",
+      tags: ["OpenAI", "三星", "语音唤醒", "系统级入口", "ChatGPT"],
+      url: "https://www.ithome.com/1/045/036.htm",
+      image: "images/news/n468.jpg",
+      imageCap: "Hey ChatGPT 唤醒功能代码（图源：IT之家）",
+      highlight: true
+    },
+
+{
 id: "n466", cat: "AI硬件", source: "LG/IT之家", date: "2026-12-20",
       title: "LG 公布 gram Pro 2027 AI：16 英寸整机 990 克，ExaOne 3.5 端侧模型与实时转写装进超轻薄本",
       summary: "12 月 20 日 LG 电子官宣将在 CES 2027 发布的 gram Pro 2027 AI 超轻薄本（IT之家直读）：16 英寸机型 16Z99V 整机仅 990 克——Aerocarbon 创新材料单位质量刚性为铝合金 4 倍以上，较上代减重 209 克；搭载第三代酷睿 Ultra「Panther Lake」（可选 Ultra X7）与 2880×1800 OLED 抗反射屏、71.34Whr 电池。内置 LG 自家 ExaOne 3.5 端侧模型支持文本输入与语音搜索，新增 AI gram Note 将会议音频实时转文本，含说话人识别、关键摘要与关键词提取；1 月 5 日销售解禁。",
