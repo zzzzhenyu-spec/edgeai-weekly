@@ -64,13 +64,15 @@
 | 2026-12-25 | [韩国 AI 眼镜厂商 Seerslab 被宣告破产：眼镜软件与 4 项商标起拍 5.157 亿韩元，因欠约 1000 万韩元服务器费停服](https://www.vrtuoluo.cn/546805.html) | VR陀螺/搜狐 |
 | 2026-12-25 | [英国 Humanoid 轮式人形机器人明年 1 月进驻舍弗勒两座德国工厂：每天须稳定运行 16 小时，英伟达芯片算 AI、博世代工](https://www.ithome.com/1/047/770.htm) | Humanoid/IT之家 |
 
-## 科研前沿（10 篇）
+## 科研前沿（13 篇）
 
 - **arXiv 新作跟踪（10 篇，预印本）**：[SLIM-Q: Empirical Analysis of Tied-Embedding Compression, …](https://arxiv.org/abs/2612.46551)；[Agentic IoT Benchmarking Through End-to-End Evaluation of …](https://arxiv.org/abs/2612.46468)；[QUESO: Storage-Assisted Quantization Error Compensation fo…](https://arxiv.org/abs/2612.44512)；[Characterizing and Exploiting Dispatch Regimes in Heteroge…](https://arxiv.org/abs/2612.44062)；[CPUTalks: Implementing Speech and Language Pipelines on CP…](https://arxiv.org/abs/2612.41603)；[HuffEdge: A Resource-Efficient FPGA Accelerator for Memory…](https://arxiv.org/abs/2612.42346)；[Utility-Guided Knowledge Sharing for Efficient and Privacy…](https://arxiv.org/abs/2612.41260)；[AquaPIC: Boosting On-device LLM Quantization via Prefetchi…](https://arxiv.org/abs/2612.36316)；[Efficient On-Device Vector Retrieval with Matryoshka Adapt…](https://arxiv.org/abs/2612.36185)；[WeLA: Everything as Evidence for Local Personal Agents](https://arxiv.org/abs/2612.28175)
 
+- **已发表精选（3 篇，CCF-A / 顶会）**：[NPUsper: Eliminating Redundant Computation for Real-Time W…](https://neurips.cc/virtual/2026/poster/152954)；[MobileMoE: Scaling On-Device Mixture of Experts](https://neurips.cc/virtual/2026/poster/150777)；[MemArena: An Ego-Centric Benchmark for On-Device Agentic P…](https://neurips.cc/virtual/2026/poster/139685)
+
 ## 页面板块
 
-① 近 7 天资讯（分类筛选卡片，点击看详情与配图）② 科研前沿（原文扩写中文介绍 + 论文结构图）③ 知识分享（每周知识点与排期 + 博客与厂商动态 + GitHub 端侧框架与高星仓库）
+① 近 7 天资讯（分类筛选卡片，点击看详情与配图）② 科研前沿（原文扩写中文介绍 + 论文结构图；「已发表·高质量」收 CCF-B 以上会议论文）③ 知识分享（每周知识点与排期 + 博客与厂商动态 + GitHub 端侧框架与高星仓库）④ [月度总结](monthly.html)（每月一次的趋势复盘，结论附原文链接）
 
 ## 说明
 

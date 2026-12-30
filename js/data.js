@@ -436,6 +436,36 @@ papers: [
       detail: "问题：个人数据异构分散＋端侧上下文有限——本地智能体难以可信地引用「依据是什么、从哪来」。\n方法：证据中心框架——记录级溯源、既往证据恢复、跨源覆盖三能力在端侧内存约束下联合支持。\n端侧视角：「能翻我邮件的助手」必须能回答「你为什么这么建议」——溯源不是加分项而是信任的地基；对照本周苹果给 HomePod 上的 Siri AI 立兼容红线、AI 眼镜退货潮里的信任问题，端侧个人智能体的竞争点正从「能干什么」转向「凭什么信你」；证据链留痕是隐私叙事之外的第二条信任路径。",
       tags: ["个人智能体", "证据溯源", "本地数据", "可信AI"],
       url: "https://arxiv.org/abs/2612.28175"
+    },
+    {
+      id: "p70", group: "published", cat: "能效与评测", date: "2026-12-11",
+      title: "NPUsper: Eliminating Redundant Computation for Real-Time Whisper on Mobile NPUs",
+      authors: "Hojeong Lee, Si H Lee, Sungwon Woo 等",
+      venue: "NeurIPS 2026", level: "CCF-A",
+      summary: "手机 NPU 上实时跑 Whisper 的转写系统 NPUsper：不走此前流式方案的「重填充」路线，而是消除冗余计算——在线从解码器交叉注意力的时间模式里识别幻觉 token，让每轮推理只处理带最少结转的短音频；再用「受控展开」把自回归解码执行成 K 步分块图，省掉不必要的 KV 缓存计算并减少图调度开销。论文口径：相对基线逐词延迟最多降低 4.84 倍、首字延迟最多降低 33.2 倍、平均功耗最多降低 88.64%，转写准确率相当。",
+      detail: "问题：此前的流式语音识别为了对齐音频片段要补大量填充（padding），在手机 NPU 上既费算力又费电。\n方法：两处去冗余——①在线检测幻觉 token：从解码器交叉注意力的时间模式里判断，让每轮推理只处理带最少结转内容的短音频；②受控展开（controlled unrolling）：把自回归解码执行成 K 步分块图，省掉不必要的 KV 缓存计算、减少图调度开销。\n结果：相对基线逐词延迟最多降低 4.84 倍，首字延迟最多降低 33.2 倍，平均功耗最多降低 88.64%，转写准确率相当（摘要口径，未给出具体机型与基线名）。\n发表：NeurIPS 2026 主会（poster），代码开源于 github.com/npusper/NPUsper。\n端侧视角：同板块的 CPUTalks 讲「没有 GPU 和 NPU 也能常开」，这篇是它的另一半——有 NPU 的机型怎样把常开转写的功耗压下来；对 AI 眼镜与 AI 耳机这类靠电池供电、要整天听你说话的设备，首字延迟降一个数量级、功耗降近九成，正是「常开拾音」从演示走向日常可用的门槛；它的两个抓手（别为对齐白算、把解码拆成固定步数的图）对其他端侧自回归任务同样适用。",
+      tags: ["Whisper", "语音转写", "手机NPU", "能效", "NeurIPS'26"],
+      url: "https://neurips.cc/virtual/2026/poster/152954"
+    },
+    {
+      id: "p71", group: "published", cat: "推理与系统", date: "2026-12-10",
+      title: "MobileMoE: Scaling On-Device Mixture of Experts",
+      authors: "Yanbei Chen, Hanxian Huang, Ernie Chang 等",
+      venue: "NeurIPS 2026", level: "CCF-A",
+      summary: "把混合专家（MoE）做到激活参数不到十亿的端侧语言模型家族 MobileMoE：激活参数 0.3–0.9B、总参数 1.3–5.3B，在端侧 LLM 上建立新的 Pareto 前沿。作者先给出一条端侧 MoE 缩放律——在手机内存与算力约束下联合优化架构，找到「中等稀疏度＋细粒度专家＋共享专家」这个同时内存最优与算力最优的甜点；再按预训练、中程训练、指令微调、量化感知训练四阶段配方、全部用开源数据训练。14 项基准上与领先的端侧稠密模型持平或更好，推理 FLOPs 少 2–4 倍；与最先进的 OLMoE-1B-7B 相比参数最多少 60%。",
+      detail: "定位：端侧 MoE 语言模型家族——激活参数 0.3–0.9B、总参数 1.3–5.3B，目标是在手机内存与算力约束下建立新的 Pareto 前沿。\n缩放律：联合优化 MoE 架构的端侧缩放律，结论是「中等稀疏度＋细粒度专家＋共享专家」同时做到内存最优与算力最优。\n训练：预训练、中程训练、指令微调、量化感知训练四阶段配方，全部基于开源数据集。\n结果：14 项基准上与领先的端侧稠密 LLM 持平或更优、推理 FLOPs 少 2–4 倍；与最先进的 OLMoE-1B-7B 持平或更好、参数最多少 60%；在可比的 INT4 权重内存下，MobileMoE-S 的预填充比稠密基线 MobileLLM-Pro 快 1.8–3.8 倍、解码快 2.2–3.4 倍，并给出首批在商用智能手机上的 MoE 推理全面实测（摘要口径）。\n发表：NeurIPS 2026 主会（poster）；官方页链接的权重挂在 Hugging Face 的 facebook 组织下（MobileMoE-S-SFT）。\n端侧视角：本月面壁开源的 MiniCPM-o 5.5（35B-A3B）与阿里的 Qwen4-35B-A3B 都在证明「大总参、小激活」能上端侧，MobileMoE 把这条路线缩到 1–5B 总参的量级并给出了选型依据——稀疏度不是越高越好，细粒度专家加共享专家才是手机上的甜点；对做 4B 级端侧模型的团队，这是一份可以直接对照的架构清单。",
+      tags: ["端侧MoE", "缩放律", "小语言模型", "Pareto前沿", "NeurIPS'26"],
+      url: "https://neurips.cc/virtual/2026/poster/150777"
+    },
+    {
+      id: "p72", group: "published", cat: "端侧智能体", date: "2026-12-09",
+      title: "MemArena: An Ego-Centric Benchmark for On-Device Agentic Personal Memory Assistants at Scale",
+      authors: "Jiadong Zhang, Xiaosong Ma",
+      venue: "NeurIPS 2026", level: "CCF-A",
+      summary: "面向端侧个人记忆助手的大规模基准 MemArena：用 MASim 智能体模拟器构建单一世界的对话基准——50 个智能体、15 天、1030 万对话 token、每个智能体每天 2.41 万只由「我」视角观察到的文本 token，并从交互历史联合生成覆盖回忆、推理与可信度六个维度的真值。作者用五种开源权重「读者」模型搭配 Vanilla 上下文、BM25-RAG、Oracle 检索、Memobase、MemSearch 五种记忆后端评测，得到三个结论：记忆后端的选择比换更大的读者模型更影响内容准确率（Qwen3-8B 上从 Memobase 换到 MemSearch 提升 22.1/21.2 个百分点，而把读者放大到 Qwen3-32B-AWQ 最多只提升 3.5/4.4 个百分点）；权限感知访问以两种方式失败（Oracle 大量泄露、其他后端则唤不出受保护的事实）；检索延迟只在小读者上才成问题。",
+      detail: "对象：端侧部署的个人记忆助手——要在设备上用开源权重模型处理私密的人际对话；现有记忆基准对「交互密集、第一人称视角、跨会话世界连贯」这三点的组合考验不足。\n基准：MASim 智能体模拟器生成单一世界的对话——50 个智能体 × 15 天，1030 万对话 token，每个智能体每天 2.41 万「我」视角文本 token；六个回忆/推理/可信度维度的真值由交互历史联合生成。\n评测：五种开源权重读者模型 × 五种记忆后端（Vanilla 上下文、BM25-RAG、Oracle 检索、Memobase、MemSearch）。\n结论一：Qwen3-8B 上把记忆后端从 Memobase 换成 MemSearch，两项指标提升 22.1/21.2 个百分点；而把读者放大到 Qwen3-32B-AWQ，在任一后端下最多只提升 3.5/4.4 个百分点——记忆后端比读者规模更重要。\n结论二：权限感知访问两种失败模式——Oracle 检索大量泄露，其他后端则无法唤出受保护的事实。\n结论三：在 Spark GB10 边缘节点上，记忆检索只增加固定且不大的延迟（BM25-RAG/Memobase/MemSearch 分别为 87/8/51 毫秒），对多数「读者×后端」组合只占首字延迟的一小部分。\n产出：代码、MASim 模拟器与 MemArena-L 基准开源于 github.com/dereksodo/MemArena-Bench。\n发表：NeurIPS 2026 主会（poster）。\n端侧视角：本月个人智能体入口打得火热——腾讯小元、美团小美、苹果 HomeView 上的六家助手，拼到最后都是「谁更记得你」；这篇用数据说明记忆系统的钱该花在检索后端而不是一味换更大的模型，对内存吃紧的手机尤其关键；它点出的权限失败模式（要么泄露、要么该想起的想不起）正是「能翻我聊天记录的助手」上线前必须过的关，与同板块 WeLA 强调的证据溯源是同一道题的两面。",
+      tags: ["智能体记忆", "基准评测", "个人助手", "RAG", "NeurIPS'26"],
+      url: "https://neurips.cc/virtual/2026/poster/139685"
     }
   ],
 

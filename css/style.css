@@ -738,3 +738,51 @@ body.panel-open { overflow: hidden; }
 /* 正文日期微标(v3.5): 「10 月 28 日/2026-10-28」式时间点换等宽灰青字族,
    事件脉络扫读锚——刻意降饱和与关键词蓝(#8fd4ff)拉开色相(视觉评审: 原青色与关键词蓝易混淆) */
 .date-hint { font-family: var(--mono); color: #9ab8c7; letter-spacing: 0.01em; }
+
+/* ============================================================
+ * 月度总结页（monthly.html，2026-12-31 起）· mo-* 前缀
+ * 复用首页变量与 .kicker/.chip/.bars；统计侧栏在桌面端吸顶
+ * ============================================================ */
+.mo-hero { max-width: 1100px; margin: 0 auto; padding: 56px 28px 6px; }
+.mo-months { margin: 0 0 14px; }
+.mo-hero h1 { font-size: clamp(26px, 3.6vw, 40px); font-weight: 800; line-height: 1.35; max-width: 900px; }
+.mo-summary { margin-top: 12px; color: var(--text-dim); font-size: 14.5px; max-width: 860px; }
+.mo-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 22px; }
+.mo-stat { padding: 14px 18px; border-radius: var(--radius); background: var(--panel); border: 1px solid var(--border); }
+.mo-stat b { display: block; font-family: var(--mono); font-size: 28px; font-weight: 800; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.mo-stat span { font-size: 12px; color: var(--text-faint); }
+.mo-layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 34px; align-items: start; margin-top: 26px; }
+.mo-side { position: sticky; top: 88px; display: flex; flex-direction: column; gap: 18px; }
+.mo-box { padding: 18px 18px 14px; border-radius: var(--radius); background: var(--panel); border: 1px solid var(--border); }
+.mo-box h5 { font-size: 12.5px; color: var(--text-dim); font-weight: 600; margin-bottom: 10px; }
+.mo-box .bar-label { flex: 0 0 84px; }
+.mo-box .bar-val { flex: 0 0 auto; min-width: 30px; }
+.mo-box .bar-val em { font-style: normal; opacity: 0.6; font-size: 10px; }
+.mo-lead { padding: 22px 24px 12px; border-radius: var(--radius); background: linear-gradient(135deg, rgba(34,211,238,0.06), rgba(129,140,248,0.06)); border: 1px solid rgba(129, 140, 248, 0.25); font-size: 14.5px; color: var(--text-dim); line-height: 1.9; }
+.mo-lead-h { font-family: var(--mono); font-size: 12.5px; font-weight: 700; color: var(--accent); letter-spacing: 0.12em; margin-bottom: 12px; }
+.mo-lead p { margin-bottom: 8px; }
+.mo-lead p:first-of-type { color: var(--text); font-size: 15px; }
+.mo-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 14px; }
+.mo-link, .mo-inline { display: inline-flex; align-items: center; gap: 3px; font-size: 12px; color: var(--text-dim); padding: 3px 11px; border-radius: 999px; border: 1px solid var(--border); background: rgba(255,255,255,0.03); text-decoration: none; transition: border-color 0.2s, color 0.2s, transform 0.2s; }
+.mo-link:hover, .mo-inline:hover { border-color: rgba(34,211,238,0.5); color: var(--text); transform: translateX(2px); text-decoration: none; }
+.mo-link i, .mo-inline i { font-style: normal; font-size: 10px; opacity: 0.65; }
+.mo-themes { display: flex; flex-direction: column; gap: 16px; margin-top: 18px; }
+.mo-theme { padding: 22px 24px; border-radius: var(--radius); background: var(--panel); border: 1px solid var(--border); transition: border-color 0.3s, box-shadow 0.3s; animation: fadeUp 0.6s ease both; }
+.mo-theme:hover { border-color: rgba(129,140,248,0.4); box-shadow: 0 0 40px -12px rgba(129,140,248,0.35); }
+.mo-theme h3 { font-size: 18px; font-weight: 700; margin-bottom: 12px; display: flex; gap: 10px; align-items: baseline; }
+.mo-theme h3 .no { font-family: var(--mono); font-size: 13px; font-weight: 600; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.mo-theme ul { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+.mo-theme li { position: relative; padding-left: 18px; font-size: 14px; color: var(--text-dim); line-height: 1.8; }
+.mo-theme li::before { content: ""; position: absolute; left: 2px; top: 13px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent2); box-shadow: 0 0 8px rgba(129,140,248,0.8); }
+.mo-inline-links { white-space: nowrap; margin-left: 4px; }
+.mo-inline { font-size: 11.5px; padding: 1px 9px; border-radius: 7px; background: rgba(34,211,238,0.08); border-color: rgba(34,211,238,0.22); color: #67e8f9; }
+.mo-note { margin-top: 18px; font-size: 12.5px; color: var(--text-faint); line-height: 1.7; }
+@media (max-width: 1024px) { .mo-layout { grid-template-columns: 1fr; } .mo-side { position: static; } }
+@media (max-width: 860px) { .mo-hero { padding: 40px 18px 6px; } .mo-lead, .mo-theme { padding: 18px 18px; } .mo-inline-links { white-space: normal; } }
+@media (prefers-reduced-motion: reduce) { .mo-theme { animation: none; } }
+/* 首页 hero 下的月度总结入口（js/app.js 读 js/monthly.js 的最新月份填充；数据缺则保持隐藏） */
+.mo-entry { margin-top: 14px; }
+.mo-entry a { display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 700; color: var(--text); padding: 9px 16px; border-radius: 12px; text-decoration: none; background: linear-gradient(120deg, rgba(34,211,238,0.14), rgba(129,140,248,0.14), rgba(232,121,249,0.12)); border: 1px solid rgba(129,140,248,0.5); transition: box-shadow 0.25s, transform 0.25s; }
+.mo-entry a:hover { box-shadow: 0 0 30px -6px rgba(129,140,248,0.6); transform: translateY(-2px); text-decoration: none; }
+.mo-entry a em { font-style: normal; }
+.mo-entry a i { font-style: normal; font-family: var(--mono); font-size: 11px; color: var(--text-faint); font-weight: 500; }

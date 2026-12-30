@@ -1057,6 +1057,19 @@
   renderGH();
   initParticles();
 
+  /* ---------- 月度总结入口（2026-12-31）：读 js/monthly.js 的最新月份，在 hero 导读下给一条链接；
+     数据缺失则保持隐藏，不影响首页其余渲染 ---------- */
+  (function () {
+    var mo = (typeof MONTHLY_DATA !== "undefined") ? MONTHLY_DATA : window.MONTHLY_DATA;
+    var box = $("mo-entry");
+    if (!mo || !mo.months || !mo.months.length || !box) return;
+    var latest = mo.months[0];
+    box.hidden = false;
+    box.innerHTML = '<a href="monthly.html#' + esc(latest.id) + '">📖 月度总结：<em>' +
+      esc(latest.label.replace(/^\d{4}\s*年\s*/, "")) + "复盘</em><i>" +
+      esc(latest.stats && latest.stats.cards) + " 条资讯 · " + esc(latest.range) + "</i></a>";
+  })();
+
   /* ---------- 期数选择器：当前期用 live 数据，历史期从 js/archive/ 按需加载 ---------- */
   var ISSUES = (typeof WEEKLY_ISSUES !== "undefined" && window.WEEKLY_ISSUES) ? window.WEEKLY_ISSUES : [];
   var issueSel = $("issue-select");
