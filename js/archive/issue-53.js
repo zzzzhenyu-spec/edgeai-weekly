@@ -7,7 +7,7 @@ WEEKLY_ARCHIVE[53] = {
     weekRange: "2026.12.21 — 12.27",
     updated: "2026-12-27",
     status: "final",
-      editorsNote: "本期聚焦：开源 Flash 档三家混战是本周主线——智谱 GLM-5.4（754B Loop Transformer、MXFP8 上架、适配昇腾）与蚂蚁百灵 Ling-3.3-flash（AA 41 分登顶开源 Flash、适配平头哥真武芯片）相继开源，加上 Kimi K3.2 Flash（AA 43 分），三家都在用「国产芯片适配清单」卡端侧生态位；面壁首届 Tech Day 三连发（MiniCPM-o 5.5 实时交互 75.1 分压过豆包与 Gemini 4 Live、AgentCPM 智能体生产系统、Explore 4B 开源）把端侧智能体推向系统级。具身智能进入基础设施期：Figure AI 公布 The Loop 研究中心（400 台人形机器人每 5 分钟汇总群体经验），月之暗面组建具身团队，TurboRUA 与 Phai-E1 两个 4B 相继开源（执行层/规划层解耦），小团子以 4B 端侧认知模型+多智能体 Harness 交出 30 日留存超 40% 的消费级样本。监管与市场进入对账期：荷兰法院以 GDPR 叫停 Meta 智能眼镜在荷销售（每日罚 10 万欧元、全球最严司法禁令）；AI 眼镜三口径并存——商务部零售额同比增 83.3%、IDC 出货降 7.9%、电商退货率约 30%，放量与洗牌同步；Plaud 中国区巨震（裁员后官方回应「战略调整而非退出」）标志 AI 硬件第一波退潮，VILO 与 AIVELA 两款新戒指给出品类新解法。车载侧谷歌×通用 OnStar 以「车云混合、控制留在端侧」立新范式，高通 Adreno 驱动修复 30B 掉速（回升 350%）则提醒：端侧体验的下限仍在软件栈。\n勘误补录（12 月 28 日复核本期窗口补入 13 条）：美团「小美」独立 App 上线个人智能体与 AI 钱包（总额度上限 500 元）；IDC 发布《智能座舱大模型能力评估，2026》（评三家方案商与五家车企，称中国智能座舱已达到 L3 任务自动化水平）；三星 Exynos 2700 发布并已量产（第二代 2nm GAA、NPU 智能体任务能效最高提升 50%，明年初上中国与北美以外市场的 Galaxy S27 系列）；Fermion Neutrino-2 把 26.4B 推理模型压到 4.8GB、16GB 无风扇 MacBook Air 跑出 102 词元/秒；雷克沙首发 SD/microSD 9.0 存储卡（1.97GB/s）把 KV 缓存与专家参数卸载出内存；儿童 AI 聊天玩具被平台下架（ABC 实测给出化学武器配方，亚马逊澳洲启动品牌预审、eBay 全面禁售）；Oura 诉三星 Galaxy Ring 专利案初裁二度延期至 2027 年 1 月 11 日；韩国 AI 眼镜厂商 Seerslab 破产、软件与商标起拍 5.157 亿韩元；Humanoid 轮式人形机器人明年 1 月进驻舍弗勒德国工厂；海思开发者大会三连——穿戴 RISC-V 芯片 Hi3322V（不到 2 美元带 NPU）、星闪 Mesh 正式开放（37 个候选信道）、开源鸿蒙智能硬件突破 13.5 亿台；赛迪与 IDC 给出人形机器人产量 10 万台对出货 7 万台两套口径；比亚迪给约 300 万天神之眼 C 用户 OTA 推送城市领航纯视觉版（终身免费、不依赖高精地图）。\n勘误补录（12 月 30 日）：宇树 G1-D 双臂人形机器人 12 月 23 日落地汽配产线（Code-as-Policy 具身方案跑通多工位上下料），12 月 29 日复核窗口补入本期。",
+      editorsNote: "本期聚焦：开源 Flash 档三家混战是本周主线——智谱 GLM-5.4（754B Loop Transformer、MXFP8 上架、适配昇腾）与蚂蚁百灵 Ling-3.3-flash（AA 41 分登顶开源 Flash、适配平头哥真武芯片）相继开源，加上 Kimi K3.2 Flash（AA 43 分），三家都在用「国产芯片适配清单」卡端侧生态位；面壁首届 Tech Day 三连发（MiniCPM-o 5.5 实时交互 75.1 分压过豆包与 Gemini 4 Live、AgentCPM 智能体生产系统、Explore 4B 开源）把端侧智能体推向系统级。具身智能进入基础设施期：Figure AI 公布 The Loop 研究中心（400 台人形机器人每 5 分钟汇总群体经验），月之暗面组建具身团队，TurboRUA 与 Phai-E1 两个 4B 相继开源（执行层/规划层解耦），小团子以 4B 端侧认知模型+多智能体 Harness 交出 30 日留存超 40% 的消费级样本。监管与市场进入对账期：荷兰法院以 GDPR 叫停 Meta 智能眼镜在荷销售（每日罚 10 万欧元、全球最严司法禁令）；AI 眼镜三口径并存——商务部零售额同比增 83.3%、IDC 出货降 7.9%、电商退货率约 30%，放量与洗牌同步；Plaud 中国区巨震（裁员后官方回应「战略调整而非退出」）标志 AI 硬件第一波退潮，VILO 与 AIVELA 两款新戒指给出品类新解法。车载侧谷歌×通用 OnStar 以「车云混合、控制留在端侧」立新范式，高通 Adreno 驱动修复 30B 掉速（回升 350%）则提醒：端侧体验的下限仍在软件栈。\n勘误补录（12 月 28 日复核本期窗口补入 13 条）：美团「小美」独立 App 上线个人智能体与 AI 钱包（总额度上限 500 元）；IDC 发布《智能座舱大模型能力评估，2026》（评三家方案商与五家车企，称中国智能座舱已达到 L3 任务自动化水平）；三星 Exynos 2700 发布并已量产（第二代 2nm GAA、NPU 智能体任务能效最高提升 50%，明年初上中国与北美以外市场的 Galaxy S27 系列）；Fermion Neutrino-2 把 26.4B 推理模型压到 4.8GB、16GB 无风扇 MacBook Air 跑出 102 词元/秒；雷克沙首发 SD/microSD 9.0 存储卡（1.97GB/s）把 KV 缓存与专家参数卸载出内存；儿童 AI 聊天玩具被平台下架（ABC 实测给出化学武器配方，亚马逊澳洲启动品牌预审、eBay 全面禁售）；Oura 诉三星 Galaxy Ring 专利案初裁二度延期至 2027 年 1 月 11 日；韩国 AI 眼镜厂商 Seerslab 破产、软件与商标起拍 5.157 亿韩元；Humanoid 轮式人形机器人明年 1 月进驻舍弗勒德国工厂；海思开发者大会三连——穿戴 RISC-V 芯片 Hi3322V（不到 2 美元带 NPU）、星闪 Mesh 正式开放（37 个候选信道）、开源鸿蒙智能硬件突破 13.5 亿台；赛迪与 IDC 给出人形机器人产量 10 万台对出货 7 万台两套口径；比亚迪给约 300 万天神之眼 C 用户 OTA 推送城市领航纯视觉版（终身免费、不依赖高精地图）。\n勘误补录（12 月 30 日）：宇树 G1-D 双臂人形机器人 12 月 23 日落地汽配产线（Code-as-Policy 具身方案跑通多工位上下料），12 月 29 日复核窗口补入本期。\n勘误补录（12 月 31 日）：开源 iPhone 应用 Mobile Dive 于 12 月 26 日把 4B GUI 智能体模型搬上手机本地运行（适配 Neural Engine、8GB 内存机型可跑）；Immortal Protocols 12 月 22 日发布 99 美元 Violet Phone（seL4 微内核开源系统、无应用商店），两条均于 12 月 31 日复核补入本期。",
 
   },
 
@@ -82,6 +82,18 @@ id: "n505", cat: "行业动态", source: "赛迪研究院/IT之家", date: "2026
       url: "https://www.ithome.com/1/047/869.htm",
       image: "images/news/n505.jpg",
       imageCap: "人形机器人（图源：IT之家）",
+      highlight: false
+    },
+
+{
+id: "n522", cat: "端侧Agent", source: "智东西", date: "2026-12-26",
+      title: "开源 iPhone 应用 Mobile Dive 把 4B GUI 智能体模型搬上手机本地运行：适配 Neural Engine、8GB 内存机型可跑，语音屏幕数据不出手机",
+      summary: "纽约独立工程师 Pallav Agarwal 开源的 iPhone 应用 Mobile Dive 把 OpenAI Skydive 式「动嘴操作手机」做成独立 App：12 月 19 日首发，12 月 22 日升级摆脱对 Mac 屏幕镜像的依赖，12 月 26 日的版本加入 Local 模式——调用微软基于阿里千问 Qwen3.5-4B 微调、原本面向安卓操控的 Sico-GUI-4B 模型，语音识别、屏幕理解与决策全部在 iPhone 本地完成，数据不出手机。据智东西 12 月 28 日报道，模型仅 40 亿参数、下载体积约 2.6GB，作者把它适配到苹果 Neural Engine 以绕过 iOS 对后台应用调用 GPU 的限制，8GB 运行内存的 iPhone 即可运行，已在 iPhone 17 Pro 与 iPhone 18 Pro 真机测试；Local 模式点击指定按钮约 1 秒、其他操作 2 至 4 秒。应用提供 Skydive、OpenRouter、Local 三种模式，经 TestFlight 免费测试，要求 iOS 27 及以上。",
+      detail: "时间线：12 月 19 日首发；12 月 22 日升级解除 Mac 镜像依赖、纯 iPhone 运行；随后接入 OpenRouter 可自选云端模型；12 月 26 日实现本地小模型端侧运行。\n三种模式：Skydive——屏幕画面与语音直传 OpenAI、借 iPhone 开发者服务执行，速度最快准确率最高，但与电脑版 Skydive 共用 ChatGPT 套餐额度（Pro 用户每周约 2.7 小时）；OpenRouter——自选第三方云端模型按量付费，每步约 1 至 3 秒；Local——Sico-GUI-4B 本地运行，免费，数据不出手机。\n端侧工程：iOS 限制后台应用调用 GPU，作者把模型适配到 Neural Engine 以后台运行；借助 iOS 辅助功能树读取控件名称，判断目标耗时从 2 至 4 秒缩短到约 0.5 秒；首次使用需下载约 28MB 本地 TTS 模型；Action Button 一键启动或 Siri 唤醒。\n能力与限制：打开与切换 App、点击、滑动、输入文字、修改设置、发消息、订餐厅等，支持多轮追问；付款、永久删除、分享隐私等操作需事先征得用户同意；文字输入拼写错误多且难纠正、全程共享屏幕致耗电快、长流程与网页操作中本地模型容易迷失方向、非英语支持不足（日语语音无反应、中文暂不可用）。\n口径提示：智东西标题写作「40B」，正文为「40 亿参数」即 4B，以后者为准。\n端侧视角：这是 4B 级 GUI 智能体模型第一次在 iPhone 上走 Neural Engine 本地常驻——8GB 内存门槛意味着近几代 iPhone 都在射程内，真正的难点不在模型而在 iOS 的后台 GPU 限制与辅助功能树这两道系统关卡；与官方 Skydive 共用额度的设计也说明了端侧的价值：本地模式免费且断网可用，代价是长流程里会迷路；另一个值得盯的风险是应用厂商的授权——智东西提到微信、淘宝等 150 多款 App 曾拒绝豆包手机助手的模拟点击。",
+      tags: ["Mobile Dive", "GUI智能体", "Sico-GUI-4B", "Neural Engine", "iPhone本地运行"],
+      url: "https://zhidx.com/p/624338.html",
+      image: "images/news/n522.jpg",
+      imageCap: "Mobile Dive 在 iPhone 上本地运行（图源：智东西）",
       highlight: false
     },
 
@@ -370,6 +382,18 @@ id: "n507", cat: "行业动态", source: "IDC", date: "2026-12-22",
       url: "https://www.idc.com/resource-center/blog/%E5%BA%A7%E8%88%B1ai%E4%BB%8E%E5%90%AC%E5%BE%97%E6%87%82%E8%B5%B0%E5%90%91%E5%8A%9E%E5%BE%97%E6%88%90%EF%BC%9Aidc%E5%8F%91%E5%B8%83%E3%80%8A%E6%99%BA%E8%83%BD/",
       image: "images/news/n507.jpg",
       imageCap: "IDC 博客栏目配图（图源：IDC）",
+      highlight: false
+    },
+
+{
+id: "n524", cat: "AI硬件", source: "Immortal Protocols/IT之家", date: "2026-12-22",
+      title: "Immortal Protocols 发布 99 美元 Violet Phone：seL4 微内核上的开源 VioletOS、没有应用商店，软件靠用户用 AI 现写",
+      summary: "12 月 22 日 IT之家报道，Immortal Protocols 发布 99 美元（约 664.5 元）的 Violet Phone（The Verge 12 月 23 日、爱范儿 12 月 24 日跟进）：不预装 Android、iOS 或 Linux，而是运行基于 seL4 微内核的开源 VioletOS——seL4 的行为合规性经形式化数学证明验证，系统从内核到应用层全面开源、可自行改造。整机仅预装六个应用（Home、Ladybird 浏览器、Bitchat、Violet Agent、Locomo 音乐、设置），没有传统应用商店——想用 YouTube、WhatsApp 这类服务，要么自己构建兼容客户端，要么用 AI「氛围编程」写出替代品，The Verge 将其形容为「用更熟悉的硬件形态做的 AI 别针替代品」。硬件实为换了软件的摩托罗拉 Moto G Play（2024）：骁龙 680、4GB 内存、64GB 存储、6.5 英寸 90Hz 屏、5000mAh 电池、5000 万像素后摄；仅支持 T-Mobile 的 4G 数据连接，不支持通话与短信（含 911）。限量交付赶在圣诞节前，官网提供可免费试用的交互 demo。",
+      detail: "系统：VioletOS——seL4 微内核（形式化验证）、内核到应用全开源；可改造系统与自建应用。\n预装：六个应用——Home、Ladybird Browser、Bitchat、Violet Agent、Locomo Music、Settings；无应用商店，第三方客户端需自建或用 AI 生成。\n使用前提：构建自己的应用需要一台 Mac 运行免费的 Violet 配套应用（The Verge 口径）。\n硬件：摩托罗拉 Moto G Play（2024）换软件——骁龙 680、4GB 内存、64GB 存储、6.5 英寸 90Hz 屏、5000mAh、5000 万像素后摄与 800 万像素前摄、3.5mm 耳机孔；4G LTE 无 5G。\n限制：仅 T-Mobile、仅数据，不支持通话与短信（包括 911）。\n发售：99 美元；圣诞前限量交付；官网有交互 demo。\n未披露：Violet Agent 所用 AI 模型、推理在端侧还是云端；以 4GB 内存与骁龙 680 的配置，本机运行大模型的可能性很低。\n端侧视角：Violet Phone 把「AI 手机」推到一个极端假设——没有应用生态，软件按需由 AI 现写；它验证的不是端侧算力，而是「AI 生成软件能否替代应用商店」这件事本身：写 App 的那一步需要 Mac 配套应用完成，手机更接近一台运行生成结果的终端。它比 AI 别针多了屏幕、键盘与大电池这些熟悉形态，99 美元的定价也让它更像一件可玩的实验品；值得跟踪的是 Violet Agent 后续会不会接入本地小模型，以及「自建 App」的社区规模。",
+      tags: ["Violet Phone", "AI手机", "seL4", "VioletOS", "开源硬件"],
+      url: "https://www.ithome.com/1/045/541.htm",
+      image: "images/news/n524.jpg",
+      imageCap: "Violet Phone（图源：IT之家）",
       highlight: false
     },
 

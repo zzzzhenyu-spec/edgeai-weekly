@@ -2,13 +2,13 @@
 
 > 每周只收**最近 7 天**的端侧 AI / AI 硬件 / 科研论文动态 ｜ [在线阅读](https://zzzzhenyu-spec.github.io/edgeai-weekly/)
 
-## 2026 · 第 54 期（2026.12.24 — 2026.12.30 · 近 7 天）
+## 2026 · 第 54 期（2026.12.25 — 2026.12.31 · 近 7 天）
 
-**近 7 天导读**：近 7 天聚焦：端侧 AI 的资本与格局坐标本周双双刷新——曦华科技以 18C 特专科技规则登陆港交所（发行价 38.88 港元、首日开盘涨约 108%），端侧 AI 芯片有了第一个纯 ASIC 二级市场标的；NE 时代 11 月榜单显示地平线以 28.2 万颗、29.6% 份额首次登顶中国高阶智驾域控芯片月度装机榜，反超英伟达 10.8 个百分点，端侧算力最大单体市场进入国产主导周期。具身智能三线并进：智元发布超拟人机器人 NORA（全身 103 自由度、微表情响应低于 200ms、首发 WITA-Omni 全模态交互大模型），小米发布通用机器人基座模型 Robotics-2（一套权重 0 样本跑通 200+ 开放任务、产线 20 小时折 3294 料箱，雷军宣布近期全面开源），宇树 G1-D 双臂人形落地汽配产线。实时交互开源双雄同日落地：面壁正式开源全双工全模态 MiniCPM-o 5.5（实时交互 75.1 分）、蚂蚁开源 7.9B 全双工语音 LLaDA3.0-Live（接话 0.73 秒、打断停 0.60 秒）——端侧实时语音一下子多出两个开源参考实现。算力供给线：小鹏极睿智芯对外供芯、海思开发者大会三连、摩尔线程 S180 显卡（96GB、官方称本地千亿参数推理，第三方初测 3DMark 接近 RTX 5060）与「庐山」国产晶圆。内存墙三线同攻：雷克沙 SD 9.0、Neutrino-2、云天励飞 Argus。监管与市场对账：荷兰叫停 Meta 眼镜在荷销售、儿童 AI 玩具被平台下架、Seerslab 破产与 Plaud 撤出内地标志 AI 硬件第一波退潮。 今日新增：曦华科技挂牌（端侧 AI 芯片第一股定价锚）；小米 Robotics-2 发布并将开源；面壁 MiniCPM-o 5.5 与蚂蚁 LLaDA3.0-Live 同日开源；地平线首登智驾芯片装机榜；S180 第三方初测数据回填摩尔线程卡。
+**近 7 天导读**：近 7 天聚焦：端侧 AI 的资本与格局坐标本周双双刷新——曦华科技以 18C 特专科技规则登陆港交所（发行价 38.88 港元、首日开盘涨约 108%），端侧 AI 芯片有了第一个纯 ASIC 二级市场标的；NE 时代 11 月榜单显示地平线以 28.2 万颗、29.6% 份额首次登顶中国高阶智驾域控芯片月度装机榜，反超英伟达 10.8 个百分点。模型侧本周的主词是「实时」与「离线」：面壁把 35B-A3B 全双工全模态模型 MiniCPM-o 5.5 开源，LES 2.0 专家调度把内存从 42.4GiB 压到 7.58GiB、在 M4 iPad 上实时本地运行；蚂蚁同日开源 7.9B 全双工语音模型 LLaDA3.0-Live；谷歌 Gemini 被拆出端侧离线对话——可下载约 2.6GB 的 Gemma 4 本地模型，断网切到端侧继续聊、同一对话内云端本地自由切换；开源应用 Mobile Dive 把微软 4B GUI 智能体模型搬上 iPhone 的 Neural Engine 本地运行，8GB 内存机型可跑。量化与内存工程继续下探：Unsloth Dynamic v3.5 把 Qwen4-35B-A3B 压到 15.7GB、保留官方 FP8 版 95% 表现，与云天励飞 Argus 的 1 bit KV 压缩同攻内存墙。个人智能体入口之争升温：腾讯元宝团队的任务型助手「小元」上架并接入全量微信小程序。具身智能三线并进：智元超拟人机器人 NORA（全身 103 自由度、微表情响应低于 200ms）、小米通用机器人基座模型 Robotics-2（一套权重 0 样本跑通 200+ 开放任务，雷军宣布近期全面开源）。算力供给线：小鹏极睿智芯对外供芯、海思开发者大会三连、摩尔线程 S180 显卡与「庐山」国产晶圆。市场对账：儿童 AI 玩具被平台下架、Seerslab 破产与 Plaud 撤出内地标志 AI 硬件第一波退潮。 今日新增：曦华科技挂牌（端侧 AI 芯片第一股定价锚）；小米 Robotics-2 发布并将开源；面壁 MiniCPM-o 5.5 与蚂蚁 LLaDA3.0-Live 同日开源；Unsloth Dynamic v3.5 量化首发 Qwen4-35B-A3B；地平线首登智驾芯片装机榜；S180 第三方初测数据回填摩尔线程卡。近两日补入：谷歌 Gemini 端侧离线对话测试、腾讯「小元」上架、Mobile Dive 本地模式上 iPhone。
 
 ## 近 7 天速览
 
-### 行业关注事件（7 条）
+### 行业关注事件（4 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
@@ -16,24 +16,22 @@
 | 2026-12-30 | [小米发布通用机器人基座模型 Xiaomi-Robotics-2：一套权重 0 样本完成 200+ 开放任务，雷军宣布近期全面开源](https://www.ithome.com/1/049/986.htm) | 小米/IT之家 |
 | 2026-12-29 | [智元发布超拟人机器人 NORA：全身 103 个自由度、微表情响应低于 200ms，首发全模态端到端交互大模型 WITA-Omni](https://www.ithome.com/1/049/102.htm) | 智元机器人/IT之家 |
 | 2026-12-28 | [小鹏首次官宣芯片公司极睿智芯：专注大模型端侧推理、对外供芯，携斯年智驾与均联智行推图灵芯片 L4 重载方案](https://www.zhidx.com/p/624230.html) | 小鹏集团/智东西 |
-| 2026-12-24 | [Figure AI 公布全球最大机器人学习研究中心 The Loop：400 台人形机器人同场练家务，每 5 分钟汇总一次群体经验](https://www.ithome.com/1/046/735.htm) | Figure AI/IT之家 |
-| 2026-12-24 | [荷兰法院叫停 Meta 智能眼镜在荷销售：违反 GDPR 未经同意处理路人数据，1 月 18 日起每日罚 10 万欧元](https://www.ithome.com/1/047/182.htm) | 荷兰法院/IT之家 |
-| 2026-12-24 | [儿童 AI 聊天玩具被平台下架：ABC 实测两款玩具给出化学武器配方与性话题，亚马逊澳洲启动品牌预审、eBay 全面禁售](https://www.aa.com.tr/en/economy/amazon-pulls-ai-toys-in-australia-over-child-safety-concerns/4169963) | ABC/阿纳多卢通讯社 |
 
-### 端侧Agent（1 条）
+### 端侧Agent（3 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
+| 2026-12-29 | [腾讯元宝团队推出个人 AI 助手「小元」：一句话点外卖、叫车、订餐厅，安卓版上架各大应用商店并接入全量微信小程序](https://www.ithome.com/1/049/362.htm) | 腾讯/IT之家 |
+| 2026-12-26 | [开源 iPhone 应用 Mobile Dive 把 4B GUI 智能体模型搬上手机本地运行：适配 Neural Engine、8GB 内存机型可跑，语音屏幕数据不出手机](https://zhidx.com/p/624338.html) | 智东西 |
 | 2026-12-25 | [范式智能开源 4B 端侧机器人规划模型 Phai-E1：无网环境长程任务规划，官方称逼近云端旗舰直驱方案](https://www.qbitai.com/2026/12/519396.html) | 范式智能/量子位 |
 
-### AI硬件（2 条）
+### AI硬件（1 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
 | 2026-12-25 | [AI 纪要硬件公司 Plaud 中国区巨震：被曝 5 分钟会议宣布放弃市场、多部门裁员，官方回应「战略调整而非退出」](https://www.ithome.com/1/047/610.htm) | 雷峰网鲸犀/IT之家 |
-| 2026-12-24 | [AIVELA Ring Pro 免订阅 AI 戒指上架日本 Makuake：249 美元，OFN 手势控手机+双 AI 健康助手](https://www.vrtuoluo.cn/546801.html) | AIVELA/VR陀螺 |
 
-### 芯片厂商（5 条）
+### 芯片厂商（4 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
@@ -41,17 +39,17 @@
 | 2026-12-29 | [摩尔线程 MDC 2026：S180 全功能显卡瞄准本地千亿参数推理，「庐山」工程首片国产晶圆亮相，MUSA 开发者破 100 万](https://www.ithome.com/1/048/936.htm) | 摩尔线程/科创板日报 |
 | 2026-12-28 | [云天励飞发布 KV Cache 极低比特压缩技术 Argus：1 bit 精度 SOTA、1.25 bit 近无损，4B 模型 32K 上下文缓存从 4.5GiB 压到约 288MiB](http://stock.10jqka.com.cn/20261228/c683322468.shtml) | 云天励飞/证券时报 |
 | 2026-12-26 | [华为海思发布穿戴 RISC-V 芯片 Hi3322V：双核 MCPU+自研 2.5D 图形引擎+Nano NPU 50 GOPS，支持星闪 2.0，价格不到 2 美元](https://www.ithome.com/1/047/896.htm) | 华为海思/IT之家 |
-| 2026-12-24 | [雷克沙全球首发 SD/microSD 9.0 存储卡：PCIe Gen4 ×1 接口带宽 1.97GB/s，把大模型 KV 缓存与专家参数卸载到存储卡](https://www.ithome.com/1/047/333.htm) | 雷克沙/IT之家 |
 
-### 大模型厂商（5 条）
+### 大模型厂商（6 条）
 
 | 日期 | 要闻 | 来源 |
 |------|------|------|
-| 2026-12-30 | [面壁智能正式开源 MiniCPM-o 5.5：全球首个原生全双工全模态智能体模型开放下载，实时交互能力走出实验室](https://www.ithome.com/1/049/823.htm) | 面壁智能/IT之家 |
+| 2026-12-30 | [面壁智能开源 MiniCPM-o 5.5：35B-A3B 全双工全模态模型经 LES 2.0 压到 7.58GiB 内存在 M4 iPad 上实时本地运行](https://www.ithome.com/1/049/823.htm) | 面壁智能/IT之家 |
 | 2026-12-30 | [蚂蚁开源 LLaDA3.0-Live：7.9B 中英双语全双工语音模型双榜开源第一，接话 0.73 秒、被打断 0.60 秒内停住](https://m.zhidx.com/p/624896.html) | 蚂蚁集团/智东西 |
+| 2026-12-30 | [Unsloth 推出 Dynamic v3.5 量化算法：Qwen4-35B-A3B 压到 15.7GB、保留官方 FP8 版 95% 表现，16GB 内存可跑](https://www.ithome.com/1/049/661.htm) | Unsloth/IT之家 |
+| 2026-12-29 | [谷歌 Gemini 测试端侧离线对话：可下载约 2.6GB 的 Gemma 4 本地模型，断网切到端侧继续聊、同一对话内云端本地自由切换](https://www.ithome.com/1/049/410.htm) | 谷歌/IT之家 |
 | 2026-12-28 | [自变量把具身平台「衍进」升级为 MaaS：开源基座 WALL-OSS-1.0 开放 API 调用，商用版支持本地与边缘部署](https://www.smarthey.com/detail/997175828764.html) | 自变量机器人/DoNews |
 | 2026-12-26 | [蚂蚁百灵开源 Ling-3.3-flash：560B 总参激活 25B 登顶开源 Flash 档，适配平头哥真武 AI 芯片](https://zhidx.com/p/624120.html) | 蚂蚁百灵/智东西 |
-| 2026-12-24 | [晚点独家：月之暗面正式组建具身智能团队，购机械臂建专门实验室，大模型厂商入局具身再下一城](https://www.ithome.com/1/047/100.htm) | 晚点LatePost/IT之家 |
 
 ### 行业动态（8 条）
 
@@ -68,7 +66,7 @@
 
 ## 科研前沿（10 篇）
 
-- **arXiv 新作跟踪（10 篇，预印本）**：[AquaPIC: Boosting On-device LLM Quantization via Prefetchi…](https://arxiv.org/abs/2612.36316)；[Efficient On-Device Vector Retrieval with Matryoshka Adapt…](https://arxiv.org/abs/2612.36185)；[Compressed KV Cache Migration for Low-Latency Edge LLM Han…](https://arxiv.org/abs/2612.33777)；[LociNav: Pose-Indexed Visual Caching and Retrieval for Ite…](https://arxiv.org/abs/2612.30051)；[Contention-Aware On-Device LLM Inference with Quality-Pred…](https://arxiv.org/abs/2612.27983)；[WeLA: Everything as Evidence for Local Personal Agents](https://arxiv.org/abs/2612.28175)；[FaithKV: Diagnosing and Mitigating Faithfulness Collapse i…](https://arxiv.org/abs/2612.28330)；[How Much Can Small Language Models Learn on the Job? Measu…](https://arxiv.org/abs/2612.28037)；[Mobilizing Patient Outcome Analysis by Small Language Mode…](https://arxiv.org/abs/2612.27546)；[SCAMBRIDGE: Bridging Language Models and Humans in Scam De…](https://arxiv.org/abs/2612.26774)
+- **arXiv 新作跟踪（10 篇，预印本）**：[SLIM-Q: Empirical Analysis of Tied-Embedding Compression, …](https://arxiv.org/abs/2612.46551)；[Agentic IoT Benchmarking Through End-to-End Evaluation of …](https://arxiv.org/abs/2612.46468)；[QUESO: Storage-Assisted Quantization Error Compensation fo…](https://arxiv.org/abs/2612.44512)；[Characterizing and Exploiting Dispatch Regimes in Heteroge…](https://arxiv.org/abs/2612.44062)；[CPUTalks: Implementing Speech and Language Pipelines on CP…](https://arxiv.org/abs/2612.41603)；[HuffEdge: A Resource-Efficient FPGA Accelerator for Memory…](https://arxiv.org/abs/2612.42346)；[Utility-Guided Knowledge Sharing for Efficient and Privacy…](https://arxiv.org/abs/2612.41260)；[AquaPIC: Boosting On-device LLM Quantization via Prefetchi…](https://arxiv.org/abs/2612.36316)；[Efficient On-Device Vector Retrieval with Matryoshka Adapt…](https://arxiv.org/abs/2612.36185)；[WeLA: Everything as Evidence for Local Personal Agents](https://arxiv.org/abs/2612.28175)
 
 ## 页面板块
 
@@ -78,4 +76,4 @@
 
 - 每周更新，数据窗口严格为运行日往前 7 天；来源仅简体中文与英文；
 - 论文收录标准：SCI 二区以上期刊 / CCF-B 以上会议；arXiv 新作以预印本标记跟踪（DBLP 核对 venue）；
-- 数据更新于 2026-12-30。
+- 数据更新于 2026-12-31。
